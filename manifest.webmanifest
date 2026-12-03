@@ -3,7 +3,7 @@
   "name": "千金散 · A Thousand Gold",
   "short_name": "千金散",
   "description": "从两河泥板到数字平台，沿着人、商品与资本，重走五千多年的商业文明。",
-  "start_url": "/zh/",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0d171f",

@@ -1,6 +1,6 @@
-const VERSION = 'f28d32f2c9fe';
+const VERSION = '3023c8248c19';
 const BASE = new URL(self.registration.scope).pathname;
-const SHELL = `${BASE}zh/`;
+const SHELL = BASE;
 const ENGLISH_HOME = `${BASE}en/`;
 const CACHE_NAMES = { shell: `qianjinsan-shell-${VERSION}`, pages: `qianjinsan-pages-${VERSION}`, assets: `qianjinsan-assets-${VERSION}` };
 const shellFiles = [`${BASE}manifest.webmanifest`, `${BASE}favicon.svg`, `${BASE}icons/icon-192.png`, `${BASE}icons/icon-512.png`, `${BASE}sw.js`, SHELL, ENGLISH_HOME];
