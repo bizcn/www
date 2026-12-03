@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">The Delhi market circuit: prices, granaries, spies and coercion</title>
+  <desc id="desc">An explanatory diagram of Alauddin Khalji's market control: grain moves from Doab peasants through banjaras to the Delhi market, while state granaries, price schedules, intelligence officers and penalties surround the circuit. Dashed arrows show forced sales and grey-market back-pressure.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22303a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a33b32"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f6f6b"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b4f8a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf8f1"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d9cfbc" stroke-width="1.5"/>
+
+  <text x="52" y="62" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="27" fill="#22303a" font-weight="bold">The Delhi market circuit: prices, granaries, spies and coercion</text>
+  <text x="52" y="90" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="17" fill="#5a5a52">德里市场管制的回路：价格、粮仓、侦察与强制</text>
+  <line x1="52" y1="104" x2="1148" y2="104" stroke="#b8860b" stroke-width="2"/>
+
+  <!-- Court -->
+  <rect x="470" y="122" width="260" height="82" rx="6" fill="#f3e7c9" stroke="#b8860b" stroke-width="1.8"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" fill="#22303a">Sultan's court</text>
+  <text x="600" y="171" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12.5" fill="#4a463c">苏丹宫廷：发布七条法令</text>
+  <text x="600" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">receives three separate daily reports</text>
+
+  <!-- barids -->
+  <rect x="170" y="122" width="250" height="82" rx="6" fill="#eef2ee" stroke="#2f6f6b" stroke-width="1.5"/>
+  <text x="295" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#22303a">Barids: intelligence officers</text>
+  <text x="295" y="168" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">情报官：报告市场与地方动向</text>
+  <text x="295" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">one channel of information</text>
+
+  <!-- munhiyan -->
+  <rect x="780" y="122" width="250" height="82" rx="6" fill="#efeaf3" stroke="#6b4f8a" stroke-width="1.5"/>
+  <text x="905" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#22303a">Munhiyan: secret spies</text>
+  <text x="905" y="168" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">秘密侦察：监视粮商与交易</text>
+  <text x="905" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">one channel of information</text>
+
+  <!-- price schedule -->
+  <rect x="900" y="238" width="248" height="98" rx="6" fill="#f7efe3" stroke="#a33b32" stroke-width="1.5"/>
+  <text x="1024" y="262" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#22303a">Fixed price schedule</text>
+  <text x="1024" y="282" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">固定价格表（jital / maund）</text>
+  <text x="1024" y="303" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">wheat 7.5 · barley 4 · paddy 5</text>
+  <text x="1024" y="321" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">lentils 3 · ghee 16 · white sugar 100</text>
+
+  <!-- revenue demand -->
+  <rect x="52" y="238" width="220" height="98" rx="6" fill="#f8e7e4" stroke="#a33b32" stroke-width="1.5"/>
+  <text x="162" y="262" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#22303a">Khalisa revenue demand</text>
+  <text x="162" y="282" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">Doab 王室领地重税</text>
+  <text x="162" y="303" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">partly collected in kind</text>
+  <text x="162" y="321" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#6b6355">rigorous, direct collection</text>
+
+  <!-- main chain -->
+  <rect x="52" y="372" width="228" height="132" rx="6" fill="#eef2ee" stroke="#2f6f6b" stroke-width="1.8"/>
+  <text x="166" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#22303a">Doab peasants</text>
+  <text x="166" y="419" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12.5" fill="#4a463c">多阿布农民</text>
+  <text x="166" y="443" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">grow wheat, barley, paddy, pulses</text>
+  <text x="166" y="463" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">must pay revenue in cash or kind</text>
+  <text x="166" y="483" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#a33b32">sell at the field edge, under pressure</text>
+
+  <rect x="326" y="372" width="228" height="132" rx="6" fill="#eef2ee" stroke="#2f6f6b" stroke-width="1.8"/>
+  <text x="440" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#22303a">Banjaras / karvanian</text>
+  <text x="440" y="419" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12.5" fill="#4a463c">班贾拉与谷物商队</text>
+  <text x="440" y="443" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">itinerant grain traders and carriers</text>
+  <text x="440" y="463" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">buy cheap, move grain to Delhi</text>
+  <text x="440" y="483" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">profits squeezed by the price cap</text>
+
+  <rect x="600" y="372" width="252" height="132" rx="6" fill="#f3e7c9" stroke="#b8860b" stroke-width="1.8"/>
+  <text x="726" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#22303a">Delhi grain market</text>
+  <text x="726" y="419" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12.5" fill="#4a463c">德里粮食市场</text>
+  <text x="726" y="443" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">shahna-i-mandi supervises the market</text>
+  <text x="726" y="463" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">grain merchants under surety</text>
+  <text x="726" y="483" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#a33b32">ihtikar (hoarding) prohibited</text>
+
+  <rect x="900" y="372" width="248" height="132" rx="6" fill="#eef2ee" stroke="#2f6f6b" stroke-width="1.8"/>
+  <text x="1024" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#22303a">Consumers and army</text>
+  <text x="1024" y="419" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12.5" fill="#4a463c">城市消费者与军队</text>
+  <text x="1024" y="443" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">soldiers paid in cash, stationed at Delhi</text>
+  <text x="1024" y="463" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">urban households buy at fixed prices</text>
+  <text x="1024" y="483" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">low prices stretch the salary bill</text>
+
+  <!-- main arrows -->
+  <line x1="280" y1="438" x2="320" y2="438" stroke="#22303a" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <text x="300" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#a33b32">forced sale</text>
+  <line x1="554" y1="438" x2="594" y2="438" stroke="#22303a" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <line x1="852" y1="438" x2="894" y2="438" stroke="#22303a" stroke-width="2.6" marker-end="url(#arrow)"/>
+
+  <!-- court to market -->
+  <path d="M 600 204 L 600 244 L 726 244 L 726 366" fill="none" stroke="#b8860b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="666" y="236" font-family="Georgia, serif" font-size="11" fill="#7a5b12">seven regulations</text>
+
+  <!-- reports -->
+  <line x1="420" y1="163" x2="464" y2="163" stroke="#2f6f6b" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrowTeal)"/>
+  <line x1="780" y1="163" x2="736" y2="163" stroke="#6b4f8a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrowPurple)"/>
+  <text x="600" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5a5a52">daily reports from three channels</text>
+
+  <!-- revenue to peasants -->
+  <line x1="162" y1="336" x2="162" y2="366" stroke="#a33b32" stroke-width="2.4" marker-end="url(#arrowRed)"/>
+  <text x="170" y="354" font-family="Georgia, serif" font-size="10.5" fill="#a33b32">demand</text>
+
+  <!-- price schedule to market -->
+  <path d="M 1000 336 L 1000 350 L 840 350 L 840 366" fill="none" stroke="#a33b32" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+  <text x="925" y="346" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#a33b32">enforced prices</text>
+
+  <!-- spies into market -->
+  <path d="M 905 204 L 905 300 L 790 300 L 790 366" fill="none" stroke="#6b4f8a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrowPurple)"/>
+  <text x="852" y="292" font-family="Georgia, serif" font-size="10.5" fill="#6b4f8a">spies watch the market</text>
+
+  <!-- granaries -->
+  <rect x="400" y="588" width="240" height="92" rx="6" fill="#e6f0ec" stroke="#2f6f6b" stroke-width="1.8"/>
+  <text x="520" y="614" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#22303a">State granary: Delhi</text>
+  <text x="520" y="634" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">德里国家粮仓</text>
+  <text x="520" y="655" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">receives grain in kind from khalisa</text>
+  <text x="520" y="672" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">releases supply to the market</text>
+
+  <rect x="690" y="588" width="240" height="92" rx="6" fill="#e6f0ec" stroke="#2f6f6b" stroke-width="1.8"/>
+  <text x="810" y="614" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#22303a">State granary: Chhain</text>
+  <text x="810" y="634" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">Chhain（Rajasthan）粮仓</text>
+  <text x="810" y="655" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">second reserve for the capital</text>
+  <text x="810" y="672" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">buffers seasonal shortage</text>
+
+  <!-- penalties -->
+  <rect x="52" y="588" width="300" height="92" rx="6" fill="#f8e7e4" stroke="#a33b32" stroke-width="1.8"/>
+  <text x="202" y="614" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#22303a">Penalties and surveillance</text>
+  <text x="202" y="634" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">惩罚与监控</text>
+  <text x="202" y="655" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">hoarding, short weight, adulteration</text>
+  <text x="202" y="672" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#5d5a50">merchants bound by sureties</text>
+
+  <!-- peasants to granaries -->
+  <path d="M 190 504 C 240 552, 320 580, 396 608" fill="none" stroke="#2f6f6b" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#arrowTeal)"/>
+  <text x="268" y="566" font-family="Georgia, serif" font-size="10.5" fill="#2f6f6b">tax in kind</text>
+
+  <!-- granaries to market -->
+  <path d="M 700 588 C 690 552, 710 520, 734 508" fill="none" stroke="#2f6f6b" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <text x="748" y="556" font-family="Georgia, serif" font-size="10.5" fill="#2f6f6b">release grain</text>
+
+  <!-- grey market -->
+  <path d="M 690 504 C 640 548, 540 552, 500 508" fill="none" stroke="#6b4f8a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowPurple)"/>
+  <text x="594" y="536" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#6b4f8a">grey market: hoarding, short weight, evasion</text>
+  <text x="594" y="550" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#6b4f8a">灰色市场：囤积、短斤缺两、规避</text>
+
+  <!-- legend -->
+  <rect x="956" y="588" width="192" height="92" rx="6" fill="#fbf8f1" stroke="#d9cfbc" stroke-width="1.2"/>
+  <text x="970" y="610" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#22303a">Legend</text>
+  <line x1="970" y1="626" x2="1006" y2="626" stroke="#22303a" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="1014" y="630" font-family="Georgia, serif" font-size="10.5" fill="#5d5a50">commodity flow</text>
+  <line x1="970" y1="646" x2="1006" y2="646" stroke="#2f6f6b" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1014" y="650" font-family="Georgia, serif" font-size="10.5" fill="#5d5a50">state supply</text>
+  <line x1="970" y1="666" x2="1006" y2="666" stroke="#6b4f8a" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1014" y="670" font-family="Georgia, serif" font-size="10.5" fill="#5d5a50">evasion / grey market</text>
+
+  <text x="52" y="720" font-family="Georgia, serif" font-size="10.5" fill="#6b6355">Original explanatory diagram, not a historical photograph, ancient map or archaeological evidence. Prices are as recorded in later chronicles and a university textbook, not modern statistics.</text>
+  <text x="52" y="738" font-family="Georgia, 'Songti SC', serif" font-size="10.5" fill="#6b6355">原创机制示意图，不是历史照片、古地图或考古证据；价格来自后世编年史与大学教材的转引，不应视为现代统计数据。</text>
+  <text x="52" y="756" font-family="Georgia, serif" font-size="10.5" fill="#6b6355">A Thousand Gold contributors · CC0 1.0 · created 2026-12-03</text>
+</svg>

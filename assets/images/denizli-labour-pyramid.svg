@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">代尼兹利纺织业的三层劳动结构</title>
+  <desc id="desc">示意图展示大型出口厂、分包车间与家庭计件工三层结构，标注订单与计件单价向下传、成品与返工向上走；右侧列出1992年企业数量、1997年家庭工调查与2016年土耳其家庭工统计；底部为1953至2016年时间线。</desc>
+  <rect width="1200" height="900" fill="#f7f4ee"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#1f2933">代尼兹利纺织业的三层劳动结构</text>
+  <text x="60" y="90" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#52606d">订单从上层下来，成品从下层上去；真正把三层黏在一起的，是计件单价、交期与家庭里看不见的劳动。</text>
+
+  <!-- Left stack -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="170" y="140" width="500" height="105" rx="12" fill="#e8f1ef" stroke="#8fbcb5" stroke-width="1.5"/>
+    <text x="420" y="170" text-anchor="middle" font-size="18" font-weight="700" fill="#0f5f57">① 大型出口厂与直接出口商</text>
+    <text x="420" y="196" text-anchor="middle" font-size="13" fill="#315f5a">接单、设计/打样、采购、质量控制、信用证与报关</text>
+    <text x="420" y="220" text-anchor="middle" font-size="13" fill="#315f5a">掌握买家关系与最终价格；把部分工序外包</text>
+
+    <rect x="130" y="275" width="580" height="120" rx="12" fill="#fdf2e9" stroke="#e0b98f" stroke-width="1.5"/>
+    <text x="420" y="305" text-anchor="middle" font-size="18" font-weight="700" fill="#9a3412">② 分包车间与中小工厂</text>
+    <text x="420" y="331" text-anchor="middle" font-size="13" fill="#6b4f32">织造、染色、印花、缝制、绣花、后整理</text>
+    <text x="420" y="355" text-anchor="middle" font-size="13" fill="#6b4f32">按出口商规格生产；淡季停线、旺季加班；再向下发包</text>
+    <text x="420" y="379" text-anchor="middle" font-size="13" fill="#9a3412">4,849家不足9人的小厂（1992）</text>
+
+    <rect x="80" y="425" width="680" height="155" rx="12" fill="#fbeff2" stroke="#d9a3b1" stroke-width="1.5"/>
+    <text x="420" y="455" text-anchor="middle" font-size="18" font-weight="700" fill="#9f1239">③ 家庭计件工与无酬家庭劳动</text>
+    <text x="420" y="482" text-anchor="middle" font-size="13" fill="#6b3a47">清理纱线（59%）、修剪线头、开洞、贴标、熨烫、折叠、包装</text>
+    <text x="420" y="506" text-anchor="middle" font-size="13" fill="#6b3a47">在自己家里、门廊或邻居家完成；按件计酬，按月或按周结算</text>
+    <text x="420" y="530" text-anchor="middle" font-size="13" fill="#6b3a47">116名受访家庭工：平均每天7小时40分，58%一周工作7天</text>
+    <text x="420" y="554" text-anchor="middle" font-size="13" fill="#9f1239">平均月收入约1,100万里拉，不到法定最低工资的一半（1997）</text>
+  </g>
+
+  <!-- Arrows down/up -->
+  <g stroke="#8d6e4f" stroke-width="2" fill="none">
+    <line x1="280" y1="245" x2="280" y2="270" marker-end="url(#arrow)"/>
+    <line x1="280" y1="395" x2="280" y2="420" marker-end="url(#arrow)"/>
+    <line x1="560" y1="420" x2="560" y2="395" marker-end="url(#arrowBack)"/>
+    <line x1="560" y1="270" x2="560" y2="245" marker-end="url(#arrowBack)"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#6b4f32">
+    <text x="292" y="262">订单、规格、交期、计件单价</text>
+    <text x="292" y="412">外包、压价、赶工</text>
+    <text x="572" y="412" fill="#0f766e">成品、返工、质量风险</text>
+    <text x="572" y="262" fill="#0f766e">交货与验货结果</text>
+  </g>
+
+  <!-- side stats -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="800" y="140" width="340" height="210" rx="12" fill="#fffdf8" stroke="#d9cbb3"/>
+    <text x="824" y="172" font-size="17" font-weight="700" fill="#1f2933">谁在承担风险？</text>
+    <text x="824" y="200" font-size="12.5" fill="#52606d">• 出口商：订单取消、汇率、信用证</text>
+    <text x="824" y="224" font-size="12.5" fill="#52606d">• 车间：淡季停线、返工、租金</text>
+    <text x="824" y="248" font-size="12.5" fill="#52606d">• 家庭工：无合同、无社保、无失业金</text>
+    <text x="824" y="272" font-size="12.5" fill="#9f1239">• 计件单价由雇主单方决定（112/116）</text>
+    <text x="824" y="296" font-size="12.5" fill="#9f1239">• 投诉可能意味着下一批活不给</text>
+    <text x="824" y="326" font-size="12" fill="#7b8794">资料来源：Demiriz (2002)；Özcan (1997)</text>
+
+    <rect x="800" y="370" width="340" height="210" rx="12" fill="#eef6f4" stroke="#b7d8d2"/>
+    <text x="824" y="402" font-size="17" font-weight="700" fill="#0f5f57">全国尺度（2016）</text>
+    <text x="824" y="430" font-size="13" fill="#315f5a">610,771 名家庭工</text>
+    <text x="824" y="454" font-size="13" fill="#315f5a">89% 为女性</text>
+    <text x="824" y="478" font-size="13" fill="#315f5a">87% 为非正规就业</text>
+    <text x="824" y="502" font-size="13" fill="#315f5a">22% 纺织 + 10% 服装</text>
+    <text x="824" y="526" font-size="12.5" fill="#315f5a">家庭工没有集体谈判，</text>
+    <text x="824" y="546" font-size="12.5" fill="#315f5a">也拿不到病假与养老金。</text>
+    <text x="824" y="570" font-size="12" fill="#7b8794">资料来源：ILO (2021)，TÜİK 2016</text>
+  </g>
+
+  <!-- gender strip -->
+  <rect x="80" y="605" width="680" height="68" rx="10" fill="#f3f0f9" stroke="#cfc4e2"/>
+  <text x="100" y="632" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#4c3575">性别的工序边界</text>
+  <text x="100" y="656" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#55446f">男性多在织造、机器维修、市场与管理；女性多在缝制、修剪、贴标与包装；儿童放学后帮忙，通常不计酬。</text>
+
+  <!-- timeline -->
+  <line x1="80" y1="750" x2="1120" y2="750" stroke="#c9b99a" stroke-width="2"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <g>
+      <circle cx="120" cy="750" r="7" fill="#0f766e"/>
+      <text x="120" y="730" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">1953</text>
+      <text x="120" y="778" text-anchor="middle" font-size="11.5" fill="#52606d">第一家</text>
+      <text x="120" y="794" text-anchor="middle" font-size="11.5" fill="#52606d">公营纺织厂</text>
+    </g>
+    <g>
+      <circle cx="300" cy="750" r="7" fill="#0f766e"/>
+      <text x="300" y="730" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">1957</text>
+      <text x="300" y="778" text-anchor="middle" font-size="11.5" fill="#52606d">第一家私营</text>
+      <text x="300" y="794" text-anchor="middle" font-size="11.5" fill="#52606d">纺织厂投产</text>
+    </g>
+    <g>
+      <circle cx="490" cy="750" r="7" fill="#9a3412"/>
+      <text x="490" y="730" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">1980</text>
+      <text x="490" y="778" text-anchor="middle" font-size="11.5" fill="#52606d">出口导向</text>
+      <text x="490" y="794" text-anchor="middle" font-size="11.5" fill="#52606d">结构调整</text>
+    </g>
+    <g>
+      <circle cx="680" cy="750" r="7" fill="#9f1239"/>
+      <text x="680" y="730" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">1997</text>
+      <text x="680" y="778" text-anchor="middle" font-size="11.5" fill="#52606d">116名家庭工</text>
+      <text x="680" y="794" text-anchor="middle" font-size="11.5" fill="#52606d">田野调查</text>
+    </g>
+    <g>
+      <circle cx="860" cy="750" r="7" fill="#4c3575"/>
+      <text x="860" y="730" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">2005</text>
+      <text x="860" y="778" text-anchor="middle" font-size="11.5" fill="#52606d">多纤维协定</text>
+      <text x="860" y="794" text-anchor="middle" font-size="11.5" fill="#52606d">配额终止</text>
+    </g>
+    <g>
+      <circle cx="1040" cy="750" r="7" fill="#4c3575"/>
+      <text x="1040" y="730" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">2016</text>
+      <text x="1040" y="778" text-anchor="middle" font-size="11.5" fill="#52606d">家庭工统计</text>
+      <text x="1040" y="794" text-anchor="middle" font-size="11.5" fill="#52606d">与ILO报告</text>
+    </g>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8d6e4f"/>
+    </marker>
+    <marker id="arrowBack" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <text x="60" y="860" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#7b8794">原创示意图，CC0。依据 Özcan (1997)、Demiriz (2002)、Pınarcıoğlu (1998) 与 ILO (2021) 绘制；不是企业组织图或统计图，具体工序分配因厂、季节与家庭而异。</text>
+</svg>

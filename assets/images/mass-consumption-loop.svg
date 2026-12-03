@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 大众商业反馈循环</title>
+  <desc id="desc">低成本生产支持工资与消费，品牌和金融扩大市场，全球采购再压低成本，同时把劳动与环境代价转移到供应链。Low-cost production supports wages and consumption; brands and credit expand markets; global sourcing lowers costs again while transferring labor and environmental costs.</desc>
+  <metadata>Original diagram for the modern business-history draft. CC0-1.0. No external assets.</metadata>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#197a78"/></marker></defs>
+  <rect width="1200" height="720" fill="#f6f3ec"/>
+  <text x="70" y="72" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">大众商业反馈循环</text>
+  <text x="70" y="112" font-family="Arial, sans-serif" font-size="22" fill="#506572">THE MASS-COMMERCE LOOP · 示意图</text>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <rect x="410" y="150" width="380" height="112" rx="18" fill="#132b3a"/>
+    <text x="600" y="198" font-size="27" fill="#fff">标准化生产</text><text x="600" y="230" font-size="18" fill="#b9dcd8">STANDARDIZED PRODUCTION</text>
+    <rect x="805" y="305" width="325" height="112" rx="18" fill="#197a78"/>
+    <text x="968" y="353" font-size="27" fill="#fff">工资 · 信贷 · 消费</text><text x="968" y="385" font-size="18" fill="#d6efeb">WAGES · CREDIT · DEMAND</text>
+    <rect x="410" y="475" width="380" height="112" rx="18" fill="#d56b4a"/>
+    <text x="600" y="523" font-size="27" fill="#fff">品牌与全球市场</text><text x="600" y="555" font-size="18" fill="#ffe6dc">BRANDS · GLOBAL MARKETS</text>
+    <rect x="70" y="305" width="325" height="112" rx="18" fill="#5b6675"/>
+    <text x="232" y="353" font-size="27" fill="#fff">规模与协调</text><text x="232" y="385" font-size="18" fill="#e3e7ed">SCALE · COORDINATION</text>
+  </g>
+  <g fill="none" stroke="#197a78" stroke-width="6" marker-end="url(#arrow)">
+    <path d="M805 206 H980 V292"/><path d="M970 430 V458 H610 V462"/><path d="M395 531 H240 V430"/><path d="M225 292 V206 H395"/>
+  </g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" font-size="19" fill="#364f5c">
+    <text x="72" y="630">规模 × 消费 × 协调</text><text x="72" y="660" font-size="17" fill="#6c7c84">SCALE × CONSUMPTION × COORDINATION</text>
+    <text x="700" y="630">被转移的代价 / TRANSFERRED COSTS</text>
+    <text x="700" y="660" font-size="17" fill="#6c7c84">劳动强度 · 资源消耗 · 监管差异</text>
+  </g>
+</svg>

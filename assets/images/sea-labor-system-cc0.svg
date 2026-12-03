@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" role="img" aria-labelledby="title desc">
+  <title id="title">东山社会的稻作、铸造与海上交换：机制示意图</title>
+  <desc id="desc">稻作剩余支持专业化，陶工与铸工协作制造铜鼓，港口和岛际航线转运物品。虚线表示缺乏直接工资账目。此图不是历史地图。</desc>
+  <metadata>Project original. Dedicated to the public domain under CC0 1.0. Created 2026-11-25. No third-party artwork embedded.</metadata>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#365a66"/>
+    </marker>
+    <pattern id="water" width="54" height="28" patternUnits="userSpaceOnUse">
+      <path d="M2 15 Q13 5 26 15 T52 15" fill="none" stroke="#c5e0e5" stroke-width="2"/>
+    </pattern>
+    <style>
+      .head{font:700 32px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#173b46}
+      .sub{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#54717a}
+      .boxTitle{font:700 23px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#173b46}
+      .boxText{font:17px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#365a66}
+      .label{font:700 16px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#365a66}
+      .gap{font:700 18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#9b572d}
+      .line{fill:none;stroke:#365a66;stroke-width:3;marker-end:url(#arrow)}
+      .dash{fill:none;stroke:#b56d3f;stroke-width:3;stroke-dasharray:9 8}
+    </style>
+  </defs>
+  <rect width="1400" height="780" fill="#f6f3e9"/>
+  <rect x="0" y="610" width="1400" height="170" fill="url(#water)"/>
+  <text x="60" y="62" class="head">稻作、技能与岛屿交换</text>
+  <text x="60" y="94" class="sub">Rice, skills, and island exchange · mechanism schematic, not a map</text>
+  <text x="1335" y="62" text-anchor="end" class="label">CC0 · 2026</text>
+
+  <g transform="translate(60 155)">
+    <rect width="265" height="185" rx="18" fill="#e5edce" stroke="#829463" stroke-width="2"/>
+    <path d="M20 50 Q60 20 100 50 T180 50 T250 50" fill="none" stroke="#829463" stroke-width="3"/>
+    <text x="22" y="95" class="boxTitle">稻作剩余</text>
+    <text x="22" y="126" class="boxText">粮食、种子与劳动时间</text>
+    <text x="22" y="154" class="boxText">Rice surplus and labour time</text>
+  </g>
+  <g transform="translate(390 155)">
+    <rect width="280" height="185" rx="18" fill="#efdcc3" stroke="#a4794e" stroke-width="2"/>
+    <circle cx="140" cy="45" r="24" fill="none" stroke="#a4794e" stroke-width="3"/>
+    <path d="M116 45h48M140 21v48M122 27l36 36M158 27l-36 36" stroke="#a4794e" stroke-width="2"/>
+    <text x="22" y="95" class="boxTitle">专业化工坊</text>
+    <text x="22" y="126" class="boxText">陶工、铸工、熔炼与打磨</text>
+    <text x="22" y="154" class="boxText">Potters, smiths and finishers</text>
+  </g>
+  <g transform="translate(740 155)">
+    <rect width="270" height="185" rx="18" fill="#d8e6e8" stroke="#557c88" stroke-width="2"/>
+    <path d="M75 62 Q108 28 142 62 T205 62" fill="none" stroke="#557c88" stroke-width="4"/>
+    <path d="M42 63h185l-24 30H66z" fill="#f6f3e9" stroke="#557c88" stroke-width="3"/>
+    <text x="22" y="127" class="boxTitle">铜鼓与礼器</text>
+    <text x="22" y="155" class="boxText">Drums, regalia and craft skill</text>
+  </g>
+  <g transform="translate(1080 155)">
+    <rect width="260" height="185" rx="18" fill="#e4dfef" stroke="#7e7399" stroke-width="2"/>
+    <path d="M50 62h160l-20 25H70z" fill="#f6f3e9" stroke="#7e7399" stroke-width="3"/>
+    <circle cx="70" cy="101" r="8" fill="#7e7399"/><circle cx="104" cy="101" r="8" fill="#7e7399"/>
+    <circle cx="138" cy="101" r="8" fill="#7e7399"/><circle cx="172" cy="101" r="8" fill="#7e7399"/>
+    <text x="22" y="137" class="boxTitle">港口与岛际交换</text>
+    <text x="22" y="164" class="boxText">Ports and inter-island exchange</text>
+  </g>
+
+  <path d="M325 247H390" class="line"/>
+  <path d="M670 247H740" class="line"/>
+  <path d="M1010 247H1080" class="line"/>
+  <path d="M1210 340V410H940V340" class="line"/>
+  <path d="M740 410H190V340" class="line"/>
+  <text x="349" y="228" class="label">粮食与需求</text>
+  <text x="690" y="228" class="label">技术与协作</text>
+  <text x="1026" y="228" class="label">声望与转口</text>
+  <text x="1060" y="397" class="label">陶器、珠子、食物回流</text>
+  <text x="425" y="398" class="label">资源与信息回流</text>
+
+  <g transform="translate(420 455)">
+    <rect x="0" y="0" width="560" height="150" rx="18" fill="#fffaf1" stroke="#b56d3f" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="25" y="43" class="gap">证据缺口：工资账目</text>
+    <text x="25" y="76" class="boxText">没有可确认的日工资、月工资或工钱账簿。</text>
+    <text x="25" y="104" class="boxText">No securely identified wage ledger survives here.</text>
+    <text x="25" y="131" class="boxText">虚线 = 合理机制推论，不是已证实制度</text>
+  </g>
+  <path d="M545 455V340" class="dash"/>
+  <path d="M760 455V410" class="dash"/>
+  <path d="M1210 455V340" class="dash"/>
+
+  <text x="60" y="688" class="boxTitle">可检验：器物、年代、作坊与交换路线</text>
+  <text x="60" y="723" class="boxText">Evidence: objects, dates, workshops and exchange routes</text>
+  <text x="1340" y="688" text-anchor="end" class="gap">不可推断：全民工资劳动</text>
+  <text x="1340" y="723" text-anchor="end" class="boxText">Not warranted: universal wage labour</text>
+  <text x="60" y="760" class="sub">原创概念图 / Original schematic · 不嵌入第三方图像 · No third-party image embedded</text>
+</svg>

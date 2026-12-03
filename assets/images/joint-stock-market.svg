@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">股份公司与证券交易所机制示意图 / Joint-stock company and exchange mechanism</title>
+  <desc id="desc">示意图：投资者把资本投入公司，公司组织远洋贸易，利润以股息分配，股份在二级市场转手；公司特许权支持殖民暴力，价格也可能与现金流脱节。Schematic: investors supplied capital to companies, companies organized overseas trade, profits were distributed, and shares changed hands in secondary markets. Charters supported colonial violence; prices could detach from cash flow.</desc>
+  <metadata>Original diagram by HungerG, 2026-11-25. CC0 1.0. 示意图 / schematic. No third-party assets.</metadata>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#9b493b"/></marker></defs>
+  <rect width="1200" height="760" fill="#f3eee3"/>
+  <text x="70" y="70" font-family="serif" font-size="34" fill="#293c48">把远洋风险切成可买卖的份额</text>
+  <text x="70" y="108" font-family="sans-serif" font-size="22" fill="#586970">Slicing oceanic risk into tradable shares · 示意图 / SCHEMATIC</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="70" y="180" width="210" height="110" rx="14" fill="#dce5e8" stroke="#293c48" stroke-width="2"/><text x="175" y="218" font-size="23">投资者</text><text x="175" y="258" font-size="18">Investors</text>
+    <rect x="350" y="180" width="220" height="110" rx="14" fill="#dce5e8" stroke="#293c48" stroke-width="2"/><text x="460" y="218" font-size="23">股份公司</text><text x="460" y="258" font-size="18">Joint-stock company</text>
+    <rect x="640" y="180" width="220" height="110" rx="14" fill="#e5d8c3" stroke="#293c48" stroke-width="2"/><text x="750" y="218" font-size="23">船队与战争</text><text x="750" y="258" font-size="18">Fleets &amp; war</text>
+    <rect x="930" y="180" width="210" height="110" rx="14" fill="#e5d8c3" stroke="#293c48" stroke-width="2"/><text x="1035" y="218" font-size="23">贸易收益</text><text x="1035" y="258" font-size="18">Commercial returns</text>
+  </g>
+  <g fill="none" stroke="#9b493b" stroke-width="4" marker-end="url(#a)"><path d="M280 235 L350 235"/><path d="M570 235 L640 235"/><path d="M860 235 L930 235"/><path d="M1035 290 C1035 350 175 350 175 290"/></g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="105" y="410" width="290" height="120" rx="14" fill="#293c48"/><text x="250" y="450" font-size="23" fill="#fff">二级市场</text><text x="250" y="488" font-size="18" fill="#edc9bb">股份转手 / resale</text><text x="250" y="513" font-size="16" fill="#edc9bb">价格发现，也会投机</text>
+    <rect x="455" y="410" width="290" height="120" rx="14" fill="#ead4cc" stroke="#293c48" stroke-width="2"/><text x="600" y="450" font-size="23">信息与治理</text><text x="600" y="488" font-size="18" fill="#293c48">披露、董事会、规则</text><text x="600" y="513" font-size="16" fill="#293c48">不对称与内部人交易</text>
+    <rect x="805" y="410" width="290" height="120" rx="14" fill="#ead4cc" stroke="#293c48" stroke-width="2"/><text x="950" y="450" font-size="23">殖民权力</text><text x="950" y="488" font-size="18" fill="#293c48">垄断、军队、征税</text><text x="950" y="513" font-size="16" fill="#293c48">收益与暴力共享网络</text>
+  </g>
+  <g fill="none" stroke="#9b493b" stroke-width="3" marker-end="url(#a)"><path d="M460 290 L350 410"/><path d="M460 290 L600 410"/><path d="M750 290 L950 410"/></g>
+  <rect x="140" y="590" width="920" height="75" rx="12" fill="#8c3e32"/>
+  <text x="600" y="625" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#fff">当价格不再等待贸易利润：1720年南海泡沫</text>
+  <text x="600" y="653" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#f4d3c8">When prices outran commercial profit: the South Sea Bubble of 1720</text>
+  <text x="1140" y="724" text-anchor="end" font-family="sans-serif" font-size="17" fill="#586970">CC0 · 2026 · 机制示意 / not to scale</text>
+</svg>

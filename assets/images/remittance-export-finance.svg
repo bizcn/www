@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">侨汇与出口融资的双回路</title>
+  <desc id="desc">示意图上半部分展示土耳其工人在德国就业、通过银行或特别账户汇款回家、家庭用于消费住房与小作坊的侨汇回路；下半部分展示出口商凭订单获得出口信贷、税收返还与外汇，支付纱线、工资和运费，收回货款后偿还银行的营运资金回路；下方列出国家与央行角色及1994、2001年危机冲击。</desc>
+  <rect width="1200" height="880" fill="#f7f4ee"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#1f2933">侨汇与出口融资的双回路</text>
+  <text x="60" y="90" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#52606d">同一笔外汇，可以从德国工厂的工资单出发，也可以从欧洲买家的订单出发；两条回路在土耳其的银行与家庭交汇。</text>
+
+  <!-- Band A -->
+  <rect x="40" y="120" width="1120" height="220" rx="14" fill="#fffdf8" stroke="#d9cbb3" stroke-width="1.5"/>
+  <text x="64" y="150" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#8a4b08">A. 侨汇回路：工资、存款与家庭投资</text>
+
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="64" y="175" width="180" height="125" rx="9" fill="#fff" stroke="#c9b99a"/>
+    <text x="154" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2933">在德土耳其工人</text>
+    <text x="154" y="226" text-anchor="middle" font-size="12" fill="#52606d">1960年代起的</text>
+    <text x="154" y="246" text-anchor="middle" font-size="12" fill="#52606d">客籍劳工与家庭</text>
+    <text x="154" y="270" text-anchor="middle" font-size="12" fill="#0f766e">汇款是家庭共同决策</text>
+
+    <rect x="284" y="175" width="180" height="125" rx="9" fill="#fff" stroke="#c9b99a"/>
+    <text x="374" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2933">德国雇主与银行</text>
+    <text x="374" y="226" text-anchor="middle" font-size="12" fill="#52606d">工资发放、马克账户</text>
+    <text x="374" y="246" text-anchor="middle" font-size="12" fill="#52606d">德国银行网点</text>
+    <text x="374" y="270" text-anchor="middle" font-size="12" fill="#9f1239">可留存境外储蓄</text>
+
+    <rect x="504" y="175" width="180" height="125" rx="9" fill="#fff" stroke="#c9b99a"/>
+    <text x="594" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2933">土耳其银行</text>
+    <text x="594" y="226" text-anchor="middle" font-size="12" fill="#52606d">汇款解付、外币账户</text>
+    <text x="594" y="246" text-anchor="middle" font-size="12" fill="#52606d">可兑换里拉账户</text>
+    <text x="594" y="270" text-anchor="middle" font-size="12" fill="#0f766e">银行体系吸收外汇</text>
+
+    <rect x="724" y="175" width="180" height="125" rx="9" fill="#fff" stroke="#c9b99a"/>
+    <text x="814" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2933">代尼兹利的家庭</text>
+    <text x="814" y="226" text-anchor="middle" font-size="12" fill="#52606d">日常消费、住房</text>
+    <text x="814" y="246" text-anchor="middle" font-size="12" fill="#52606d">子女教育、婚嫁</text>
+    <text x="814" y="270" text-anchor="middle" font-size="12" fill="#9f1239">也可能投入小作坊</text>
+
+    <rect x="944" y="175" width="180" height="125" rx="9" fill="#fff" stroke="#c9b99a"/>
+    <text x="1034" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2933">家庭资产</text>
+    <text x="1034" y="226" text-anchor="middle" font-size="12" fill="#52606d">房屋、土地</text>
+    <text x="1034" y="246" text-anchor="middle" font-size="12" fill="#52606d">织机、缝纫机</text>
+    <text x="1034" y="270" text-anchor="middle" font-size="12" fill="#0f766e">小型投资与周转</text>
+  </g>
+
+  <g stroke="#8d6e4f" stroke-width="2" fill="none">
+    <line x1="244" y1="237" x2="279" y2="237" marker-end="url(#arrow)"/>
+    <line x1="464" y1="237" x2="499" y2="237" marker-end="url(#arrow)"/>
+    <line x1="684" y1="237" x2="719" y2="237" marker-end="url(#arrow)"/>
+    <line x1="904" y1="237" x2="939" y2="237" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" fill="#6b4f32">
+    <text x="261" y="226" text-anchor="middle">汇款</text>
+    <text x="481" y="226" text-anchor="middle">外汇</text>
+    <text x="701" y="226" text-anchor="middle">里拉</text>
+    <text x="921" y="226" text-anchor="middle">储蓄</text>
+  </g>
+  <text x="64" y="323" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#9a3412">关键区别：侨汇首先是家庭收入，不是工厂资本；它能支撑消费、住房和小作坊，但不能自动变成出口商的长期贷款。</text>
+
+  <!-- Band B -->
+  <rect x="40" y="365" width="1120" height="245" rx="14" fill="#f7fbfa" stroke="#b7d8d2" stroke-width="1.5"/>
+  <text x="64" y="396" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#0f5f57">B. 出口商营运资金回路：订单、信贷与应收款</text>
+
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="64" y="420" width="150" height="135" rx="9" fill="#fff" stroke="#9fc9c2"/>
+    <text x="139" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">欧洲买家</text>
+    <text x="139" y="470" text-anchor="middle" font-size="11.5" fill="#52606d">订单、色卡</text>
+    <text x="139" y="489" text-anchor="middle" font-size="11.5" fill="#52606d">交期、信用证</text>
+    <text x="139" y="514" text-anchor="middle" font-size="11.5" fill="#0f5f57">价格由买家定</text>
+
+    <rect x="250" y="420" width="150" height="135" rx="9" fill="#fff" stroke="#9fc9c2"/>
+    <text x="325" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">出口商/大厂</text>
+    <text x="325" y="470" text-anchor="middle" font-size="11.5" fill="#52606d">接单、采购</text>
+    <text x="325" y="489" text-anchor="middle" font-size="11.5" fill="#52606d">排产、验货</text>
+    <text x="325" y="514" text-anchor="middle" font-size="11.5" fill="#0f5f57">需要垫付现金</text>
+
+    <rect x="436" y="420" width="150" height="135" rx="9" fill="#fff" stroke="#9fc9c2"/>
+    <text x="511" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">银行与政策</text>
+    <text x="511" y="470" text-anchor="middle" font-size="11.5" fill="#52606d">出口信贷、贴现</text>
+    <text x="511" y="489" text-anchor="middle" font-size="11.5" fill="#52606d">税收返还、外汇</text>
+    <text x="511" y="514" text-anchor="middle" font-size="11.5" fill="#0f5f57">以订单/应收为凭</text>
+
+    <rect x="622" y="420" width="150" height="135" rx="9" fill="#fff" stroke="#9fc9c2"/>
+    <text x="697" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">纱线与面料</text>
+    <text x="697" y="470" text-anchor="middle" font-size="11.5" fill="#52606d">本地供应商</text>
+    <text x="697" y="489" text-anchor="middle" font-size="11.5" fill="#52606d">赊账与预付款</text>
+    <text x="697" y="514" text-anchor="middle" font-size="11.5" fill="#9f1239">价格随汇率波动</text>
+
+    <rect x="808" y="420" width="150" height="135" rx="9" fill="#fff" stroke="#9fc9c2"/>
+    <text x="883" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">车间与工人</text>
+    <text x="883" y="470" text-anchor="middle" font-size="11.5" fill="#52606d">工资、计件</text>
+    <text x="883" y="489" text-anchor="middle" font-size="11.5" fill="#52606d">染化料、能源</text>
+    <text x="883" y="514" text-anchor="middle" font-size="11.5" fill="#9f1239">现金支付压力</text>
+
+    <rect x="994" y="420" width="150" height="135" rx="9" fill="#fff" stroke="#9fc9c2"/>
+    <text x="1069" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2933">装船与收款</text>
+    <text x="1069" y="470" text-anchor="middle" font-size="11.5" fill="#52606d">伊兹密尔港</text>
+    <text x="1069" y="489" text-anchor="middle" font-size="11.5" fill="#52606d">提单、信用证</text>
+    <text x="1069" y="514" text-anchor="middle" font-size="11.5" fill="#0f5f57">30-90天应收</text>
+  </g>
+
+  <g stroke="#0f766e" stroke-width="2" fill="none">
+    <line x1="214" y1="488" x2="245" y2="488" marker-end="url(#arrowBack)"/>
+    <line x1="400" y1="488" x2="431" y2="488" marker-end="url(#arrowBack)"/>
+    <line x1="586" y1="488" x2="617" y2="488" marker-end="url(#arrowBack)"/>
+    <line x1="772" y1="488" x2="803" y2="488" marker-end="url(#arrowBack)"/>
+    <line x1="958" y1="488" x2="989" y2="488" marker-end="url(#arrowBack)"/>
+  </g>
+  <!-- repayment loop -->
+  <path d="M1069,555 C1069,585 900,592 700,592 C500,592 325,585 325,555" stroke="#9f1239" stroke-width="2" stroke-dasharray="7 5" fill="none" marker-end="url(#arrowRed)"/>
+  <text x="697" y="578" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#9f1239">收回货款后偿还出口信贷与供应商欠款；若里拉贬值或买家拖欠，缺口由出口商与车间吸收</text>
+
+  <!-- Band C -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="40" y="640" width="540" height="190" rx="12" fill="#f3f0f9" stroke="#cfc4e2"/>
+    <text x="64" y="672" font-size="17" font-weight="700" fill="#4c3575">国家与央行的位置</text>
+    <text x="64" y="700" font-size="12.5" fill="#55446f">• 可兑换里拉账户（CLAs）：外国银行与非居民土耳其人的存款，1975-76年提供近20亿美元</text>
+    <text x="64" y="724" font-size="12.5" fill="#55446f">• 德国德累斯顿银行吸收土耳其工人定期存款，转贷给土耳其</text>
+    <text x="64" y="748" font-size="12.5" fill="#55446f">• 央行用外汇储备、汇率与进口许可维持外部平衡</text>
+    <text x="64" y="772" font-size="12.5" fill="#55446f">• 1980年后：贬值、贸易自由化、出口信贷与税收返还</text>
+
+    <rect x="610" y="640" width="550" height="190" rx="12" fill="#fdf2e9" stroke="#e8c9a8"/>
+    <text x="634" y="672" font-size="17" font-weight="700" fill="#9a3412">两次危机如何传导到车间</text>
+    <text x="634" y="700" font-size="12.5" fill="#6b4f32">1994：里拉暴跌、利率飙升，借外汇债的企业资产负债表恶化</text>
+    <text x="634" y="724" font-size="12.5" fill="#6b4f32">2001：银行体系重组、信贷收缩，出口商更难获得营运资金</text>
+    <text x="634" y="748" font-size="12.5" fill="#6b4f32">传导顺序：汇率 → 进口原料与债务 → 现金流 → 工资与计件单价</text>
+    <text x="634" y="772" font-size="12.5" fill="#6b4f32">家庭用侨汇与多份收入吸收冲击；没有缓冲的工人最先感到寒意</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8d6e4f"/>
+    </marker>
+    <marker id="arrowBack" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9f1239"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="860" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#7b8794">原创示意图，CC0。依据 World Bank (1979, 1991)、Özgür (2005)、Akkoyunlu &amp; Siliverstovs (2007) 绘制；箭头表示资金与文件流向，不代表单一机构的会计科目。</text>
+</svg>

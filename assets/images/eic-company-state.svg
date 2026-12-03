@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">英国东印度公司从贸易到统治示意图 / EIC from trade to rule</title>
+  <desc id="desc">示意图：伦敦股东与特许状支持商馆，商馆借助印度士兵和战争取得税收权，再以税收支持军队和市场控制。底部标出织工、农民和1857年反抗。Schematic: London capital and a charter supported factories; factories used Indian soldiers and war to obtain revenue rights; revenue financed armies and market control. Weavers, peasants and the 1857 uprising appear below.</desc>
+  <metadata>Original diagram by HungerG, 2026-11-25. CC0 1.0. 示意图 / schematic. No third-party assets.</metadata>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#9d4438"/></marker></defs>
+  <rect width="1200" height="760" fill="#f3eee3"/>
+  <text x="70" y="70" font-family="serif" font-size="34" fill="#263844">公司如何把商馆变成政府？</text>
+  <text x="70" y="108" font-family="sans-serif" font-size="22" fill="#56646c">How a company turned factories into government · 示意图 / SCHEMATIC</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="65" y="190" width="210" height="110" rx="14" fill="#dce5e9" stroke="#263844" stroke-width="2"/><text x="170" y="228" font-size="23">伦敦股东</text><text x="170" y="267" font-size="18">London investors</text>
+    <rect x="335" y="190" width="210" height="110" rx="14" fill="#dce5e9" stroke="#263844" stroke-width="2"/><text x="440" y="228" font-size="23">皇家特许</text><text x="440" y="267" font-size="18">Royal charter</text>
+    <rect x="605" y="190" width="210" height="110" rx="14" fill="#dce5e9" stroke="#263844" stroke-width="2"/><text x="710" y="228" font-size="23">商馆网络</text><text x="710" y="267" font-size="18">Factory network</text>
+    <rect x="875" y="190" width="250" height="110" rx="14" fill="#ead0c8" stroke="#263844" stroke-width="2"/><text x="1000" y="228" font-size="23">军队与战争</text><text x="1000" y="267" font-size="18">Army &amp; war</text>
+  </g>
+  <g fill="none" stroke="#9d4438" stroke-width="4" marker-end="url(#a)"><path d="M275 245 L335 245"/><path d="M545 245 L605 245"/><path d="M815 245 L875 245"/></g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="95" y="405" width="250" height="105" rx="14" fill="#ead0c8" stroke="#263844" stroke-width="2"/><text x="220" y="442" font-size="22">普拉西 1757</text><text x="220" y="480" font-size="18">Plassey &amp; alliance</text>
+    <rect x="455" y="405" width="250" height="105" rx="14" fill="#ead0c8" stroke="#263844" stroke-width="2"/><text x="580" y="442" font-size="22">迪瓦尼 1765</text><text x="580" y="480" font-size="18">Revenue &amp; civil power</text>
+    <rect x="815" y="405" width="250" height="105" rx="14" fill="#ead0c8" stroke="#263844" stroke-width="2"/><text x="940" y="442" font-size="22">殖民国家机器</text><text x="940" y="480" font-size="18">Colonial rule</text>
+  </g>
+  <g fill="none" stroke="#9d4438" stroke-width="4" marker-end="url(#a)"><path d="M1000 300 C1000 350 220 330 220 405"/><path d="M345 458 L455 458"/><path d="M705 458 L815 458"/></g>
+  <rect x="115" y="580" width="970" height="92" rx="12" fill="#263844"/>
+  <text x="150" y="619" font-family="sans-serif" font-size="22" fill="#fff">印度士兵执行征服；织工、农民与地方统治者承担税收、土地剥夺与市场控制</text>
+  <text x="150" y="653" font-family="sans-serif" font-size="19" fill="#efc7bd">Indian soldiers fought; weavers, peasants and regional rulers bore taxation, dispossession and coercion.</text>
+  <text x="1140" y="724" text-anchor="end" font-family="sans-serif" font-size="17" fill="#56646c">CC0 · 2026 · 机制示意 / mechanism, not chronology to scale</text>
+</svg>

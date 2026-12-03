@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <!-- Original schematic. CC0 1.0 public-domain dedication. -->
+  <title id="title">苹果全球供应链网络图 / Apple global supply-chain network</title>
+  <desc id="desc">示意图：设计、材料、元件、组装、零售与回收由跨地区企业连接，箭头表示功能依赖而非真实运输路线。/ Schematic: design, materials, components, assembly, retail and recovery are linked across regions; arrows show functional dependencies, not literal shipping routes.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="55" y="62" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f172a">一部手机，多套生产网络 / One phone, many production networks</text>
+  <text x="55" y="98" font-family="sans-serif" font-size="18" fill="#b45309">示意图 · 节点是功能与地区，不是供应商完整清单 / Schematic · functional regions, not a complete supplier list</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="470" y="145" width="260" height="92" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="600" y="182" font-size="24" font-weight="700" fill="#1e3a8a">产品设计 · 软件 · 品牌</text><text x="600" y="211" font-size="17" fill="#1e3a8a">Design · software · brand</text>
+    <rect x="90" y="310" width="245" height="92" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="212" y="347" font-size="22" font-weight="700" fill="#78350f">矿产与再生材料</text><text x="212" y="376" font-size="17" fill="#78350f">DRC · Australia · recycling</text>
+    <rect x="400" y="310" width="250" height="92" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="525" y="347" font-size="22" font-weight="700" fill="#4c1d95">芯片与关键元件</text><text x="525" y="376" font-size="17" fill="#4c1d95">Taiwan · Korea · Japan</text>
+    <rect x="715" y="310" width="245" height="92" rx="14" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+    <text x="837" y="347" font-size="22" font-weight="700" fill="#7c2d12">组装与测试</text><text x="837" y="376" font-size="17" fill="#7c2d12">China · India · Vietnam</text>
+    <rect x="985" y="310" width="155" height="92" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="1062" y="347" font-size="22" font-weight="700" fill="#14532d">全球零售</text><text x="1062" y="376" font-size="16" fill="#14532d">Stores · online</text>
+    <rect x="715" y="525" width="245" height="92" rx="14" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+    <text x="837" y="562" font-size="22" font-weight="700" fill="#0f172a">维修与回收</text><text x="837" y="591" font-size="17" fill="#0f172a">Repair · recovery</text>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="3" marker-end="url(#a)">
+    <line x1="560" y1="237" x2="560" y2="309"/><line x1="330" y1="356" x2="399" y2="356"/><line x1="650" y1="356" x2="714" y2="356"/><line x1="837" y1="402" x2="837" y2="524"/>
+    <path d="M530 237 C350 210, 210 240, 210 309"/><path d="M670 237 C850 235, 1060 245, 1060 309"/><path d="M837 617 C600 665, 300 650, 210 402"/>
+  </g>
+  <g font-family="sans-serif" fill="#475569" font-size="17">
+    <text x="370" y="283">规格与资本 / specs &amp; capital</text><text x="755" y="283">软件与渠道 / software &amp; channels</text>
+    <text x="880" y="458">使用与老化 / use &amp; ageing</text><text x="300" y="661">材料回到上游 / materials return upstream</text>
+  </g>
+  <text x="55" y="661" font-family="sans-serif" font-size="18" fill="#475569">谁制定规格，谁承担工时、资源与地缘风险？ / Who sets specifications, and who carries labour, resource and geopolitical risk?</text>
+</svg>

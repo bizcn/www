@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">石油美元的资产负债表：资产、负债、挂钩与流动性</title>
+  <desc id="desc">示意图把海湾主权基金的资产端、负债端、石油收入、挂钩汇率与国内流动性放在同一张表中，说明净资产而不是AUM才是财政缓冲。</desc>
+  <rect width="1200" height="820" fill="#f7f4ee"/>
+  <text x="60" y="58" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#17202a">石油美元的资产负债表</text>
+  <text x="60" y="92" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#5b6770">资产端是美元股权与项目，负债端是本币支出与承诺；挂钩汇率把汇率风险转成国内流动性风险。</text>
+  <text x="60" y="120" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#7b8794">机制示意图，不是统计表；不表示任何一只基金的实际资产、负债或配置。</text>
+
+  <!-- oil revenue top -->
+  <rect x="430" y="150" width="340" height="76" rx="12" fill="#fff7e6" stroke="#b7791f" stroke-width="2"/>
+  <text x="600" y="180" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" fill="#b7791f">石油收入 / Oil revenue</text>
+  <text x="600" y="205" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">出口收入 → 财政预算 → 基金 / 储备 / 银行体系</text>
+
+  <!-- asset panel -->
+  <rect x="60" y="260" width="500" height="400" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="88" y="296" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#0f766e">资产 / Assets</text>
+  <text x="88" y="320" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#5b6770">估值口径：AUM 与合并总资产不同</text>
+
+  <rect x="88" y="342" width="444" height="52" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="104" y="364" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">海外上市股权与债券</text>
+  <text x="104" y="383" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">流动性较高，受美联储利率与美元估值影响</text>
+
+  <rect x="88" y="404" width="444" height="52" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="104" y="426" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">私人科技与私募股权</text>
+  <text x="104" y="445" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">回报高、估值不透明、退出周期长</text>
+
+  <rect x="88" y="466" width="444" height="52" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="104" y="488" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">国内产业平台与 giga-projects</text>
+  <text x="104" y="507" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">流动性最低，估值依赖房地产与政策假设</text>
+
+  <rect x="88" y="528" width="444" height="52" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="104" y="550" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">基础设施、房地产与现金</text>
+  <text x="104" y="569" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">现金流稳定，但受监管、利率与地缘影响</text>
+
+  <text x="88" y="616" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#7b8794">资产端的关键问题：能否在需要时变现，而不是账面估值多大。</text>
+
+  <!-- liability panel -->
+  <rect x="640" y="260" width="500" height="400" rx="14" fill="#fff" stroke="#9f1239" stroke-width="2"/>
+  <text x="668" y="296" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#9f1239">负债与承诺 / Liabilities</text>
+  <text x="668" y="320" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#5b6770">报表内债务 + 报表外承诺</text>
+
+  <rect x="668" y="342" width="444" height="52" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+  <text x="684" y="364" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">债券、银行贷款与循环信贷</text>
+  <text x="684" y="383" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">有利息、有到期日，受美元利率影响</text>
+
+  <rect x="668" y="404" width="444" height="52" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+  <text x="684" y="426" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">银行客户存款与本地负债</text>
+  <text x="684" y="445" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">本币计价，连接基金与银行体系流动性</text>
+
+  <rect x="668" y="466" width="444" height="52" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+  <text x="684" y="488" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">项目承诺与资本调用</text>
+  <text x="684" y="507" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">未来数年必须投入，难以中途停止</text>
+
+  <rect x="668" y="528" width="444" height="52" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+  <text x="684" y="550" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">担保、隐性负债与未来支出</text>
+  <text x="684" y="569" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">不在基金表内，却可能消耗财政与储备</text>
+
+  <text x="668" y="616" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#7b8794">负债端的关键问题：到期结构、货币错配与政府支持的可信度。</text>
+
+  <!-- net worth divider -->
+  <line x1="600" y1="260" x2="600" y2="660" stroke="#17202a" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="566" y="382" width="68" height="132" rx="10" fill="#f7f4ee" stroke="#17202a" stroke-width="1"/>
+  <text x="600" y="416" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">净资产</text>
+  <text x="600" y="440" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10" fill="#5b6770">= 资产 − 负债</text>
+  <text x="600" y="464" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="9" fill="#7b8794">不是 AUM</text>
+
+  <!-- peg bottom -->
+  <rect x="330" y="710" width="540" height="76" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="600" y="738" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#0f766e">挂钩汇率 / The peg</text>
+  <text x="600" y="762" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">里亚尔 3.75 / 迪拉姆 3.672–3.673 · 货币政策跟随美联储 · 储备守住兑换承诺</text>
+
+  <!-- arrows -->
+  <defs>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+    <marker id="a2r" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9f1239"/>
+    </marker>
+    <marker id="a2g" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b7791f"/>
+    </marker>
+  </defs>
+
+  <line x1="520" y1="226" x2="400" y2="254" stroke="#b7791f" stroke-width="2.5" marker-end="url(#a2g)"/>
+  <line x1="680" y1="226" x2="800" y2="254" stroke="#b7791f" stroke-width="2.5" marker-end="url(#a2g)"/>
+
+  <line x1="330" y1="660" x2="330" y2="704" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a2)"/>
+  <line x1="870" y1="660" x2="870" y2="704" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a2)"/>
+
+  <path d="M600 706 L600 662" fill="none" stroke="#9f1239" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a2r)"/>
+  <text x="614" y="686" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" fill="#9f1239">本币支出 / 存款</text>
+
+  <text x="60" y="796" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#7b8794">World Business History contributors · CC0 1.0 · 原创机制示意图，不是统计表</text>
+</svg>

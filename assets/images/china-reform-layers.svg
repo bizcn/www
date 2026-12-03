@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 中国改革的累积机制</title>
+  <desc id="desc">农村承包释放劳动力，地方试验形成个体与乡镇企业，开放特区引入外资与技术，国企和金融改革扩大市场，民营企业再进入全球供应链。Rural contracting releases labor, local experiments create enterprises, special zones attract capital and technology, state and financial reforms expand markets, and private firms join global supply chains.</desc>
+  <metadata>Original CC0-1.0 diagram. No external assets.</metadata>
+  <rect width="1200" height="760" fill="#f7f4ed"/>
+  <text x="64" y="68" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">中国改革的累积机制</text>
+  <text x="64" y="106" font-family="Arial, sans-serif" font-size="21" fill="#607580">CUMULATIVE REFORM · 示意图</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#607580"/></marker></defs>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <path d="M90 565 H1110 V545 H990 V510 H870 V475 H750 V440 H630 V405 H510 V370 H390 V335 H270 V300 H90 Z" fill="#dce9e4"/>
+    <rect x="90" y="300" width="180" height="265" rx="12" fill="#132b3a"/><text x="180" y="352" text-anchor="middle" font-size="25" fill="#fff">① 农村承包</text><text x="180" y="390" text-anchor="middle" font-size="18" fill="#c7e4dd">释放劳动</text><text x="180" y="420" text-anchor="middle" font-size="18" fill="#c7e4dd">形成积累</text><text x="180" y="505" text-anchor="middle" font-size="15" fill="#9fb7c2">RURAL CONTRACTING</text>
+    <rect x="270" y="335" width="120" height="230" rx="12" fill="#197a78"/><text x="330" y="405" text-anchor="middle" font-size="23" fill="#fff">② 地方</text><text x="330" y="438" text-anchor="middle" font-size="23" fill="#fff">试验</text><text x="330" y="485" text-anchor="middle" font-size="15" fill="#d4efea">LOCAL TESTS</text>
+    <rect x="390" y="370" width="120" height="195" rx="12" fill="#4d8690"/><text x="450" y="430" text-anchor="middle" font-size="23" fill="#fff">③ 开放</text><text x="450" y="463" text-anchor="middle" font-size="23" fill="#fff">特区</text><text x="450" y="505" text-anchor="middle" font-size="15" fill="#e4f3f4">OPEN ZONES</text>
+    <rect x="510" y="405" width="120" height="160" rx="12" fill="#d56b4a"/><text x="570" y="457" text-anchor="middle" font-size="23" fill="#fff">④ 制度</text><text x="570" y="490" text-anchor="middle" font-size="23" fill="#fff">改革</text><text x="570" y="525" text-anchor="middle" font-size="15" fill="#ffe4d9">INSTITUTIONS</text>
+    <rect x="630" y="440" width="360" height="125" rx="12" fill="#5b6675"/><text x="810" y="491" text-anchor="middle" font-size="26" fill="#fff">民营企业进入全球供应链</text><text x="810" y="526" text-anchor="middle" font-size="17" fill="#e6eaef">PRIVATE FIRMS IN GLOBAL SUPPLY CHAINS</text>
+    <path d="M270 322 H390 M450 322 H630" stroke="#607580" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <path d="M420 460 H510" stroke="#607580" stroke-width="4" fill="none" marker-end="url(#a)"/>
+  </g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <rect x="90" y="635" width="1020" height="78" rx="14" fill="#efe6d9"/>
+    <text x="120" y="669" font-size="20" fill="#9b4a33">贯穿压力 / CROSS-CUTTING PRESSURES</text>
+    <text x="120" y="698" font-size="18" fill="#5f554c">农民工流动 · 环境成本 · 中小企业融资</text>
+    <text x="760" y="683" font-size="18" fill="#5f554c">MIGRATION · ENVIRONMENT · FINANCE</text>
+  </g>
+</svg>

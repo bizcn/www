@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">谁替国家签字：海湾主权基金的代理链</title>
+  <desc id="desc">示意图展示公民、政治领导、董事会、管理层、外部管理人与组合公司之间的授权与问责流向，并标出授权、独立性、信息与穿透监督四个断点。</desc>
+  <rect width="1200" height="780" fill="#f7f4ee"/>
+  <text x="50" y="56" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#17202a">谁替国家签字：海湾主权基金的代理链</text>
+  <text x="50" y="90" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#5b6770">授权向右走，问责向左走；每一层都有信息不对称与目标冲突。</text>
+  <text x="50" y="118" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#7b8794">机制示意图，不是任何一只基金的实际组织架构，也不表示正式法律授权关系。</text>
+
+  <!-- authority label -->
+  <text x="600" y="166" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#0f766e">授权 / Authority →</text>
+  <text x="600" y="190" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#9f1239">← 问责 / Accountability</text>
+
+  <!-- nodes -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="45" y="220" width="190" height="150" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="140" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#17202a">公民</text>
+    <text x="140" y="276" text-anchor="middle" font-size="12" fill="#5b6770">Citizens</text>
+    <text x="140" y="302" text-anchor="middle" font-size="11.5" fill="#5b6770">名义最终所有者</text>
+    <text x="140" y="324" text-anchor="middle" font-size="11.5" fill="#5b6770">“公民股东”</text>
+    <text x="140" y="346" text-anchor="middle" font-size="11" fill="#9f1239">无法律股权 / 无投票权</text>
+
+    <rect x="275" y="220" width="190" height="150" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="370" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#17202a">政治领导</text>
+    <text x="370" y="276" text-anchor="middle" font-size="12" fill="#5b6770">Political leadership</text>
+    <text x="370" y="302" text-anchor="middle" font-size="11.5" fill="#5b6770">CEDA / 皇家命令</text>
+    <text x="370" y="324" text-anchor="middle" font-size="11.5" fill="#5b6770">设定使命与优先级</text>
+    <text x="370" y="346" text-anchor="middle" font-size="11" fill="#9f1239">政治周期 / 合法性</text>
+
+    <rect x="505" y="220" width="190" height="150" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="600" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#17202a">董事会</text>
+    <text x="600" y="276" text-anchor="middle" font-size="12" fill="#5b6770">Board</text>
+    <text x="600" y="302" text-anchor="middle" font-size="11.5" fill="#5b6770">战略、风险、债务</text>
+    <text x="600" y="324" text-anchor="middle" font-size="11.5" fill="#5b6770">提名、预算、年报</text>
+    <text x="600" y="346" text-anchor="middle" font-size="11" fill="#9f1239">独立性 / 关联交易</text>
+
+    <rect x="735" y="220" width="190" height="150" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="830" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#17202a">管理层</text>
+    <text x="830" y="276" text-anchor="middle" font-size="12" fill="#5b6770">Management</text>
+    <text x="830" y="302" text-anchor="middle" font-size="11.5" fill="#5b6770">投资委员会 / 团队</text>
+    <text x="830" y="324" text-anchor="middle" font-size="11.5" fill="#5b6770">日常配置与运营</text>
+    <text x="830" y="346" text-anchor="middle" font-size="11" fill="#9f1239">信息 / 能力不对称</text>
+
+    <rect x="965" y="220" width="190" height="150" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="1060" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#17202a">组合公司与外部管理人</text>
+    <text x="1060" y="276" text-anchor="middle" font-size="11.5" fill="#5b6770">Portfolio companies / managers</text>
+    <text x="1060" y="302" text-anchor="middle" font-size="11.5" fill="#5b6770">被投企业、基金、共同投资</text>
+    <text x="1060" y="324" text-anchor="middle" font-size="11.5" fill="#5b6770">收费、杠杆、利益冲突</text>
+    <text x="1060" y="346" text-anchor="middle" font-size="11" fill="#9f1239">穿透监督困难</text>
+  </g>
+
+  <!-- authority arrows -->
+  <defs>
+    <marker id="a3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+    <marker id="a3r" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9f1239"/>
+    </marker>
+  </defs>
+
+  <line x1="235" y1="295" x2="269" y2="295" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a3)"/>
+  <line x1="465" y1="295" x2="499" y2="295" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a3)"/>
+  <line x1="695" y1="295" x2="729" y2="295" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a3)"/>
+  <line x1="925" y1="295" x2="959" y2="295" stroke="#0f766e" stroke-width="2.5" marker-end="url(#a3)"/>
+
+  <!-- accountability arrows above -->
+  <path d="M1060 210 L1060 204 L830 204 L830 210" fill="none" stroke="#9f1239" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a3r)"/>
+  <path d="M830 210 L830 204 L600 204 L600 210" fill="none" stroke="#9f1239" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a3r)"/>
+  <path d="M600 210 L600 204 L370 204 L370 210" fill="none" stroke="#9f1239" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a3r)"/>
+  <path d="M370 210 L370 204 L140 204 L140 210" fill="none" stroke="#9f1239" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a3r)"/>
+
+  <!-- breakpoint callouts -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="45" y="404" width="190" height="58" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+    <text x="140" y="426" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9f1239">断点 1：授权缺口</text>
+    <text x="140" y="446" text-anchor="middle" font-size="10.5" fill="#5b6770">公民无法授权或罢免</text>
+
+    <rect x="275" y="404" width="190" height="58" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+    <text x="370" y="426" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9f1239">断点 2：独立性缺口</text>
+    <text x="370" y="446" text-anchor="middle" font-size="10.5" fill="#5b6770">任命者即被监督者</text>
+
+    <rect x="505" y="404" width="190" height="58" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+    <text x="600" y="426" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9f1239">断点 3：信息缺口</text>
+    <text x="600" y="446" text-anchor="middle" font-size="10.5" fill="#5b6770">董事会难以逐笔审议</text>
+
+    <rect x="735" y="404" width="190" height="58" rx="8" fill="#fbe9ee" stroke="#9f1239" stroke-width="1"/>
+    <text x="830" y="426" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9f1239">断点 4：穿透缺口</text>
+    <text x="830" y="446" text-anchor="middle" font-size="10.5" fill="#5b6770">外部管理人层层嵌套</text>
+  </g>
+
+  <!-- accountability toolkit -->
+  <rect x="45" y="510" width="1110" height="180" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="70" y="544" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" fill="#0f766e">问责工具箱 / Accountability toolkit</text>
+  <text x="70" y="568" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#5b6770">没有一种工具能同时证明财务回报、治理质量与产业政策效果；关键是独立质疑者是否存在。</text>
+
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="70" y="590" width="190" height="72" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+    <text x="165" y="614" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17202a">审计与年报</text>
+    <text x="165" y="634" text-anchor="middle" font-size="10.5" fill="#5b6770">财务数据 / 合并报表</text>
+    <text x="165" y="650" text-anchor="middle" font-size="10.5" fill="#5b6770">独立审计是前提</text>
+
+    <rect x="280" y="590" width="190" height="72" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+    <text x="375" y="614" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17202a">政治与行政监督</text>
+    <text x="375" y="634" text-anchor="middle" font-size="10.5" fill="#5b6770">CEDA / 审计机关</text>
+    <text x="375" y="650" text-anchor="middle" font-size="10.5" fill="#5b6770">授权与罢免</text>
+
+    <rect x="490" y="590" width="190" height="72" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+    <text x="585" y="614" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17202a">市场纪律</text>
+    <text x="585" y="634" text-anchor="middle" font-size="10.5" fill="#5b6770">信用评级 / 债券利差</text>
+    <text x="585" y="650" text-anchor="middle" font-size="10.5" fill="#5b6770">衡量偿债，不衡量发展</text>
+
+    <rect x="700" y="590" width="190" height="72" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+    <text x="795" y="614" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17202a">自愿标准</text>
+    <text x="795" y="634" text-anchor="middle" font-size="10.5" fill="#5b6770">圣地亚哥原则 / GIPS</text>
+    <text x="795" y="650" text-anchor="middle" font-size="10.5" fill="#5b6770">共同语言，无执法力</text>
+
+    <rect x="910" y="590" width="220" height="72" rx="8" fill="#fff7e6" stroke="#b7791f" stroke-width="1.5"/>
+    <text x="1020" y="614" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b7791f">SALM / 合并资产负债表</text>
+    <text x="1020" y="634" text-anchor="middle" font-size="10.5" fill="#5b6770">基金 + 央行 + 财政 + 担保</text>
+    <text x="1020" y="650" text-anchor="middle" font-size="10.5" fill="#5b6770">识别重复计算与隐性负债</text>
+  </g>
+
+  <text x="45" y="738" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#7b8794">治理不是“去政治化”，而是把政治授权写成可审计的任务，并让独立机构检验。</text>
+  <text x="45" y="762" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#7b8794">World Business History contributors · CC0 1.0 · 原创机制示意图</text>
+</svg>
+

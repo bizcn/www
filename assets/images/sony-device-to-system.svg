@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 从设备公司到娱乐系统</title>
+  <desc id="desc">索尼从晶体管、磁带与显示技术，经微型化和品牌扩展到格式、音乐和电影内容；供应链连接矿产、组装劳动和电子废物。Sony expands from transistors, tape and displays through miniaturization and branding to formats, music and film, while supply chains link minerals, assembly labor and e-waste.</desc>
+  <metadata>Original CC0-1.0 diagram. No product photographs or trademarks.</metadata>
+  <rect width="1200" height="760" fill="#f5f3ee"/>
+  <text x="64" y="68" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">从设备公司到娱乐系统</text>
+  <text x="64" y="106" font-family="Arial, sans-serif" font-size="21" fill="#607580">DEVICE → FORMAT → CONTENT · 示意图</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#197a78"/></marker></defs>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <rect x="100" y="175" width="1000" height="100" rx="18" fill="#132b3a"/><text x="600" y="222" font-size="28" fill="#fff">电子技术：晶体管 · 磁带 · 显示 · 影像</text><text x="600" y="252" font-size="17" fill="#badbd6">ELECTRONIC FOUNDATIONS</text>
+    <rect x="170" y="305" width="860" height="100" rx="18" fill="#197a78"/><text x="600" y="352" font-size="28" fill="#fff">微型化 · 工业设计 · 全球品牌</text><text x="600" y="382" font-size="17" fill="#d6efeb">MINIATURIZATION · DESIGN · BRAND</text>
+    <rect x="240" y="435" width="720" height="100" rx="18" fill="#4d8690"/><text x="600" y="482" font-size="28" fill="#fff">格式标准：Betamax · CD · DVD</text><text x="600" y="512" font-size="17" fill="#e4f3f4">FORMATS AND NETWORK EFFECTS</text>
+    <rect x="310" y="565" width="580" height="100" rx="18" fill="#d56b4a"/><text x="600" y="612" font-size="28" fill="#fff">音乐 · 电影 · 游戏内容</text><text x="600" y="642" font-size="17" fill="#ffe5dc">MUSIC · FILM · GAMES</text>
+  </g>
+  <g stroke="#197a78" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M600 280 V300"/><path d="M600 410 V430"/><path d="M600 540 V560"/></g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <text x="64" y="710" font-size="19" fill="#132b3a">供应链回流 / SUPPLY-CHAIN RETURN</text>
+    <text x="420" y="710" font-size="19" fill="#607580">矿产需求 → 组装劳动 → 电子废物 → 回收治理</text>
+  </g>
+</svg>

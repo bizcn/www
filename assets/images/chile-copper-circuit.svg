@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">智利铜的回路：矿山、国家与全球市场 / The Chilean copper circuit</title>
+  <desc id="desc">An original explanatory diagram of the Chilean copper economy: mines feed CODELCO, exports earn revenue for the state budget, and public spending returns to mining regions, with historical layers and price-cycle risks.</desc>
+  <defs>
+    <marker id="arrowCopper" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#B5651D"/>
+    </marker>
+    <marker id="arrowState" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1F4E5F"/>
+    </marker>
+    <marker id="arrowMarket" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3C6E47"/>
+    </marker>
+    <marker id="arrowWarning" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#A23B2A"/>
+    </marker>
+    <marker id="arrowLabor" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6B4C9A"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="800" fill="#F6F1E7"/>
+  <rect x="18" y="18" width="1164" height="764" fill="none" stroke="#D8CDBB" stroke-width="2"/>
+
+  <text x="50" y="54" font-family="Georgia, 'Noto Serif SC', serif" font-size="26" font-weight="700" fill="#1E2A2A">智利铜的回路：矿山、国家与全球市场</text>
+  <text x="50" y="80" font-family="Georgia, 'Noto Serif SC', serif" font-size="15" fill="#5B5348">The Chilean copper circuit: mines, state and world markets · an explanatory diagram, not a map or historical photograph</text>
+  <line x1="50" y1="94" x2="1150" y2="94" stroke="#B5651D" stroke-width="2"/>
+
+  <!-- Mines -->
+  <rect x="40" y="190" width="230" height="150" rx="8" fill="#FFF8EC" stroke="#B5651D" stroke-width="2"/>
+  <text x="155" y="218" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#8A4A14">大型铜矿 / Mines</text>
+  <text x="155" y="242" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#3A332B">丘基卡马塔 Chuquicamata</text>
+  <text x="155" y="262" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#3A332B">埃尔特尼恩特 El Teniente</text>
+  <text x="155" y="282" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#3A332B">安迪纳 Andina · 其他矿区</text>
+  <text x="155" y="310" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#6B6257">矿石 → 精矿 → 阴极铜</text>
+  <text x="155" y="327" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#6B6257">ore → concentrate → cathode</text>
+
+  <!-- CODELCO -->
+  <rect x="330" y="175" width="230" height="145" rx="8" fill="#EAF2F4" stroke="#1F4E5F" stroke-width="2"/>
+  <text x="445" y="203" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#1F4E5F">CODELCO (1976)</text>
+  <text x="445" y="227" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#263A40">国有企业 / state-owned</text>
+  <text x="445" y="247" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#263A40">生产 · 投资 · 债务</text>
+  <text x="445" y="267" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#263A40">production · investment · debt</text>
+  <text x="445" y="294" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#4C5B60">利润、税收与再投资</text>
+  <text x="445" y="310" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#4C5B60">profits, taxes and reinvestment</text>
+
+  <!-- Export markets -->
+  <rect x="640" y="95" width="260" height="125" rx="8" fill="#EDF4EA" stroke="#3C6E47" stroke-width="2"/>
+  <text x="770" y="123" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#2C5535">出口市场 / Export markets</text>
+  <text x="770" y="150" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#33402F">中国 China · 欧洲 Europe</text>
+  <text x="770" y="171" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" fill="#33402F">美国 United States · 其他亚洲</text>
+  <text x="770" y="196" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#5A6754">价格由全球市场决定 / price-taking</text>
+
+  <!-- State budget -->
+  <rect x="640" y="295" width="260" height="125" rx="8" fill="#E8EFF1" stroke="#1F4E5F" stroke-width="2"/>
+  <text x="770" y="323" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#1F4E5F">国家财政 / State budget</text>
+  <text x="770" y="349" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12" fill="#263A40">税收 · 权利金 · CODELCO 上缴</text>
+  <text x="770" y="368" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12" fill="#263A40">taxes · royalties · transfers</text>
+  <text x="770" y="394" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#4C5B60">汇率、预算与稳定基金 / FX and fiscal rules</text>
+
+  <!-- Social spending -->
+  <rect x="930" y="295" width="220" height="125" rx="8" fill="#F6ECEE" stroke="#A23B2A" stroke-width="2"/>
+  <text x="1040" y="323" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#8E3223">社会支出 / Public spending</text>
+  <text x="1040" y="349" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12" fill="#4A3330">教育 · 卫生 · 养老金</text>
+  <text x="1040" y="368" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12" fill="#4A3330">education · health · pensions</text>
+  <text x="1040" y="394" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#6B5A56">地方与矿区发展 / regions</text>
+
+  <!-- Arrows main -->
+  <line x1="270" y1="262" x2="326" y2="245" stroke="#B5651D" stroke-width="3" marker-end="url(#arrowCopper)"/>
+  <text x="298" y="240" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.5" fill="#8A4A14">矿石 ore</text>
+
+  <line x1="560" y1="215" x2="636" y2="175" stroke="#3C6E47" stroke-width="3" marker-end="url(#arrowMarket)"/>
+  <text x="603" y="184" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.5" fill="#2C5535">销售 sales</text>
+
+  <line x1="770" y1="220" x2="770" y2="291" stroke="#1F4E5F" stroke-width="3" marker-end="url(#arrowState)"/>
+  <text x="782" y="262" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.5" fill="#1F4E5F">出口收入 revenue</text>
+
+  <line x1="900" y1="357" x2="926" y2="357" stroke="#A23B2A" stroke-width="3" marker-end="url(#arrowWarning)"/>
+  <text x="913" y="345" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10" fill="#8E3223">预算</text>
+
+  <path d="M 1040 420 L 1040 472 L 155 472 L 155 344" fill="none" stroke="#3C6E47" stroke-width="2.4" stroke-dasharray="8 5" marker-end="url(#arrowMarket)"/>
+  <text x="600" y="463" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11" fill="#2C5535">公共品、基础设施与矿区支出回流 / public goods and regional spending</text>
+
+  <path d="M 640 340 C 600 340 590 315 564 305" fill="none" stroke="#1F4E5F" stroke-width="2.4" stroke-dasharray="7 4" marker-end="url(#arrowState)"/>
+  <text x="606" y="333" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10" fill="#1F4E5F">再投资 reinvestment</text>
+
+  <!-- Labour -->
+  <rect x="40" y="375" width="230" height="100" rx="8" fill="#F0EAFA" stroke="#6B4C9A" stroke-width="2"/>
+  <text x="155" y="401" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="14" font-weight="700" fill="#553B80">矿工工会 / Miners' unions</text>
+  <text x="155" y="423" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.8" fill="#3F3355">工资 · 安全 · 公司城镇</text>
+  <text x="155" y="441" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.8" fill="#3F3355">wages · safety · company towns</text>
+  <text x="155" y="461" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.2" fill="#5B4A73">罢工与“生产更多”动员 / strikes</text>
+  <path d="M 270 412 C 300 412 305 370 326 355" fill="none" stroke="#6B4C9A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowLabor)"/>
+
+  <!-- Price cycle -->
+  <rect x="330" y="370" width="230" height="105" rx="8" fill="#FBF0E6" stroke="#A23B2A" stroke-width="2"/>
+  <text x="445" y="396" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="14" font-weight="700" fill="#8E3223">铜价周期 / Price cycle</text>
+  <text x="445" y="418" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.8" fill="#4A3330">繁荣 → 扩张 → 低迷</text>
+  <text x="445" y="436" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.8" fill="#4A3330">boom → expansion → bust</text>
+  <text x="445" y="457" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11" fill="#6B5A56">顺周期收入 / procyclical revenue</text>
+  <path d="M 445 370 L 445 324" stroke="#A23B2A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowWarning)"/>
+  <path d="M 560 420 C 600 420 610 405 636 400" fill="none" stroke="#A23B2A" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowWarning)"/>
+
+  <!-- Historical band -->
+  <text x="50" y="522" font-family="Georgia, 'Noto Serif SC', serif" font-size="16" font-weight="700" fill="#1E2A2A">历史层 / Historical layers</text>
+  <line x1="50" y1="532" x2="1150" y2="532" stroke="#D8CDBB" stroke-width="1.5"/>
+
+  <rect x="40" y="548" width="208" height="118" rx="6" fill="#FFF8EC" stroke="#B5651D" stroke-width="1.5"/>
+  <text x="144" y="571" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="700" fill="#8A4A14">1904–1971</text>
+  <text x="144" y="592" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#3A332B">美国公司时代</text>
+  <text x="144" y="609" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#3A332B">Anaconda · Kennecott</text>
+  <text x="144" y="630" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#6B6257">飞地矿山、公司城镇</text>
+  <text x="144" y="647" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#6B6257">enclave mines, company towns</text>
+
+  <rect x="270" y="548" width="208" height="118" rx="6" fill="#EAF2F4" stroke="#1F4E5F" stroke-width="1.5"/>
+  <text x="374" y="571" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="700" fill="#1F4E5F">1967–1971</text>
+  <text x="374" y="592" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#263A40">“智利化” / Chileanization</text>
+  <text x="374" y="609" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#263A40">国家购入 51% 股份</text>
+  <text x="374" y="630" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#4C5B60">合资、谈判与税收改革</text>
+  <text x="374" y="647" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#4C5B60">joint ventures and tax reform</text>
+
+  <rect x="500" y="548" width="208" height="118" rx="6" fill="#FBF0E6" stroke="#A23B2A" stroke-width="1.5"/>
+  <text x="604" y="571" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="700" fill="#8E3223">1971–1973</text>
+  <text x="604" y="592" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#4A3330">全面国有化</text>
+  <text x="604" y="609" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#4A3330">nationalisation</text>
+  <text x="604" y="630" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#6B5A56">账面价值减超额利润</text>
+  <text x="604" y="647" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#6B5A56">book value minus excess profits</text>
+
+  <rect x="730" y="548" width="208" height="118" rx="6" fill="#EDF4EA" stroke="#3C6E47" stroke-width="1.5"/>
+  <text x="834" y="571" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="700" fill="#2C5535">1973–1990</text>
+  <text x="834" y="592" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#33402F">皮诺切特时期</text>
+  <text x="834" y="609" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#33402F">CODELCO 保留，私营开放</text>
+  <text x="834" y="630" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#5A6754">state company + private mining</text>
+  <text x="834" y="647" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#5A6754">1976 年成立 CODELCO</text>
+
+  <rect x="960" y="548" width="190" height="118" rx="6" fill="#F0EAFA" stroke="#6B4C9A" stroke-width="1.5"/>
+  <text x="1055" y="571" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="700" fill="#553B80">1990–2010s</text>
+  <text x="1055" y="592" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#3F3355">扩张与停滞</text>
+  <text x="1055" y="609" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#3F3355">expansion and plateau</text>
+  <text x="1055" y="630" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#5B4A73">品位下降、投资不足</text>
+  <text x="1055" y="647" text-anchor="middle" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.8" fill="#5B4A73">grade decline, weak investment</text>
+
+  <text x="50" y="700" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.5" fill="#6B6257">原创机制示意图，不是历史照片、古地图或考古证据。箭头表示机制关系，不表示精确流量或会计恒等式。</text>
+  <text x="50" y="719" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10.5" fill="#6B6257">Original explanatory diagram, not a historical photograph, ancient map or archaeological evidence. Arrows show mechanisms, not exact flows or accounting identities.</text>
+  <text x="50" y="744" font-family="Arial, 'Noto Sans SC', sans-serif" font-size="10" fill="#8A8175">A Thousand Gold · CC0 1.0 · 2026</text>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">代尼兹利家纺出口链：从棉田到欧洲货架</title>
+  <desc id="desc">示意图展示棉花种植、轧花与纱线合作社、纺纱织造、染整与家纺车间、出口中间商、欧洲与美国零售品牌六个环节，并标出订单、规格、价格与风险在链条中的位置。</desc>
+  <rect width="1200" height="780" fill="#f7f4ee"/>
+  <text x="60" y="58" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#1f2933">代尼兹利家纺出口链：从棉田到欧洲货架</text>
+  <text x="60" y="92" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#52606d">订单、规格与价格从右向左传，棉包与成品从左向右走；本地集群的竞争力藏在两者之间的每一次转手。</text>
+  <text x="60" y="122" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#7b8794">1980年代出口导向转型后的典型链条；箭头不表示单一企业的所有权，而表示货物与信息的流向。</text>
+
+  <!-- chain nodes -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="60" y="170" width="150" height="120" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="135" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">棉农</text>
+    <text x="135" y="222" text-anchor="middle" font-size="12.5" fill="#52606d">门德列斯河谷</text>
+    <text x="135" y="242" text-anchor="middle" font-size="12.5" fill="#52606d">小农与家庭农场</text>
+    <text x="135" y="266" text-anchor="middle" font-size="12" fill="#9f1239">价格随世界棉价</text>
+
+    <rect x="250" y="170" width="150" height="120" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="325" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">轧花与纱线</text>
+    <text x="325" y="222" text-anchor="middle" font-size="12.5" fill="#52606d">轧花厂、合作社</text>
+    <text x="325" y="242" text-anchor="middle" font-size="12.5" fill="#52606d">1940年代起的纱线</text>
+    <text x="325" y="262" text-anchor="middle" font-size="12.5" fill="#52606d"> 合作社传统</text>
+
+    <rect x="440" y="170" width="150" height="120" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="515" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">纺纱与织造</text>
+    <text x="515" y="222" text-anchor="middle" font-size="12.5" fill="#52606d">大型厂与车间</text>
+    <text x="515" y="242" text-anchor="middle" font-size="12.5" fill="#52606d">毛巾、浴袍、</text>
+    <text x="515" y="262" text-anchor="middle" font-size="12.5" fill="#52606d">床品的坯布</text>
+
+    <rect x="630" y="170" width="150" height="120" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="705" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">染整与成品</text>
+    <text x="705" y="222" text-anchor="middle" font-size="12.5" fill="#52606d">染色、印花、</text>
+    <text x="705" y="242" text-anchor="middle" font-size="12.5" fill="#52606d">缝边、修剪、</text>
+    <text x="705" y="262" text-anchor="middle" font-size="12.5" fill="#52606d">贴标与包装</text>
+
+    <rect x="820" y="170" width="150" height="120" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="895" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">出口中间商</text>
+    <text x="895" y="222" text-anchor="middle" font-size="12.5" fill="#52606d">贸易行、出口商</text>
+    <text x="895" y="242" text-anchor="middle" font-size="12.5" fill="#52606d">与大型厂外贸部</text>
+    <text x="895" y="266" text-anchor="middle" font-size="12" fill="#0f766e">掌握订单与信用证</text>
+
+    <rect x="1010" y="170" width="150" height="120" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+    <text x="1085" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">零售与品牌</text>
+    <text x="1085" y="222" text-anchor="middle" font-size="12.5" fill="#52606d">欧洲、美国</text>
+    <text x="1085" y="242" text-anchor="middle" font-size="12.5" fill="#52606d">连锁店与进口商</text>
+    <text x="1085" y="266" text-anchor="middle" font-size="12" fill="#9f1239">定义规格与交期</text>
+  </g>
+
+  <!-- arrows -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8d6e4f"/>
+    </marker>
+    <marker id="arrowBack" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <g stroke="#8d6e4f" stroke-width="2" fill="none">
+    <line x1="210" y1="230" x2="245" y2="230" marker-end="url(#arrow)"/>
+    <line x1="400" y1="230" x2="435" y2="230" marker-end="url(#arrow)"/>
+    <line x1="590" y1="230" x2="625" y2="230" marker-end="url(#arrow)"/>
+    <line x1="780" y1="230" x2="815" y2="230" marker-end="url(#arrow)"/>
+    <line x1="970" y1="230" x2="1005" y2="230" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" fill="#6b4f32">
+    <text x="227" y="218" text-anchor="middle">籽棉</text>
+    <text x="417" y="218" text-anchor="middle">皮棉/纱</text>
+    <text x="607" y="218" text-anchor="middle">坯布</text>
+    <text x="797" y="218" text-anchor="middle">成品</text>
+    <text x="987" y="218" text-anchor="middle">货柜</text>
+  </g>
+  <!-- reverse info arrow -->
+  <path d="M1005,310 C900,340 780,340 700,318 C620,298 540,300 470,318 C390,340 300,338 210,312" stroke="#0f766e" stroke-width="2" stroke-dasharray="7 5" fill="none" marker-end="url(#arrowBack)"/>
+  <text x="600" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#0f766e">订单、色卡、尺寸表、交期与折扣条款从零售端反向传回；越往左，信息越少，议价权越弱</text>
+
+  <!-- price panel -->
+  <rect x="60" y="380" width="1080" height="180" rx="12" fill="#fffdf8" stroke="#d9cbb3" stroke-width="1.5"/>
+  <text x="84" y="412" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#1f2933">价格在哪里被决定？</text>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#52606d">
+    <text x="84" y="444">① 零售端：吊牌价、季节折扣、品牌溢价</text>
+    <text x="84" y="470">② 进口商：FOB价、数量、交期、验货标准</text>
+    <text x="84" y="496">③ 出口商：原料、工资、汇率、运费、融资成本</text>
+    <text x="84" y="522">④ 车间与家庭：计件单价、返工、空档期</text>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#1f2933">
+    <text x="620" y="444" font-weight="700">谁承担风险？</text>
+    <text x="620" y="470">汇率突变 → 出口商与进口商重新议价</text>
+    <text x="620" y="496">订单取消 → 车间停线、家庭计件收入归零</text>
+    <text x="620" y="522">质量问题 → 返工成本压到最弱的一环</text>
+  </g>
+  <line x1="590" y1="420" x2="590" y2="540" stroke="#e2d6c3" stroke-width="1"/>
+
+  <!-- shocks -->
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="60" y="590" width="330" height="100" rx="10" fill="#fdf2e9" stroke="#e8c9a8"/>
+    <text x="80" y="618" font-size="15" font-weight="700" fill="#9a3412">汇率与通胀</text>
+    <text x="80" y="642" font-size="12.5" fill="#6b4f32">里拉贬值提高出口价格竞争力，</text>
+    <text x="80" y="662" font-size="12.5" fill="#6b4f32">却同时抬高进口纱线与机器的成本。</text>
+
+    <rect x="410" y="590" width="330" height="100" rx="10" fill="#eef6f4" stroke="#b7d8d2"/>
+    <text x="430" y="618" font-size="15" font-weight="700" fill="#0f5f57">配额与贸易规则</text>
+    <text x="430" y="642" font-size="12.5" fill="#315f5a">多纤维协定下的配额租金，</text>
+    <text x="430" y="662" font-size="12.5" fill="#315f5a">在2005年取消后变成全面价格竞争。</text>
+
+    <rect x="760" y="590" width="380" height="100" rx="10" fill="#f3f0f9" stroke="#cfc4e2"/>
+    <text x="780" y="618" font-size="15" font-weight="700" fill="#4c3575">运费与交期</text>
+    <text x="780" y="642" font-size="12.5" fill="#55446f">代尼兹利到伊兹密尔港约300公里；</text>
+    <text x="780" y="662" font-size="12.5" fill="#55446f">陆运、港口拥堵与船期决定能否赶上上架日。</text>
+  </g>
+
+  <text x="60" y="738" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#7b8794">原创示意图，CC0。依据 Özgür (2005)、Özcan (1997)、Pınarcıoğlu (1998) 与土耳其贸易部 (2022) 的链条描述绘制；不是统计图，也不表示单一企业的实际组织。</text>
+</svg>

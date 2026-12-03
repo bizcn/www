@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">The Kongo trade circuit: shells, cloth, slaves and the cross</title>
+  <desc id="desc">A schematic of the Kingdom of Kongo: the court and provinces at Mbanza Kongo, inland copper, ivory, raffia cloth and captives, the coastal port of Mpinda, and European merchants, linked by tribute, trade, mission and slave exports, with the 1665 battle of Mbwila and the civil-war fragmentation marked.</desc>
+  <defs>
+    <marker id="brownArrow" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#8a5a2b"/>
+    </marker>
+    <marker id="blueArrow" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#2f5d7c"/>
+    </marker>
+    <marker id="redArrow" markerWidth="11" markerHeight="11" refX="8" refY="5.5" orient="auto">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#a33b2a"/>
+    </marker>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf3df"/>
+      <stop offset="100%" stop-color="#efe0c0"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f9fc"/>
+      <stop offset="100%" stop-color="#d8e9f1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf7ef"/>
+  <text x="50" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#2b2118">The Kongo trade circuit</text>
+  <text x="50" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#6b5a45">Shells, cloth, slaves and the cross — an original mechanism schematic, not a historical map</text>
+
+  <!-- Flow band -->
+  <rect x="30" y="120" width="1140" height="205" rx="16" fill="url(#land)" stroke="#c9b38c" stroke-width="2"/>
+  <text x="50" y="146" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b4b22">TRIBUTE, TRADE AND EXPORT</text>
+
+  <!-- A: capital -->
+  <rect x="40" y="158" width="240" height="150" rx="12" fill="#fff8e8" stroke="#8a5a2b" stroke-width="3"/>
+  <text x="160" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Mbanza Kongo</text>
+  <text x="160" y="214" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">capital and court</text>
+  <text x="160" y="240" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5a45">Manikongo and provinces</text>
+  <text x="160" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5a45">Soyo · Mbata · Nsundi · Mpangu</text>
+  <text x="160" y="288" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8a6a42">governors, courts, tolls</text>
+
+  <!-- B: interior -->
+  <rect x="340" y="158" width="260" height="150" rx="12" fill="#fffaf0" stroke="#b48b4e" stroke-width="2"/>
+  <text x="470" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Interior production</text>
+  <text x="470" y="214" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">copper · ivory · raffia cloth</text>
+  <text x="470" y="240" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5a45">food, salt, crafts, war captives</text>
+  <text x="470" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#6b5a45">provincial lords and village chiefs</text>
+  <text x="470" y="288" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8a6a42">labour: farming, mining, weaving</text>
+
+  <!-- C: coast -->
+  <rect x="660" y="158" width="220" height="150" rx="12" fill="url(#sea)" stroke="#2f5d7c" stroke-width="3"/>
+  <text x="770" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1f4358">Mpinda</text>
+  <text x="770" y="214" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#41677d">Soyo coast port</text>
+  <text x="770" y="240" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#41677d">customs and royal agents</text>
+  <text x="770" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#41677d">slaves, copper, ivory, cloth out</text>
+  <text x="770" y="288" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">salt, shells, European goods in</text>
+
+  <!-- D: Europeans -->
+  <rect x="940" y="158" width="220" height="150" rx="12" fill="#fdf1ec" stroke="#a33b2a" stroke-width="3"/>
+  <text x="1050" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#7a2a1e">European merchants</text>
+  <text x="1050" y="214" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#8a4a3a">Portuguese, Dutch, English</text>
+  <text x="1050" y="240" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#8a4a3a">cloth, metal, wine, firearms</text>
+  <text x="1050" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" fill="#8a4a3a">priests, books, images</text>
+  <text x="1050" y="288" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8a4a3a">Atlantic shipping and credit</text>
+
+  <!-- A-B arrows -->
+  <line x1="282" y1="215" x2="336" y2="215" stroke="#8a5a2b" stroke-width="3" marker-end="url(#brownArrow)"/>
+  <line x1="336" y1="250" x2="282" y2="250" stroke="#8a5a2b" stroke-width="3" marker-end="url(#brownArrow)"/>
+  <text x="309" y="203" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#6b4b22">tribute</text>
+  <text x="309" y="270" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#6b4b22">protection</text>
+
+  <!-- B-C arrows -->
+  <line x1="602" y1="215" x2="656" y2="215" stroke="#8a5a2b" stroke-width="3" marker-end="url(#brownArrow)"/>
+  <line x1="656" y1="250" x2="602" y2="250" stroke="#8a5a2b" stroke-width="3" marker-end="url(#brownArrow)"/>
+  <text x="629" y="203" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#6b4b22">trade</text>
+  <text x="629" y="270" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#6b4b22">imports</text>
+
+  <!-- C-D arrows -->
+  <line x1="882" y1="215" x2="936" y2="215" stroke="#a33b2a" stroke-width="3" marker-end="url(#redArrow)"/>
+  <line x1="936" y1="250" x2="882" y2="250" stroke="#2f5d7c" stroke-width="3" marker-end="url(#blueArrow)"/>
+  <text x="909" y="203" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#7a2a1e">slaves, ivory</text>
+  <text x="909" y="270" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" fill="#1f4358">cloth, firearms</text>
+
+  <!-- Connectors to lower panels -->
+  <line x1="160" y1="308" x2="160" y2="382" stroke="#8a5a2b" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#brownArrow)"/>
+  <line x1="470" y1="308" x2="470" y2="382" stroke="#2f5d7c" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#blueArrow)"/>
+  <line x1="770" y1="308" x2="770" y2="382" stroke="#a33b2a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#redArrow)"/>
+  <line x1="1050" y1="308" x2="1050" y2="382" stroke="#a33b2a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#redArrow)"/>
+
+  <!-- Panel 1 -->
+  <rect x="40" y="384" width="240" height="190" rx="14" fill="#fff8e8" stroke="#8a5a2b" stroke-width="2"/>
+  <text x="64" y="416" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Royal fisc</text>
+  <text x="64" y="446" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">nzimbu shells: payments,</text>
+  <text x="64" y="466" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">fines and bridewealth</text>
+  <text x="64" y="492" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">raffia cloth: tribute and money</text>
+  <text x="64" y="518" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">crown first purchase;</text>
+  <text x="64" y="538" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">chiefs levy tolls</text>
+  <text x="64" y="562" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" fill="#8a6a42">Revenue funds court and war</text>
+
+  <!-- Panel 2 -->
+  <rect x="340" y="384" width="260" height="190" rx="14" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="364" y="416" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1f4358">Mission and writing</text>
+  <text x="364" y="446" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#41677d">baptism, churches, bishops</text>
+  <text x="364" y="472" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#41677d">Portuguese letters to Lisbon</text>
+  <text x="364" y="498" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#41677d">Christian legitimacy beyond</text>
+  <text x="364" y="518" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#41677d">local spirits</text>
+  <text x="364" y="544" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#41677d">later: the Antonian movement</text>
+  <text x="364" y="566" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" fill="#41677d">The cross becomes Kongolese</text>
+
+  <!-- Panel 3 -->
+  <rect x="660" y="384" width="500" height="190" rx="14" fill="#fdf1ec" stroke="#a33b2a" stroke-width="2"/>
+  <text x="684" y="416" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#7a2a1e">Atlantic demand reshapes politics</text>
+  <text x="684" y="446" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#8a4a3a">slaves become the main export for European goods</text>
+  <text x="684" y="472" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#8a4a3a">freeborn Kongos protected at first; the rule erodes</text>
+  <text x="684" y="498" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#8a4a3a">captives, ports and European credit mean power</text>
+  <text x="684" y="524" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#8a4a3a">firearms can strengthen the centre or arm a provincial rival</text>
+  <text x="684" y="550" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#8a4a3a">tribute at home, slaves and scarce goods abroad: a double fisc</text>
+  <text x="684" y="570" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" fill="#8a4a3a">Dependence grows as the Atlantic market sets prices</text>
+
+  <!-- 1665 band -->
+  <rect x="40" y="606" width="1120" height="132" rx="14" fill="#f9e7df" stroke="#a33b2a" stroke-width="2"/>
+  <text x="68" y="642" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#7a2a1e">1665: Mbwila and after</text>
+  <text x="68" y="672" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" fill="#8a4a3a">King António I killed in battle against Portugal; the army is broken</text>
+  <text x="68" y="698" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" fill="#8a4a3a">civil war, rival kings, and provinces that widen their autonomy</text>
+  <text x="68" y="724" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" fill="#8a4a3a">by 1700: competing power centres, not one central state</text>
+  <text x="760" y="672" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a2a1e">dashed red arrows = slave exports and war</text>
+  <text x="760" y="698" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a2a1e">brown = tribute and trade</text>
+  <text x="760" y="724" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a2a1e">blue = mission, imports and literacy</text>
+
+  <text x="50" y="775" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" fill="#6b5a45">Original schematic by A Thousand Gold contributors, CC0 1.0. Not a historical map; it does not measure trade volumes or territory.</text>
+</svg>

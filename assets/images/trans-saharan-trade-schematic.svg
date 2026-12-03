@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：盐板从塔加扎向南，经水源与代理节点换得黄金；商队、向导、矿工和关卡共同决定成本。Schematic: salt slabs move south from Taghaza through water and agency nodes to be exchanged for gold; labour and tolls shape cost.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. Conceptual route, not a map or fixed exchange rate.</metadata>
+  <defs><marker id="salt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#315b72"/></marker><marker id="gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#986638"/></marker></defs>
+  <rect width="1200" height="760" fill="#f3ebda"/>
+  <text x="65" y="72" font-family="serif" font-size="36" fill="#20313a">跨撒哈拉：双向物流与成本 / Trans-Saharan movement</text>
+  <text x="65" y="108" font-family="sans-serif" font-size="18" fill="#66737a">路线与兑换均为示意，非固定比例 / Route and exchange are schematic</text>
+  <g font-family="sans-serif" fill="#20313a">
+    <g fill="#fffdf8" stroke="#315b72" stroke-width="3"><rect x="70" y="185" width="230" height="145" rx="16"/><rect x="375" y="185" width="230" height="145" rx="16"/><rect x="680" y="185" width="230" height="145" rx="16"/><rect x="920" y="185" width="220" height="145" rx="16"/></g>
+    <g font-size="24" text-anchor="middle"><text x="185" y="235">塔加扎</text><text x="185" y="271" font-size="18">盐产地 / Taghaza</text><text x="490" y="235">绿洲节点</text><text x="490" y="271" font-size="18">水与向导</text><text x="795" y="235">廷巴克图</text><text x="795" y="271" font-size="18">市场与税收</text><text x="1030" y="235">南部腹地</text><text x="1030" y="271" font-size="18">黄金与象牙</text></g>
+    <path d="M300 238H370" stroke="#315b72" stroke-width="5" fill="none" marker-end="url(#salt)"/><path d="M605 238H675" stroke="#315b72" stroke-width="5" fill="none" marker-end="url(#salt)"/><path d="M910 238H915" stroke="#315b72" stroke-width="5" fill="none" marker-end="url(#salt)"/>
+    <path d="M1130 300V395H185V335" stroke="#986638" stroke-width="5" fill="none" marker-end="url(#gold)"/>
+    <text x="670" y="424" text-anchor="middle" font-size="22" fill="#986638">黄金北运；盐南运 / Gold north, salt south</text>
+    <g fill="#ead8cf" stroke="#986638" stroke-width="2"><rect x="70" y="490" width="325" height="145" rx="14"/><rect x="437" y="490" width="325" height="145" rx="14"/><rect x="805" y="490" width="325" height="145" rx="14"/></g>
+    <g font-size="21" text-anchor="middle"><text x="232" y="538">矿工与盐工</text><text x="232" y="575" font-size="17">劳动 / Labour</text><text x="600" y="538">向导、驼夫与代理</text><text x="600" y="575" font-size="17">信息与运输</text><text x="967" y="538">关卡与市场</text><text x="967" y="575" font-size="17">税收与交换</text></g>
+    <text x="600" y="700" text-anchor="middle" font-size="20">价格差主要来自运输、风险、水源与征税，而非单纯信息不对称</text>
+  </g>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">资本的货舱：石油收入、主权基金与科技资产</title>
+  <desc id="desc">示意图展示石油收入进入PIF、Mubadala与ADIA，再分配到上市股权、私人科技资产、国内产业平台与基础设施，并通过退出、分红与借款回到基金。</desc>
+  <rect width="1200" height="760" fill="#f7f4ee"/>
+  <text x="60" y="58" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#17202a">资本的货舱：石油收入、主权基金与科技资产</text>
+  <text x="60" y="92" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#5b6770">石油美元不是终点，而是一组需要被投资的资产；不同的基金使命，装进不同的货物。</text>
+  <text x="60" y="120" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#7b8794">箭头表示资金与权利流向，不是统计图；不表示任何一只基金的实际配置。</text>
+
+  <!-- column labels -->
+  <text x="120" y="170" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#9f1239">收入</text>
+  <text x="430" y="170" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#9f1239">基金</text>
+  <text x="760" y="170" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#9f1239">资产</text>
+  <text x="1060" y="170" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="700" fill="#9f1239">权利</text>
+
+  <!-- oil revenue -->
+  <rect x="50" y="210" width="200" height="150" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+  <text x="150" y="244" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#17202a">石油收入</text>
+  <text x="150" y="270" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#5b6770">Oil revenue</text>
+  <text x="150" y="300" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">美元计价出口</text>
+  <text x="150" y="322" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">财政 + 基金 + 储备</text>
+
+  <!-- funds -->
+  <rect x="320" y="200" width="220" height="230" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="430" y="232" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" fill="#0f766e">主权基金</text>
+  <text x="430" y="256" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">Sovereign funds</text>
+
+  <rect x="338" y="275" width="184" height="42" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="430" y="294" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">PIF · 沙特</text>
+  <text x="430" y="310" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" fill="#5b6770">开发 + 国际战略资产</text>
+
+  <rect x="338" y="325" width="184" height="42" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="430" y="344" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">Mubadala · 阿布扎比</text>
+  <text x="430" y="360" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" fill="#5b6770">商业化组合 + 战略期权</text>
+
+  <rect x="338" y="375" width="184" height="42" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="1"/>
+  <text x="430" y="394" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#17202a">ADIA · 阿布扎比</text>
+  <text x="430" y="410" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" fill="#5b6770">储蓄型长期配置</text>
+
+  <!-- assets -->
+  <rect x="650" y="200" width="260" height="66" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+  <text x="672" y="226" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" fill="#17202a">上市股权与债券</text>
+  <text x="672" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">Listed equity · bonds · liquidity</text>
+
+  <rect x="650" y="282" width="260" height="66" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+  <text x="672" y="308" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" fill="#17202a">私人科技资产</text>
+  <text x="672" y="330" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">Private tech · VC · PE · control stakes</text>
+
+  <rect x="650" y="364" width="260" height="66" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+  <text x="672" y="390" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" fill="#17202a">国内产业平台</text>
+  <text x="672" y="412" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">Alat · Lucid · giga-projects</text>
+
+  <rect x="650" y="446" width="260" height="66" rx="10" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+  <text x="672" y="472" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" fill="#17202a">基础设施与房地产</text>
+  <text x="672" y="494" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#5b6770">Airports · ports · real estate · utilities</text>
+
+  <!-- claims -->
+  <rect x="960" y="250" width="190" height="150" rx="12" fill="#fff7e6" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="1055" y="282" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#b7791f">买到了什么？</text>
+  <text x="1055" y="310" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">股权与投票权</text>
+  <text x="1055" y="334" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">现金流与分红</text>
+  <text x="1055" y="358" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">信息权与董事会席位</text>
+  <text x="1055" y="382" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">未来选择权</text>
+
+  <!-- arrows -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b7791f"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9f1239"/>
+    </marker>
+  </defs>
+
+  <line x1="250" y1="285" x2="314" y2="285" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="540" y1="240" x2="644" y2="235" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="540" y1="315" x2="644" y2="315" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="540" y1="395" x2="644" y2="395" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="540" y1="475" x2="644" y2="478" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="910" y1="325" x2="954" y2="325" stroke="#b7791f" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- returns loop -->
+  <rect x="320" y="520" width="590" height="90" rx="12" fill="#fff" stroke="#c9b99a" stroke-width="1.5"/>
+  <text x="345" y="550" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" fill="#17202a">回报、退出与再投资</text>
+  <text x="345" y="575" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#5b6770">分红、IPO、二级市场出售、资产回收 → 回到基金，进入下一轮配置</text>
+  <text x="345" y="596" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#9f1239">借款与杠杆：扩大投资能力，也增加利息与再融资压力</text>
+
+  <path d="M760 512 L760 610 L540 610 L540 512" fill="none" stroke="#b7791f" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowGold)"/>
+  <text x="650" y="635" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#b7791f">退出与分红回流</text>
+
+  <path d="M320 565 L280 565 L280 360 L314 360" fill="none" stroke="#9f1239" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowRed)"/>
+  <text x="268" y="480" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#9f1239" transform="rotate(-90 268 480)">借款 / 预算注入</text>
+
+  <!-- bottom note -->
+  <text x="60" y="706" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#7b8794">“货物”不是技术本身，而是对技术的索取权：股权、控制权、现金流与未来选择权。</text>
+  <text x="60" y="730" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" fill="#7b8794">World Business History contributors · CC0 1.0 · 原创机制示意图</text>
+</svg>

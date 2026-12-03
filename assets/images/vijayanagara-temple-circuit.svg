@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">The Vijayanagara temple circuit: land, labour, credit and ports</title>
+  <desc id="desc">An explanatory diagram of the Vijayanagara temple economy. Villages and reservoirs supply land, grain and labour to the palace and temple centre at Hampi; temple workshops and artisans produce cloth, metalwork and stone carving; festivals and pilgrimage generate consumption; the port of Bhatkal links the horse and cotton trade; royal taxation and the army sustain the system. Solid arrows show surplus and goods, dashed arrows show credit, protection and redistribution.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22303a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a33b32"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f6f6b"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b4f8a"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8375"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf8f1"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#d9cfbc" stroke-width="1.5"/>
+
+  <text x="52" y="58" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="25" fill="#22303a" font-weight="bold">The Vijayanagara temple circuit: land, labour, credit and ports</text>
+  <text x="52" y="86" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="15.5" fill="#5a5a52">维查耶那伽尔的神庙回路：土地、劳役、信贷与港口</text>
+  <line x1="52" y1="102" x2="1148" y2="102" stroke="#b8860b" stroke-width="2"/>
+  <text x="52" y="124" font-family="Georgia, serif" font-size="10.8" fill="#6b6355">Solid arrows: surplus and goods · Dashed arrows: credit, protection and redistribution</text>
+
+  <!-- protection bracket, drawn first so it sits behind the nodes -->
+  <path d="M 200 470 L 200 704 L 1000 704 L 1000 476" fill="none" stroke="#8a8375" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrowGray)"/>
+  <text x="600" y="696" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" fill="#6b6355">army and officials protect routes, markets and ports</text>
+
+  <!-- villages -->
+  <rect x="48" y="146" width="310" height="150" rx="6" fill="#eef2ee" stroke="#2f6f6b" stroke-width="1.8"/>
+  <text x="203" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#22303a">Villages, tanks and dry fields</text>
+  <text x="203" y="190" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">村庄、水库与干地</text>
+  <text x="203" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">land, grain, labour, livestock</text>
+  <text x="203" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">rent, corvée, irrigation upkeep</text>
+  <text x="203" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#2f6f6b">temples and chiefs hold estates</text>
+
+  <!-- Hampi centre -->
+  <rect x="430" y="146" width="340" height="150" rx="6" fill="#f3e7c9" stroke="#b8860b" stroke-width="2"/>
+  <text x="600" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#22303a">Hampi: palace, temples, bazaars</text>
+  <text x="600" y="190" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">汉皮：王宫、神庙与市场</text>
+  <text x="600" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">Virupaksha temple · royal treasury</text>
+  <text x="600" y="233" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">warehouses, workshops, merchants</text>
+  <text x="600" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#7a5b12">court and urban demand</text>
+
+  <!-- workshops -->
+  <rect x="842" y="146" width="310" height="150" rx="6" fill="#efeaf3" stroke="#6b4f8a" stroke-width="1.8"/>
+  <text x="997" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#22303a">Temple workshops and artisans</text>
+  <text x="997" y="190" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">神庙作坊与工匠街区</text>
+  <text x="997" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">weavers, smiths, masons, potters</text>
+  <text x="997" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">guilds / samayas; money tax</text>
+  <text x="997" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#6b4f8a">cloth, metal, stone, pots</text>
+
+  <!-- army -->
+  <rect x="48" y="330" width="310" height="140" rx="6" fill="#f8e7e4" stroke="#a33b32" stroke-width="1.8"/>
+  <text x="203" y="354" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#22303a">Royal taxation and army</text>
+  <text x="203" y="374" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">王室税收与军队</text>
+  <text x="203" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">land tax, tolls and tribute</text>
+  <text x="203" y="416" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">commanders hold villages</text>
+  <text x="203" y="434" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#a33b32">protects routes and ports</text>
+
+  <!-- temple estates -->
+  <rect x="430" y="330" width="340" height="140" rx="6" fill="#f6ead2" stroke="#b8860b" stroke-width="2"/>
+  <text x="600" y="354" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#22303a">Temple estates: land, rents, credit</text>
+  <text x="600" y="374" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">神庙地产：土地、地租与信贷</text>
+  <text x="600" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">endowments of land, villages, cash</text>
+  <text x="600" y="416" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">priests, dancers, guards, accountants</text>
+  <text x="600" y="434" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#7a5b12">loans to peasants and artisans</text>
+
+  <!-- port -->
+  <rect x="842" y="330" width="310" height="140" rx="6" fill="#e8eef5" stroke="#355f8a" stroke-width="1.8"/>
+  <text x="997" y="354" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#22303a">Port of Bhatkal and coastal trade</text>
+  <text x="997" y="374" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">巴特卡尔港与沿海贸易</text>
+  <text x="997" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">horses from Arabia and Persia</text>
+  <text x="997" y="416" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">cotton cloth, spices, rice, iron</text>
+  <text x="997" y="434" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#355f8a">Portuguese Goa after 1510</text>
+
+  <!-- festivals -->
+  <rect x="430" y="520" width="340" height="120" rx="6" fill="#f7efe3" stroke="#a33b32" stroke-width="1.8"/>
+  <text x="600" y="544" text-anchor="middle" font-family="Georgia, serif" font-size="14.5" font-weight="bold" fill="#22303a">Festivals, pilgrimage and consumption</text>
+  <text x="600" y="564" text-anchor="middle" font-family="Georgia, 'Songti SC', serif" font-size="12" fill="#4a463c">节庆、朝圣与消费</text>
+  <text x="600" y="588" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">nine-day festival; 250 buffaloes, 4,500 sheep</text>
+  <text x="600" y="606" text-anchor="middle" font-family="Georgia, serif" font-size="11.3" fill="#5d5a50">food, cloth, gifts, wages, seasonal markets</text>
+
+  <!-- horizontal arrows: villages and Hampi -->
+  <line x1="358" y1="205" x2="424" y2="205" stroke="#22303a" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <text x="391" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#a33b32">rent, grain</text>
+  <line x1="424" y1="250" x2="362" y2="250" stroke="#2f6f6b" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <text x="391" y="266" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#2f6f6b">credit, water</text>
+
+  <!-- horizontal arrows: workshops and Hampi -->
+  <line x1="842" y1="205" x2="776" y2="205" stroke="#22303a" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <text x="809" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#6b4f8a">cloth, metal</text>
+  <line x1="776" y1="250" x2="838" y2="250" stroke="#6b4f8a" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowPurple)"/>
+  <text x="809" y="266" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#6b4f8a">orders, wages</text>
+
+  <!-- vertical: Hampi to temple estates -->
+  <line x1="600" y1="296" x2="600" y2="324" stroke="#b8860b" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="610" y="316" font-family="Georgia, serif" font-size="10.3" fill="#7a5b12">endowments</text>
+
+  <!-- vertical: estates to festivals and back -->
+  <line x1="570" y1="470" x2="570" y2="514" stroke="#a33b32" stroke-width="2.4" marker-end="url(#arrowRed)"/>
+  <text x="580" y="497" font-family="Georgia, serif" font-size="10.3" fill="#a33b32">redistribution</text>
+  <line x1="650" y1="514" x2="650" y2="476" stroke="#6b4f8a" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowPurple)"/>
+  <text x="660" y="497" font-family="Georgia, serif" font-size="10.3" fill="#6b4f8a">offerings</text>
+
+  <!-- vertical: villages to army -->
+  <line x1="200" y1="296" x2="200" y2="324" stroke="#a33b32" stroke-width="2.4" marker-end="url(#arrowRed)"/>
+  <text x="210" y="316" font-family="Georgia, serif" font-size="10.3" fill="#a33b32">land tax</text>
+
+  <!-- horizontal: army and estates -->
+  <line x1="358" y1="380" x2="424" y2="380" stroke="#8a8375" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowGray)"/>
+  <text x="391" y="371" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#6b6355">protection</text>
+
+  <!-- horizontal: port and estates -->
+  <line x1="842" y1="380" x2="776" y2="380" stroke="#22303a" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <text x="809" y="371" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#355f8a">horses, tolls</text>
+  <line x1="776" y1="420" x2="838" y2="420" stroke="#2f6f6b" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <text x="809" y="436" text-anchor="middle" font-family="Georgia, serif" font-size="10.3" fill="#2f6f6b">cloth, credit</text>
+
+  <!-- disclosure -->
+  <text x="52" y="742" font-family="Georgia, serif" font-size="10.3" fill="#6b6355">Original explanatory diagram, not a historical photograph, ancient map or archaeological evidence.</text>
+  <text x="52" y="760" font-family="Georgia, 'Songti SC', serif" font-size="10.3" fill="#6b6355">原创机制示意图，不是历史照片、古地图或考古证据。 A Thousand Gold contributors · CC0 1.0 · 2026-12-03</text>
+</svg>

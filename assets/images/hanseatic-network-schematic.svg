@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：吕贝克、汉堡、维斯比、诺夫哥罗德、伦敦、布鲁日和卑尔根通过海路、商站与通信相连。Schematic: Lübeck, Hamburg, Visby, Novgorod, London, Bruges and Bergen are linked by shipping, offices and correspondence.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. Nodes and links are conceptual, not to scale.</metadata>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#365f75"/></marker></defs>
+  <rect width="1200" height="780" fill="#f5f1e8"/>
+  <text x="65" y="72" font-family="serif" font-size="36" fill="#20313a">汉萨：重叠的网络，不是单一国家 / The Hanse: overlapping networks</text>
+  <text x="65" y="108" font-family="sans-serif" font-size="18" fill="#66737a">节点为示意位置；箭头表示持续往来 / Conceptual positions; arrows indicate continuing contact</text>
+  <g stroke="#7c99a7" stroke-width="3" fill="none" stroke-dasharray="9 7">
+    <path d="M250 230L430 230L640 190L880 235L1040 235M250 230L300 410L520 550L760 535L1040 235M430 230L520 550M640 190L760 535M880 235L760 535M300 410L760 535"/>
+  </g>
+  <g font-family="sans-serif" fill="#20313a">
+    <g fill="#315b72" stroke="#fffdf8" stroke-width="5"><circle cx="250" cy="230" r="62"/><circle cx="430" cy="230" r="56"/><circle cx="640" cy="190" r="70"/><circle cx="880" cy="235" r="60"/><circle cx="1040" cy="235" r="62"/><circle cx="300" cy="410" r="55"/><circle cx="520" cy="550" r="60"/><circle cx="760" cy="535" r="60"/></g>
+    <g fill="#fffdf8" font-size="21" text-anchor="middle"><text x="250" y="224">吕贝克</text><text x="250" y="253" font-size="15">Lübeck</text><text x="430" y="224">汉堡</text><text x="430" y="253" font-size="15">Hamburg</text><text x="640" y="184">诺夫哥罗德</text><text x="640" y="215" font-size="15">Novgorod</text><text x="880" y="230">伦敦</text><text x="880" y="258" font-size="15">London</text><text x="1040" y="230">布鲁日</text><text x="1040" y="258" font-size="15">Bruges</text><text x="300" y="405">维斯比</text><text x="300" y="433" font-size="15">Visby</text><text x="520" y="545">卑尔根</text><text x="520" y="573" font-size="15">Bergen</text><text x="760" y="530">海路与商站</text><text x="760" y="558" font-size="15">Sea links</text></g>
+    <rect x="80" y="650" width="1040" height="78" rx="14" fill="#e2d9c7"/>
+    <text x="600" y="683" text-anchor="middle" font-size="21">合作：保护 · 特许 · 争端处理 / Protection, privileges, dispute settlement</text>
+    <text x="600" y="713" text-anchor="middle" font-size="18">边界：成员资格 · 商站准入 · 成本分配 / Membership, access, cost-sharing</text>
+  </g>
+</svg>

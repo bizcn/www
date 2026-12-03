@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">The monopoly circuit: tobacco revenue, bondholders and smuggling</title>
+  <desc id="desc">A diagram of the Ottoman tobacco monopoly: growers sell to exporters or the Régie; the Régie processes and sells tobacco; revenue goes to the Public Debt Administration and bondholders; smugglers divert leaf and cigarettes; guards and seizures attempt to close the leak.</desc>
+  <defs>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2b2118" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f625e"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a33b2a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="#f7f1e3"/>
+  <rect x="24" y="24" width="1152" height="712" fill="none" stroke="#d8c8aa" stroke-width="1.5"/>
+
+  <text x="55" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#2b2118">The monopoly circuit</text>
+  <text x="55" y="105" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6b5a45" letter-spacing="1.6">TOBACCO REVENUE, BONDHOLDERS AND SMUGGLING IN THE LATE OTTOMAN EMPIRE</text>
+
+  <!-- Growers -->
+  <rect x="55" y="180" width="200" height="120" rx="4" fill="#fffaf0" stroke="#b9a88d" filter="url(#shadow3)"/>
+  <text x="155" y="209" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">GROWERS</text>
+  <text x="155" y="234" text-anchor="middle" font-family="Arial" font-size="15" fill="#2b2118">Farm households</text>
+  <text x="155" y="257" text-anchor="middle" font-family="Arial" font-size="12" fill="#5c4b39">small plots, family labour,</text>
+  <text x="155" y="275" text-anchor="middle" font-family="Arial" font-size="12" fill="#5c4b39">cash-crop dependence</text>
+
+  <!-- Legal export channel -->
+  <rect x="330" y="150" width="245" height="115" rx="4" fill="#e7efea" stroke="#8fafa7" filter="url(#shadow3)"/>
+  <text x="452" y="178" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#2f625e" letter-spacing="1.1">LEGAL EXPORT CHANNEL</text>
+  <text x="452" y="203" text-anchor="middle" font-family="Arial" font-size="15" fill="#2b2118">Export merchants</text>
+  <text x="452" y="226" text-anchor="middle" font-family="Arial" font-size="12" fill="#4d625b">buy the best leaf, clean, grade,</text>
+  <text x="452" y="244" text-anchor="middle" font-family="Arial" font-size="12" fill="#4d625b">bale and ship to foreign buyers</text>
+
+  <rect x="630" y="150" width="220" height="115" rx="4" fill="#2f625e" stroke="#244b48" filter="url(#shadow3)"/>
+  <text x="740" y="178" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#d9e7df" letter-spacing="1.1">FOREIGN MARKETS</text>
+  <text x="740" y="203" text-anchor="middle" font-family="Arial" font-size="15" fill="#ffffff">Austria-Hungary,</text>
+  <text x="740" y="226" text-anchor="middle" font-family="Arial" font-size="15" fill="#ffffff">Egypt, United States</text>
+
+  <!-- Regie -->
+  <rect x="330" y="310" width="245" height="120" rx="4" fill="#fffaf0" stroke="#b9a88d" filter="url(#shadow3)"/>
+  <text x="452" y="339" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">RÉGIE (1883–1925)</text>
+  <text x="452" y="364" text-anchor="middle" font-family="Arial" font-size="15" fill="#2b2118">Licensed monopoly</text>
+  <text x="452" y="387" text-anchor="middle" font-family="Arial" font-size="12" fill="#5c4b39">must buy unsold crop;</text>
+  <text x="452" y="405" text-anchor="middle" font-family="Arial" font-size="12" fill="#5c4b39">sorts, cuts, rolls, packs, sells</text>
+
+  <!-- Cibali -->
+  <rect x="630" y="310" width="220" height="120" rx="4" fill="#fffaf0" stroke="#b9a88d" filter="url(#shadow3)"/>
+  <text x="740" y="339" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">PROCESSING</text>
+  <text x="740" y="364" text-anchor="middle" font-family="Arial" font-size="15" fill="#2b2118">Cibali and provincial</text>
+  <text x="740" y="386" text-anchor="middle" font-family="Arial" font-size="15" fill="#2b2118">factories</text>
+  <text x="740" y="409" text-anchor="middle" font-family="Arial" font-size="12" fill="#5c4b39">12,000 kg capacity per day</text>
+
+  <!-- Domestic market -->
+  <rect x="630" y="485" width="220" height="95" rx="4" fill="#efe3cb" stroke="#d2bea0" filter="url(#shadow3)"/>
+  <text x="740" y="513" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">LICENSED DOMESTIC SALE</text>
+  <text x="740" y="538" text-anchor="middle" font-family="Arial" font-size="14" fill="#2b2118">Fixed prices, tax stamps</text>
+  <text x="740" y="559" text-anchor="middle" font-family="Arial" font-size="12" fill="#5c4b39">Régie cigarettes and loose tobacco</text>
+
+  <!-- OPDA -->
+  <rect x="930" y="310" width="210" height="120" rx="4" fill="#dbe4e8" stroke="#8aa0aa" filter="url(#shadow3)"/>
+  <text x="1035" y="339" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#35525c" letter-spacing="1.1">PUBLIC DEBT ADMINISTRATION</text>
+  <text x="1035" y="364" text-anchor="middle" font-family="Arial" font-size="15" fill="#1f3339">OPDA (1881)</text>
+  <text x="1035" y="387" text-anchor="middle" font-family="Arial" font-size="12" fill="#3f555c">collects tobacco and salt</text>
+  <text x="1035" y="405" text-anchor="middle" font-family="Arial" font-size="12" fill="#3f555c">revenue for bondholders</text>
+  <text x="1035" y="423" text-anchor="middle" font-family="Arial" font-size="11" fill="#35525c">rent £T 750,000 + profit share</text>
+
+  <!-- Bondholders -->
+  <rect x="930" y="485" width="210" height="95" rx="4" fill="#2f625e" stroke="#244b48" filter="url(#shadow3)"/>
+  <text x="1035" y="513" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#d9e7df" letter-spacing="1.1">BONDHOLDERS</text>
+  <text x="1035" y="538" text-anchor="middle" font-family="Arial" font-size="14" fill="#ffffff">European creditors</text>
+  <text x="1035" y="559" text-anchor="middle" font-family="Arial" font-size="12" fill="#e8f0ea">interest and principal</text>
+
+  <!-- Smuggling -->
+  <rect x="55" y="430" width="200" height="120" rx="4" fill="#f8ebe3" stroke="#d8b19d" filter="url(#shadow3)"/>
+  <text x="155" y="459" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#a33b2a" letter-spacing="1.1">SMUGGLING CHANNEL</text>
+  <text x="155" y="484" text-anchor="middle" font-family="Arial" font-size="15" fill="#2b2118">Smugglers &amp; illegal labs</text>
+  <text x="155" y="507" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b4230">pay growers 2–3× Régie prices;</text>
+  <text x="155" y="525" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b4230">sell cheaper cigarettes</text>
+
+  <rect x="330" y="485" width="245" height="95" rx="4" fill="#f8ebe3" stroke="#d8b19d" filter="url(#shadow3)"/>
+  <text x="452" y="513" text-anchor="middle" font-family="Arial" font-size="11.5" fill="#a33b2a" letter-spacing="1.1">ENFORCEMENT</text>
+  <text x="452" y="538" text-anchor="middle" font-family="Arial" font-size="14" fill="#2b2118">Koldji guards, registries, raids</text>
+  <text x="452" y="559" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b4230">3,617 guards (1887) → 6,700 (1897)</text>
+
+  <!-- Arrows legal -->
+  <g stroke="#2f625e" stroke-width="2.2" fill="none" marker-end="url(#arrow3)">
+    <path d="M255 220 L322 205"/>
+    <path d="M575 205 L622 205"/>
+    <path d="M255 280 C290 310, 300 350, 322 365"/>
+    <path d="M575 370 L622 370"/>
+    <path d="M740 430 L740 477"/>
+    <path d="M850 370 L922 370"/>
+    <path d="M1035 430 L1035 477"/>
+  </g>
+
+  <!-- Smuggling arrows -->
+  <g stroke="#a33b2a" stroke-width="2" fill="none" stroke-dasharray="7 5" marker-end="url(#arrowRed)">
+    <path d="M155 300 L155 422"/>
+    <path d="M155 550 C155 590, 300 592, 480 592 C560 592, 610 570, 622 545"/>
+    <path d="M330 528 C300 523, 278 512, 258 505"/>
+  </g>
+
+  <!-- Key figures -->
+  <rect x="55" y="605" width="1085" height="62" rx="3" fill="#efe3cb" stroke="#d2bea0"/>
+  <text x="72" y="628" font-family="Arial" font-size="11.5" fill="#7a3b2e" letter-spacing="1.2">THE FISCAL SQUEEZE</text>
+  <text x="72" y="651" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#2b2118">A fixed rent and a purchasing obligation turned quality control, smuggling and the export/domestic split into matters of state revenue.</text>
+
+  <text x="55" y="700" font-family="Arial" font-size="11.5" fill="#8a7760">Schematic, not to scale. Figures are illustrative of the order of magnitude reported in the sources; see the research file for exact references and caveats.</text>
+  <text x="55" y="722" font-family="Arial" font-size="11.5" fill="#8a7760">Design: World Business History contributors, CC0 1.0.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：黄金、象牙等从非洲腹地进入基尔瓦等港口，季风船运带来银、布匹与瓷器，港口连接两地市场。Schematic: gold and ivory move from African hinterlands to Kilwa and other ports, while monsoon shipping brings silver, cloth and porcelain.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. Conceptual, not a map or proof of direct routes.</metadata>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#315b72"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#986638"/></marker></defs>
+  <rect width="1200" height="760" fill="#edf3f1"/>
+  <text x="65" y="72" font-family="serif" font-size="36" fill="#20313a">斯瓦希里港口：连接腹地与海洋 / Swahili ports</text>
+  <text x="65" y="108" font-family="sans-serif" font-size="18" fill="#66737a">海陆关系示意，不表示直航或比例 / Conceptual links, not direct routes or scale</text>
+  <rect x="55" y="150" width="430" height="410" rx="24" fill="#eadfcf" stroke="#986638" stroke-width="3"/>
+  <text x="270" y="205" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#20313a">非洲腹地 / African hinterland</text>
+  <rect x="715" y="150" width="430" height="410" rx="24" fill="#d9edf1" stroke="#315b72" stroke-width="3"/>
+  <text x="930" y="205" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#20313a">印度洋 / Indian Ocean</text>
+  <g font-family="sans-serif" fill="#20313a">
+    <g fill="#fffdf8" stroke="#986638" stroke-width="3"><rect x="100" y="260" width="160" height="110" rx="12"/><rect x="285" y="260" width="160" height="110" rx="12"/><rect x="192" y="405" width="160" height="110" rx="12"/></g>
+    <g font-size="21" text-anchor="middle"><text x="180" y="310">黄金</text><text x="180" y="340" font-size="15">Gold</text><text x="365" y="310">象牙</text><text x="365" y="340" font-size="15">Ivory</text><text x="272" y="455">生产者</text><text x="272" y="485" font-size="15">Producers</text></g>
+    <g fill="#fffdf8" stroke="#315b72" stroke-width="3"><rect x="760" y="260" width="160" height="110" rx="12"/><rect x="945" y="260" width="160" height="110" rx="12"/><rect x="852" y="405" width="160" height="110" rx="12"/></g>
+    <g font-size="21" text-anchor="middle"><text x="840" y="310">银与布匹</text><text x="840" y="340" font-size="15">Silver, cloth</text><text x="1025" y="310">瓷器</text><text x="1025" y="340" font-size="15">Porcelain</text><text x="932" y="455">亚洲港口</text><text x="932" y="485" font-size="15">Asian ports</text></g>
+    <rect x="495" y="275" width="210" height="180" rx="18" fill="#315b72"/>
+    <text x="600" y="330" text-anchor="middle" fill="#fffdf8" font-size="25">基尔瓦</text><text x="600" y="365" text-anchor="middle" fill="#fffdf8" font-size="18">Kilwa</text><text x="600" y="405" text-anchor="middle" fill="#d9edf1" font-size="17">仓储 · 税收 · 市场</text>
+    <g stroke="#986638" stroke-width="5" fill="none" marker-end="url(#g)"><path d="M445 315H490"/><path d="M352 405H490"/></g>
+    <g stroke="#315b72" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M710 315H755"/><path d="M852 405H710"/></g>
+    <rect x="130" y="610" width="940" height="90" rx="14" fill="#20313a"/>
+    <text x="600" y="650" text-anchor="middle" fill="#fffdf8" font-size="21">港口连接市场，非洲生产者与商人共同塑造价值</text><text x="600" y="680" text-anchor="middle" fill="#d9edf1" font-size="17">Ports connect markets; African producers and merchants shape value</text>
+  </g>
+</svg>

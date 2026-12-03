@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：甲地在付款人、签发商与见证人之间转移债务，乙地代理向持票人支付，之后两地再清算。Schematic: an obligation moves among payer, issuer and witnesses in city A; an agent pays the bearer in city B; balances are settled later.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. The diagram simplifies contractual variation.</metadata>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#705987"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f1e8"/>
+  <text x="65" y="72" font-family="serif" font-size="36" fill="#20313a">苏夫塔贾：债务跨城，不等于无风险 / Suftaja: debt across cities</text>
+  <text x="65" y="108" font-family="sans-serif" font-size="18" fill="#66737a">简化机制图 / Simplified mechanism; actual contracts varied</text>
+  <rect x="55" y="155" width="470" height="390" rx="24" fill="#e8e1ef" stroke="#705987" stroke-width="3"/>
+  <rect x="675" y="155" width="470" height="390" rx="24" fill="#d9edf1" stroke="#315b72" stroke-width="3"/>
+  <text x="290" y="202" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#20313a">甲地 / City A</text>
+  <text x="910" y="202" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#20313a">乙地 / City B</text>
+  <g font-family="sans-serif" fill="#20313a">
+    <g fill="#fffdf8" stroke="#705987" stroke-width="3"><circle cx="170" cy="320" r="72"/><circle cx="410" cy="320" r="72"/><circle cx="290" cy="455" r="54"/></g>
+    <g text-anchor="middle" font-size="20"><text x="170" y="314">付款人</text><text x="170" y="343" font-size="15">Payer</text><text x="410" y="314">签发商</text><text x="410" y="343" font-size="15">Issuer</text><text x="290" y="450">见证</text><text x="290" y="475" font-size="15">Witness</text></g>
+    <g fill="#fffdf8" stroke="#315b72" stroke-width="3"><circle cx="810" cy="320" r="72"/><circle cx="1040" cy="320" r="72"/></g>
+    <g text-anchor="middle" font-size="20"><text x="810" y="314">代理</text><text x="810" y="343" font-size="15">Agent</text><text x="1040" y="314">持票人</text><text x="1040" y="343" font-size="15">Bearer</text></g>
+    <g stroke="#705987" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M242 320H333"/><path d="M338 455H370"/></g>
+    <path d="M482 320H738" stroke="#986638" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <text x="610" y="294" text-anchor="middle" font-size="19" fill="#986638">支付指令</text><text x="610" y="350" text-anchor="middle" font-size="16" fill="#986638">Payment order</text>
+    <path d="M882 320H963" stroke="#315b72" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <path d="M1040 392V505H410V397" stroke="#315b72" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#a)"/>
+    <text x="725" y="532" text-anchor="middle" font-size="20" fill="#315b72">后续账目清算 / Later settlement</text>
+    <rect x="170" y="600" width="860" height="100" rx="14" fill="#20313a"/>
+    <text x="600" y="640" text-anchor="middle" fill="#fffdf8" font-size="21">风险仍在：拒付 · 纸张丢失 · 代理关系破裂</text>
+    <text x="600" y="675" text-anchor="middle" fill="#e8e1ef" font-size="18">Refusal, lost documents, broken agency; not automatic negotiability</text>
+  </g>
+</svg>

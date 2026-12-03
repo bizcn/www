@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 印度混合经济的制度天平</title>
+  <desc id="desc">印度公营部门主导重工业和基础设施，私营部门在许可与计划约束下经营；1991年后市场和外资空间扩大，公共机构仍然保留。India’s public sector led heavy industry and infrastructure while private firms operated under licensing and planning controls; after 1991 market space widened while public institutions remained.</desc>
+  <metadata>Original CC0-1.0 diagram. No maps, portraits or company logos.</metadata>
+  <rect width="1200" height="760" fill="#f6f4ee"/>
+  <text x="64" y="68" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">印度混合经济的制度天平</text>
+  <text x="64" y="106" font-family="Arial, sans-serif" font-size="21" fill="#607580">PLAN × MARKET · 示意图</text>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <rect x="85" y="185" width="360" height="185" rx="22" fill="#132b3a"/><text x="265" y="248" font-size="32" fill="#fff">公营部门</text><text x="265" y="287" font-size="20" fill="#c6e1dc">重工业 · 基础设施 · 战略行业</text><text x="265" y="327" font-size="16" fill="#a9c0ca">PUBLIC SECTOR</text>
+    <rect x="755" y="185" width="360" height="185" rx="22" fill="#197a78"/><text x="935" y="248" font-size="32" fill="#fff">私营部门</text><text x="935" y="287" font-size="20" fill="#d8f0ec">家族企业 · 制造业 · 服务</text><text x="935" y="327" font-size="16" fill="#b9dcd8">PRIVATE SECTOR</text>
+    <path d="M600 205 V360" stroke="#132b3a" stroke-width="10"/><path d="M360 305 H840" stroke="#d56b4a" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="600" cy="305" r="30" fill="#d56b4a"/>
+    <path d="M485 360 H715 L665 400 H535 Z" fill="#5b6675"/>
+    <rect x="205" y="420" width="790" height="100" rx="18" fill="#efe3d4"/><text x="600" y="464" font-size="25" fill="#7c4935">许可证 · 外汇 · 价格 · 土地 · 计划</text><text x="600" y="497" font-size="17" fill="#8a6d5f">LICENSES · FOREIGN EXCHANGE · PRICES · LAND · PLANS</text>
+    <path d="M980 405 C1060 455 1060 520 1010 565" stroke="#d56b4a" stroke-width="6" fill="none" marker-end="url(#a)"/>
+    <rect x="710" y="565" width="380" height="90" rx="16" fill="#d56b4a"/><text x="900" y="606" font-size="24" fill="#fff">1991：扩大市场与外资</text><text x="900" y="634" font-size="16" fill="#ffe4da">WIDER MARKET ACCESS</text>
+  </g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <rect x="85" y="685" width="1030" height="45" rx="12" fill="#e3ece7"/>
+    <text x="600" y="714" text-anchor="middle" font-size="19" fill="#36545c">贯穿两端：劳动者 · 农民 · 消费者 / WORKERS · FARMERS · CONSUMERS</text>
+  </g>
+  <defs><marker id="a" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 z" fill="#d56b4a"/></marker></defs>
+</svg>

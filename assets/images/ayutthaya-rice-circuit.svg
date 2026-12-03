@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="diagramTitle diagramDesc">
+  <title id="diagramTitle">The River-Mouth Circuit of Ayutthaya</title>
+  <desc id="diagramDesc">Schematic of rice and corvée labour flowing from the upstream Chao Phraya paddies to the island city of Ayutthaya, where royal warehouses and the phrakhlang connect Chinese junks, the VOC, the EIC, and Indian and Persian merchants to export and import circuits, with labour and revenue mechanisms shown along the bottom.</desc>
+
+  <defs>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5b8c3e"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c8722a"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f6f9f"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7a4f8a"/>
+    </marker>
+    <linearGradient id="riverGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6f1f5"/>
+      <stop offset="1" stop-color="#d3e5ec"/>
+    </linearGradient>
+    <linearGradient id="islandGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6edd6"/>
+      <stop offset="1" stop-color="#eadfc3"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="800" fill="#faf7ef"/>
+
+  <text x="48" y="56" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#2b2b2b" letter-spacing="0.5">THE RIVER-MOUTH CIRCUIT OF AYUTTHAYA</text>
+  <text x="48" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#6b6357">阿瑜陀耶的河口回路：稻米、宫廷与外国商人</text>
+  <text x="1152" y="56" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8a8175" font-style="italic">Schematic · not to scale</text>
+
+  <!-- Upstream rice basin -->
+  <rect x="44" y="122" width="300" height="404" rx="14" fill="#e9f0dd" stroke="#a9be8d" stroke-width="1.5"/>
+  <text x="66" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4f7236" letter-spacing="1.1">UPSTREAM RICE BASIN</text>
+  <text x="66" y="171" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6b50">湄南河上游稻作区</text>
+
+  <!-- paddies -->
+  <g stroke="#7fa060" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <line x1="78" y1="250" x2="128" y2="250"/>
+    <line x1="78" y1="259" x2="128" y2="259"/>
+    <line x1="78" y1="268" x2="128" y2="268"/>
+    <line x1="78" y1="277" x2="128" y2="277"/>
+    <line x1="150" y1="300" x2="200" y2="300"/>
+    <line x1="150" y1="309" x2="200" y2="309"/>
+    <line x1="150" y1="318" x2="200" y2="318"/>
+    <line x1="150" y1="327" x2="200" y2="327"/>
+    <line x1="222" y1="268" x2="272" y2="268"/>
+    <line x1="222" y1="277" x2="272" y2="277"/>
+    <line x1="222" y1="286" x2="272" y2="286"/>
+    <line x1="222" y1="295" x2="272" y2="295"/>
+    <line x1="92" y1="350" x2="142" y2="350"/>
+    <line x1="92" y1="359" x2="142" y2="359"/>
+    <line x1="92" y1="368" x2="142" y2="368"/>
+    <line x1="172" y1="386" x2="222" y2="386"/>
+    <line x1="172" y1="395" x2="222" y2="395"/>
+    <line x1="172" y1="404" x2="222" y2="404"/>
+  </g>
+  <text x="66" y="218" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#4f7236" font-style="italic">wet rice · surplus</text>
+  <text x="66" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#5f6b50">湿稻 · 剩余</text>
+
+  <text x="66" y="438" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#4f7236" font-style="italic">corvée labour, canals, temples</text>
+  <text x="66" y="455" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#5f6b50">劳役 · 运河 · 寺庙</text>
+  <text x="66" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#4f7236" font-style="italic">rice dues to court and nobles</text>
+  <text x="66" y="497" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#5f6b50">稻米贡赋 · 贵族 · 寺庙</text>
+
+  <!-- River -->
+  <path d="M 344 122 L 792 122 L 792 556 L 344 556 Z" fill="url(#riverGradient)"/>
+  <path d="M 352 190 C 430 210, 430 300, 390 360 C 350 420, 420 500, 470 526" fill="none" stroke="#a9c6d2" stroke-width="3" opacity="0.8"/>
+  <text x="566" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#4a7a95" font-style="italic" opacity="0.9">CHAO PHRAYA RIVER · 湄南河</text>
+
+  <!-- City island -->
+  <rect x="430" y="238" width="300" height="214" rx="18" fill="url(#islandGradient)" stroke="#b08d52" stroke-width="2"/>
+  <text x="580" y="266" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#4a3b12">AYUTTHAYA 阿瑜陀耶</text>
+  <text x="580" y="285" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6b5a2a">island city · canals · walls · temples</text>
+
+  <!-- palace / temples -->
+  <g>
+    <rect x="452" y="304" width="70" height="44" rx="4" fill="#d8c39a" stroke="#8a6d3b" stroke-width="1.2"/>
+    <path d="M 452 304 L 487 282 L 522 304 Z" fill="#c9a227" stroke="#8a6d3b" stroke-width="1.2"/>
+    <text x="487" y="362" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b4a1c">palace 王宫</text>
+
+    <rect x="540" y="304" width="54" height="44" rx="3" fill="#e7d9b8" stroke="#8a6d3b" stroke-width="1.2"/>
+    <path d="M 540 304 L 567 286 L 594 304 Z" fill="#c9a227" stroke="#8a6d3b" stroke-width="1.2"/>
+    <text x="567" y="362" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b4a1c">wat 寺庙</text>
+
+    <rect x="610" y="304" width="96" height="44" rx="4" fill="#cbb98f" stroke="#8a6d3b" stroke-width="1.2"/>
+    <text x="658" y="322" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#4a3b12">royal warehouses</text>
+    <text x="658" y="337" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#5b4a1c">皇家仓库</text>
+  </g>
+
+  <rect x="474" y="382" width="212" height="48" rx="8" fill="#f3e2c4" stroke="#a97c50" stroke-width="1.6"/>
+  <text x="580" y="402" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7a4a1f">PHRAKHLANG 皇家财政与贸易</text>
+  <text x="580" y="419" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#8a5a2f">customs · monopolies · tribute · royal ships</text>
+
+  <!-- Rice flow upstream to city -->
+  <path d="M 344 396 C 372 396, 398 380, 426 360" fill="none" stroke="#5b8c3e" stroke-width="4" marker-end="url(#arrowGreen)"/>
+  <text x="342" y="432" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#4f7236">rice · labour</text>
+  <text x="342" y="448" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#5f6b50">稻米 · 劳役</text>
+
+  <!-- Foreign merchants panel -->
+  <rect x="812" y="122" width="344" height="196" rx="14" fill="#f4e6d8" stroke="#c9a98a" stroke-width="1.5"/>
+  <text x="832" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#8a5a2f" letter-spacing="1">FOREIGN MERCHANTS &amp; QUARTERS</text>
+  <text x="832" y="169" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8a6a4a">外国商人与聚居区</text>
+
+  <!-- junk -->
+  <g>
+    <path d="M 840 214 L 900 214 L 890 230 L 850 230 Z" fill="#8a3f2f"/>
+    <line x1="870" y1="214" x2="870" y2="188" stroke="#8a3f2f" stroke-width="2"/>
+    <path d="M 870 190 L 870 210 L 900 206 Z" fill="#c8722a" opacity="0.85"/>
+    <text x="836" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7a3a20">Chinese junks 中国帆船</text>
+  </g>
+
+  <!-- VOC / EIC -->
+  <g>
+    <rect x="960" y="188" width="78" height="48" rx="6" fill="#e8eef5" stroke="#2f6f9f" stroke-width="1.4"/>
+    <text x="999" y="208" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#244f70">VOC</text>
+    <text x="999" y="223" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5" fill="#4a7a95">1604 factory</text>
+
+    <rect x="1050" y="188" width="78" height="48" rx="6" fill="#eef2e6" stroke="#5b8c3e" stroke-width="1.4"/>
+    <text x="1089" y="208" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#3f6628">EIC</text>
+    <text x="1089" y="223" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5" fill="#5f7a48">c. 1612</text>
+  </g>
+
+  <text x="836" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8a5a2f">Indian Ocean cloth · Persian &amp; Indian merchants</text>
+  <text x="836" y="295" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#9a6a4a">印度洋布匹 · 波斯与印度商人 · 日本白银与铜</text>
+
+  <!-- Exports / imports -->
+  <rect x="812" y="338" width="344" height="218" rx="14" fill="#f7f1e4" stroke="#b8a17e" stroke-width="1.5"/>
+  <text x="832" y="364" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6b4f2a" letter-spacing="0.8">EXPORTS / IMPORTS 出口 / 进口</text>
+
+  <rect x="830" y="378" width="150" height="116" rx="8" fill="#f6ece0" stroke="#c8722a" stroke-width="1.2"/>
+  <text x="842" y="398" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#a85a1f">OUT 出口</text>
+  <text x="842" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#8a5a2f">rice 稻米 · sugar 糖</text>
+  <text x="842" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#8a5a2f">hides 兽皮 · sappanwood 苏木</text>
+  <text x="842" y="454" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#8a5a2f">tin 锡 · fish 鱼 · salt 盐</text>
+  <text x="842" y="478" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#a07a54" font-style="italic">to China, India, Japan, Malay ports</text>
+
+  <rect x="992" y="378" width="150" height="116" rx="8" fill="#e8eef5" stroke="#2f6f9f" stroke-width="1.2"/>
+  <text x="1004" y="398" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#244f70">IN 进口</text>
+  <text x="1004" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#2f5f80">Indian cloth 印度布匹</text>
+  <text x="1004" y="436" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#2f5f80">silver 白银 · copper 铜</text>
+  <text x="1004" y="454" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#2f5f80">porcelain 瓷器 · silk 丝绸</text>
+  <text x="1004" y="478" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4a7a95" font-style="italic">from India, China, Japan, Europe</text>
+
+  <text x="832" y="524" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6b5a3a">Court monopoly applies selectively: strategic goods, not every market stall.</text>
+  <text x="832" y="540" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6b5a3a">宫廷垄断是有选择的：抓战略商品，不是包办每个摊位。</text>
+
+  <!-- City to merchants: exports -->
+  <path d="M 730 330 C 762 318, 782 310, 808 300" fill="none" stroke="#c8722a" stroke-width="4" marker-end="url(#arrowOrange)"/>
+  <text x="738" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a85a1f">exports 出口</text>
+
+  <!-- Merchants to city: imports -->
+  <path d="M 812 428 C 780 424, 760 420, 734 412" fill="none" stroke="#2f6f9f" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrowBlue)"/>
+  <text x="742" y="460" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#2f6f9f" font-weight="600">imports 进口</text>
+
+  <!-- Labour and revenue band -->
+  <rect x="44" y="600" width="1112" height="96" rx="12" fill="#f1ece0" stroke="#c2b59a" stroke-width="1.2"/>
+  <text x="62" y="622" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#5a4a2f" letter-spacing="0.8">LABOUR &amp; REVENUE 劳动与财政</text>
+
+  <text x="62" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">corvée 劳役</text>
+  <text x="190" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">slavery / debt bondage 奴役 · 债务依附</text>
+  <text x="430" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">tax farming 包税</text>
+  <text x="560" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">market fees 市场费</text>
+  <text x="706" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">head tax 人头税</text>
+  <text x="824" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">customs 关税</text>
+  <text x="930" y="646" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#6b5a3a">royal monopoly 专卖</text>
+
+  <text x="62" y="671" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#7a6a4a">Peasants and slaves bear the labour; court, nobles, tax farmers and foreign merchants capture much of the trade surplus.</text>
+  <text x="62" y="687" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#7a6a4a">农民与奴隶承担劳动；宫廷、贵族、包税人和外国商人分得大部分贸易剩余。</text>
+
+  <!-- Legend -->
+  <rect x="812" y="604" width="330" height="86" rx="8" fill="#ffffff" opacity="0.7"/>
+  <line x1="824" y1="622" x2="862" y2="622" stroke="#c8722a" stroke-width="4"/>
+  <text x="872" y="626" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4a4238">exports / goods 出口 · 货物</text>
+  <line x1="824" y1="646" x2="862" y2="646" stroke="#2f6f9f" stroke-width="3" stroke-dasharray="9 7"/>
+  <text x="872" y="650" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4a4238">imports / credit 进口 · 信用</text>
+  <line x1="824" y1="670" x2="862" y2="670" stroke="#5b8c3e" stroke-width="4"/>
+  <text x="872" y="674" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4a4238">rice / labour 稻米 · 劳役</text>
+
+  <text x="1152" y="720" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#8a8175" font-style="italic">Arrows show mechanisms, not exact routes or volumes.</text>
+
+  <text x="48" y="752" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6b6357">Original explanatory diagram, not a historical photograph, ancient map or archaeological evidence.</text>
+  <text x="48" y="770" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6b6357">原创机制示意图，不是历史照片、古地图或考古证据。</text>
+</svg>

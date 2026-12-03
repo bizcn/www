@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <!-- Original schematic. CC0 1.0 public-domain dedication. -->
+  <title id="title">全球通信产业与华为的层级关系 / Telecom industry layers and Huawei</title>
+  <desc id="desc">示意图：标准、设备、运营商、终端和治理构成通信网络，企业竞争与出口管制、安全审查在不同层发生。/ Schematic: standards, equipment, operators, devices and governance form a communications network; competition, export controls and security review act at different layers.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="55" y="64" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f172a">通信网络是一套制度，也是一门全球生意 / A telecom network is an institution and a global business</text>
+  <text x="55" y="100" font-family="sans-serif" font-size="18" fill="#b45309">示意图 · 不代表实际网络拓扑或传播范围 / Schematic · not actual topology or coverage</text>
+  <g font-family="sans-serif">
+    <rect x="80" y="155" width="260" height="100" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="210" y="194" text-anchor="middle" font-size="23" font-weight="700" fill="#1e3a8a">标准与专利</text><text x="210" y="226" text-anchor="middle" font-size="17" fill="#1e3a8a">3GPP · SEPs · interoperability</text>
+    <rect x="80" y="300" width="260" height="100" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="210" y="339" text-anchor="middle" font-size="23" font-weight="700" fill="#4c1d95">无线、传输、核心设备</text><text x="210" y="371" text-anchor="middle" font-size="16" fill="#4c1d95">Huawei · Ericsson · Nokia</text>
+    <rect x="80" y="445" width="260" height="100" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="210" y="484" text-anchor="middle" font-size="23" font-weight="700" fill="#14532d">运营商与频谱</text><text x="210" y="516" text-anchor="middle" font-size="17" fill="#14532d">Investment · licences · service</text>
+    <rect x="80" y="590" width="260" height="75" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="210" y="626" text-anchor="middle" font-size="23" font-weight="700" fill="#78350f">终端、行业应用与用户</text><text x="210" y="651" text-anchor="middle" font-size="15" fill="#78350f">Phones · factories · users</text>
+  </g>
+  <g stroke="#475569" stroke-width="3" fill="none" marker-end="url(#a)"><line x1="210" y1="255" x2="210" y2="299"/><line x1="210" y1="400" x2="210" y2="444"/><line x1="210" y1="545" x2="210" y2="589"/></g>
+  <rect x="435" y="155" width="330" height="510" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="600" y="199" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#0f172a">同一套网络，两套逻辑 / Two logics in one network</text>
+  <g font-family="sans-serif">
+    <text x="468" y="250" font-size="22" font-weight="700" fill="#2563eb">商业逻辑 / Commercial logic</text>
+    <text x="468" y="286" font-size="18" fill="#334155">规模、成本、研发、交付、服务</text><text x="468" y="314" font-size="16" fill="#64748b">Scale, cost, R&amp;D, delivery, service</text>
+    <text x="468" y="372" font-size="22" font-weight="700" fill="#b91c1c">安全与地缘逻辑 / Security &amp; geopolitics</text>
+    <text x="468" y="408" font-size="18" fill="#334155">出口管制、认证、供应商多元化</text><text x="468" y="436" font-size="16" fill="#64748b">Export controls, certification, diversification</text>
+    <text x="468" y="494" font-size="22" font-weight="700" fill="#15803d">发展逻辑 / Development logic</text>
+    <text x="468" y="530" font-size="18" fill="#334155">覆盖、资费、本地就业、维护能力</text><text x="468" y="558" font-size="16" fill="#64748b">Coverage, affordability, jobs, maintenance</text>
+  </g>
+  <rect x="855" y="235" width="280" height="220" rx="14" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+  <text x="995" y="279" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#881337">治理贯穿各层 / Governance cuts across layers</text>
+  <g font-family="sans-serif" font-size="18" fill="#334155"><text x="880" y="325">国家监管与安全审查</text><text x="880" y="360">跨国标准与专利许可</text><text x="880" y="395">运营商采购与融资</text><text x="880" y="430">企业透明度与责任</text></g>
+  <line x1="855" y1="345" x2="766" y2="345" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="340" y1="350" x2="434" y2="350" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+  <text x="55" y="684" font-family="sans-serif" font-size="17" fill="#475569">技术领先、商业可行与政治可接受，缺一不可。/ Technical leadership, commercial viability and political acceptability are all required.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 从奶农股份到全球乳品链</title>
+  <desc id="desc">奶农共同拥有合作社，汇集原奶、加工和出口销售；冷链与乳品局扩大市场，恒天然整合产业，并连接海外消费者与价格和安全风险；水质与土地成本集中于产地。Farmer-owned cooperatives pool milk, processing and exports; cold chains and the Dairy Board expand markets and Fonterra integrates the industry. Price and food-safety risks cross borders, while water and land costs concentrate in producing regions.</desc>
+  <metadata>Original CC0-1.0 diagram. No stock photography, logos or maps.</metadata>
+  <defs><marker id="a" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 z" fill="#197a78"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f4ee"/>
+  <text x="64" y="68" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">从奶农股份到全球乳品链</text>
+  <text x="64" y="106" font-family="Arial, sans-serif" font-size="21" fill="#607580">FARMER SHARES → GLOBAL DAIRY · 示意图</text>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(60 220)"><rect width="200" height="220" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><circle cx="100" cy="75" r="27" fill="#d56b4a"/><path d="M58 143 Q100 96 142 143" stroke="#132b3a" stroke-width="9" fill="none"/><text x="100" y="190" font-size="25" fill="#132b3a">奶农股东</text><text x="100" y="214" font-size="15" fill="#607580">FARMER OWNERS</text></g>
+    <g transform="translate(290 220)"><rect width="200" height="220" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><path d="M62 62 H138 V145 H62 Z" fill="#197a78"/><path d="M78 82 H122 M78 105 H122 M78 128 H122" stroke="#fff" stroke-width="4"/><text x="100" y="190" font-size="25" fill="#132b3a">共同收奶</text><text x="100" y="214" font-size="15" fill="#607580">MILK COLLECTION</text></g>
+    <g transform="translate(520 220)"><rect width="200" height="220" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><path d="M50 72 H150 V145 H50 Z" fill="#5b6675"/><path d="M74 72 V42 H126 V72" fill="#d56b4a"/><text x="100" y="190" font-size="25" fill="#132b3a">加工 · 营销</text><text x="100" y="214" font-size="15" fill="#607580">PROCESS · MARKET</text></g>
+    <g transform="translate(750 220)"><rect width="200" height="220" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><path d="M35 140 H165 L145 72 H57 Z" fill="#197a78"/><path d="M28 160 Q100 184 174 160" fill="#78b8b3"/><text x="100" y="190" font-size="25" fill="#132b3a">恒天然</text><text x="100" y="214" font-size="15" fill="#607580">FONTERRA</text></g>
+    <g transform="translate(980 220)"><rect width="160" height="220" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><circle cx="80" cy="100" r="52" fill="#e4eeea" stroke="#197a78" stroke-width="4"/><path d="M48 100 H112 M80 68 V132" stroke="#197a78" stroke-width="4"/><text x="80" y="190" font-size="24" fill="#132b3a">海外市场</text><text x="80" y="214" font-size="15" fill="#607580">EXPORT</text></g>
+  </g>
+  <g stroke="#197a78" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M260 330 H283"/><path d="M490 330 H513"/><path d="M720 330 H743"/><path d="M950 330 H973"/><path d="M850 455 V510 H160 V455" stroke-dasharray="9 8"/></g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <rect x="60" y="545" width="1080" height="140" rx="18" fill="#efe5d8"/>
+    <text x="90" y="586" font-size="23" fill="#7c4935">风险回流 / RISK RETURNS</text>
+    <text x="90" y="625" font-size="21" fill="#36545c">国际奶价 · 食品安全 · 水质与土地</text>
+    <text x="90" y="657" font-size="18" fill="#7a6a5d">PRICE VOLATILITY · FOOD SAFETY · WATER AND LAND</text>
+    <text x="870" y="620" font-size="18" fill="#7a6a5d">2001: 95%牛奶 / 95% OF MILK</text>
+  </g>
+</svg>

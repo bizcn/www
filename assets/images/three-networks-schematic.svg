@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：季风航路连接港口，亲属代理与债务支付跨越海岸，三者在交易周期中相互作用。Schematic: monsoon routes connect ports while kinship agencies and debt payments link coasts within one trading cycle.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/ Created for this draft, 2026-11-25. Not a geographic map.</metadata>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#315b72"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f1e6"/>
+  <text x="70" y="76" font-family="serif" font-size="36" fill="#20313a">城市、信用与季风 / Cities, Credit and Monsoons</text>
+  <text x="70" y="112" font-family="sans-serif" font-size="18" fill="#66737a">机制关系，非地理比例 / Mechanism, not geographic scale</text>
+  <g font-family="sans-serif" font-size="22" fill="#20313a">
+    <rect x="70" y="170" width="330" height="145" rx="18" fill="#d9edf1" stroke="#315b72" stroke-width="3"/>
+    <text x="95" y="215">季风网络</text><text x="95" y="247" font-size="18">Monsoon network</text><text x="95" y="282" font-size="17">风窗 · 船期 · 等待</text>
+    <rect x="435" y="170" width="330" height="145" rx="18" fill="#f1dfc5" stroke="#986638" stroke-width="3"/>
+    <text x="460" y="215">城市网络</text><text x="460" y="247" font-size="18">Urban network</text><text x="460" y="282" font-size="17">仓储 · 税收 · 市场</text>
+    <rect x="800" y="170" width="330" height="145" rx="18" fill="#e6dff0" stroke="#705987" stroke-width="3"/>
+    <text x="825" y="215">信用网络</text><text x="825" y="247" font-size="18">Credit network</text><text x="825" y="282" font-size="17">代理 · 债务 · 执行</text>
+    <g stroke="#315b72" stroke-width="4" fill="none" marker-end="url(#arrow)"><path d="M400 242H432"/><path d="M765 242H797"/><path d="M965 315V390H600V392"/><path d="M600 390V315"/></g>
+    <g fill="#fffdf8" stroke="#315b72" stroke-width="3">
+      <circle cx="160" cy="470" r="66"/><circle cx="420" cy="470" r="66"/><circle cx="680" cy="470" r="66"/><circle cx="940" cy="470" r="66"/><circle cx="1100" cy="470" r="48"/>
+    </g>
+    <g font-size="18" text-anchor="middle"><text x="160" y="462">芒格洛尔</text><text x="160" y="489" font-size="15">Mangalore</text><text x="420" y="462">亚丁</text><text x="420" y="489" font-size="15">Aden</text><text x="680" y="462">港口城市</text><text x="680" y="489" font-size="15">Port city</text><text x="940" y="462">基尔瓦</text><text x="940" y="489" font-size="15">Kilwa</text><text x="1100" y="462">腹地</text><text x="1100" y="489" font-size="15">Hinterland</text></g>
+    <g stroke="#986638" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M226 470H350"/><path d="M486 470H610"/><path d="M746 470H872"/><path d="M1006 470H1050"/></g>
+    <rect x="100" y="590" width="1000" height="100" rx="12" fill="#20313a"/>
+    <text x="600" y="630" text-anchor="middle" fill="#fffdf8">交易周期：出发 → 到港 → 销售/兑换 → 清偿</text>
+    <text x="600" y="664" text-anchor="middle" fill="#d9edf1" font-size="18">等待、劳动与风险由不同参与者承担 / Waiting, labour and risk are distributed unequally</text>
+  </g>
+</svg>

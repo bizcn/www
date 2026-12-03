@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 集装箱多式联运系统</title>
+  <desc id="desc">同一标准箱在工厂、卡车、铁路、船舶和港口之间转运；标准、吊装设备、信息系统与资本投资共同降低运输成本。The same standardized container moves among factory, truck, rail, ship and port, with standards, lifting equipment, information systems and capital reducing transport costs.</desc>
+  <metadata>Original CC0-1.0 diagram. No carrier logos or port photographs.</metadata>
+  <defs><marker id="a" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 z" fill="#197a78"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f4ee"/>
+  <text x="64" y="68" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">集装箱多式联运系统</text>
+  <text x="64" y="106" font-family="Arial, sans-serif" font-size="21" fill="#607580">ONE BOX · MANY MODES · 示意图</text>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(70 235)"><rect width="200" height="230" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><path d="M50 90 V155 H150 V90 M40 155 H160" stroke="#132b3a" stroke-width="8" fill="none"/><rect x="52" y="40" width="96" height="56" fill="#197a78"/><path d="M66 54 H134 M66 70 H134 M66 86 H134" stroke="#fff" stroke-width="3"/><text x="100" y="198" font-size="25" fill="#132b3a">工厂装箱</text><text x="100" y="222" font-size="15" fill="#607580">FACTORY</text></g>
+    <g transform="translate(305 235)"><rect width="200" height="230" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><rect x="30" y="102" width="105" height="48" fill="#d56b4a"/><rect x="133" y="82" width="43" height="68" fill="#5b6675"/><circle cx="63" cy="160" r="17" fill="#132b3a"/><circle cx="155" cy="160" r="17" fill="#132b3a"/><text x="100" y="198" font-size="25" fill="#132b3a">公路接驳</text><text x="100" y="222" font-size="15" fill="#607580">TRUCK</text></g>
+    <g transform="translate(540 235)"><rect width="200" height="230" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><rect x="25" y="103" width="150" height="50" fill="#197a78"/><circle cx="55" cy="167" r="14" fill="#132b3a"/><circle cx="145" cy="167" r="14" fill="#132b3a"/><path d="M40 92 H170" stroke="#132b3a" stroke-width="5"/><text x="100" y="198" font-size="25" fill="#132b3a">铁路集疏</text><text x="100" y="222" font-size="15" fill="#607580">RAIL</text></g>
+    <g transform="translate(775 235)"><rect width="200" height="230" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><path d="M25 139 H175 L152 83 H50 Z" fill="#132b3a"/><rect x="50" y="66" width="36" height="27" fill="#d56b4a"/><rect x="93" y="66" width="36" height="27" fill="#197a78"/><rect x="136" y="66" width="36" height="27" fill="#d56b4a"/><path d="M18 157 Q100 182 183 157" fill="#78b8b3"/><text x="100" y="198" font-size="25" fill="#132b3a">远洋船舶</text><text x="100" y="222" font-size="15" fill="#607580">SHIP</text></g>
+    <g transform="translate(1010 235)"><rect width="140" height="230" rx="20" fill="#fff" stroke="#d6ddd8" stroke-width="2"/><path d="M35 55 H105 M70 55 V140 M42 140 H98" stroke="#132b3a" stroke-width="7"/><path d="M40 140 V165 M100 140 V165" stroke="#d56b4a" stroke-width="6"/><text x="70" y="198" font-size="25" fill="#132b3a">港口</text><text x="70" y="222" font-size="15" fill="#607580">PORT</text></g>
+  </g>
+  <g stroke="#197a78" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M270 350 H297"/><path d="M505 350 H532"/><path d="M740 350 H767"/><path d="M975 350 H1002"/></g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <rect x="70" y="525" width="1080" height="148" rx="18" fill="#e4eeea"/>
+    <text x="100" y="566" font-size="23" fill="#132b3a">共同接口 / SHARED INTERFACE</text>
+    <text x="100" y="603" font-size="20" fill="#197a78">尺寸 · 角件 · 强度 · 识别码 · 单据 · 数据</text>
+    <text x="100" y="637" font-size="18" fill="#607580">DIMENSIONS · CORNER FITTINGS · RATINGS · ID · DOCUMENTS · DATA</text>
+    <text x="760" y="603" font-size="20" fill="#d56b4a">TEU = 二十英尺标准箱当量</text>
+  </g>
+</svg>

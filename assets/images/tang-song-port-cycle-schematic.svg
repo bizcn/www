@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：瓷器从窑场进入港口，经市舶司管理与船舶装载，沿季风航线出海，换回香料等货物。Schematic: ceramics move from kilns to port controls and ship loading, then sail on monsoon routes with aromatics returning.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. Not a geographic map.</metadata>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#365f75"/></marker></defs>
+  <rect width="1200" height="760" fill="#f5f0e4"/>
+  <text x="64" y="72" font-family="serif" font-size="36" fill="#20313a">宋代海贸的交易周期 / A Song maritime trade cycle</text>
+  <text x="64" y="108" font-family="sans-serif" font-size="18" fill="#69767a">流程示意，不表示固定航线或比例 / Process schematic, not a fixed itinerary</text>
+  <g font-family="sans-serif" fill="#20313a">
+    <g stroke="#365f75" stroke-width="3" fill="#fffdf8">
+      <rect x="60" y="180" width="220" height="150" rx="14"/><rect x="340" y="180" width="220" height="150" rx="14"/><rect x="620" y="180" width="220" height="150" rx="14"/><rect x="900" y="180" width="240" height="150" rx="14"/>
+    </g>
+    <g font-size="24" text-anchor="middle"><text x="170" y="235">窑场</text><text x="450" y="235">市舶司</text><text x="730" y="235">港口与船</text><text x="1020" y="235">海外市场</text></g>
+    <g font-size="17" text-anchor="middle" fill="#5a666d"><text x="170" y="276">生产 · 分级 · 包装</text><text x="450" y="276">申报 · 税收 · 查验</text><text x="730" y="276">仓储 · 装载 · 修船</text><text x="1020" y="276">销售 · 回程采购</text></g>
+    <g stroke="#365f75" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M280 255H335"/><path d="M560 255H615"/><path d="M840 255H895"/></g>
+    <path d="M1020 345V455H170V340" stroke="#986638" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <text x="600" y="442" text-anchor="middle" font-size="22" fill="#986638">返程货物：香料、药材与金属 / Returning aromatics, medicines and metals</text>
+    <g fill="#d9edf1"><rect x="60" y="520" width="330" height="120" rx="14"/></g>
+    <g fill="#f1dfc5"><rect x="435" y="520" width="330" height="120" rx="14"/></g>
+    <g fill="#e6dff0"><rect x="810" y="520" width="330" height="120" rx="14"/></g>
+    <g font-size="20" text-anchor="middle"><text x="225" y="565">季风决定时间</text><text x="600" y="565">消息先于货物</text><text x="975" y="565">账期连接各节点</text><text x="225" y="605" font-size="17">Wind sets the schedule</text><text x="600" y="605" font-size="17">Letters move ahead</text><text x="975" y="605" font-size="17">Debt links the stages</text></g>
+    <text x="600" y="700" text-anchor="middle" font-size="20">国家、商人与生产者共同参与，收益并不均分</text>
+  </g>
+</svg>

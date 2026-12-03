@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <!-- Original schematic. CC0 1.0 public-domain dedication. -->
+  <title id="title">2008金融风险传导机制 / 2008 financial risk transmission</title>
+  <desc id="desc">示意图：抵押贷款被打包，回购融资依赖抵押品估值；价值下跌触发追加保证金和甩卖，再压缩信贷并打击实体经济。/ Schematic: mortgages are packaged and repo financing depends on collateral values; falling values trigger margin calls and fire sales, tightening credit and hitting the real economy.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="55" y="63" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f172a">当“安全资产”失去安全 / When “safe assets” stop feeling safe</text>
+  <text x="55" y="99" font-family="sans-serif" font-size="18" fill="#b45309">示意图 · 机制链，不是机构间真实交易图 / Schematic · mechanism, not actual interbank transactions</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="45" y="215" width="180" height="125" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="135" y="257" font-size="22" font-weight="700" fill="#1e3a8a">房贷与房价</text><text x="135" y="290" font-size="17" fill="#1e3a8a">Mortgages</text><text x="135" y="315" font-size="15" fill="#1e3a8a">house prices</text>
+    <rect x="265" y="215" width="180" height="125" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="355" y="257" font-size="22" font-weight="700" fill="#4c1d95">证券化与CDO</text><text x="355" y="290" font-size="16" fill="#4c1d95">Securitization</text><text x="355" y="315" font-size="16" fill="#4c1d95">credit tranches</text>
+    <rect x="485" y="215" width="180" height="125" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="575" y="257" font-size="22" font-weight="700" fill="#78350f">回购融资</text><text x="575" y="290" font-size="17" fill="#78350f">Repo funding</text><text x="575" y="315" font-size="15" fill="#78350f">short-term debt</text>
+    <rect x="705" y="215" width="180" height="125" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+    <text x="795" y="257" font-size="22" font-weight="700" fill="#7c2d12">估值与保证金</text><text x="795" y="290" font-size="16" fill="#7c2d12">Collateral value</text><text x="795" y="315" font-size="15" fill="#7c2d12">margin calls</text>
+    <rect x="925" y="215" width="180" height="125" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="1015" y="257" font-size="22" font-weight="700" fill="#991b1b">甩卖与挤兑</text><text x="1015" y="290" font-size="17" fill="#991b1b">Fire sales</text><text x="1015" y="315" font-size="15" fill="#991b1b">runs</text>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="3" marker-end="url(#a)"><line x1="225" y1="277" x2="264" y2="277"/><line x1="445" y1="277" x2="484" y2="277"/><line x1="665" y1="277" x2="704" y2="277"/><line x1="885" y1="277" x2="924" y2="277"/><path d="M1015 340 C1015 430, 850 425, 795 405"/></g>
+  <rect x="705" y="390" width="180" height="125" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="795" y="433" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">信贷收缩</text><text x="795" y="466" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#0f172a">Credit crunch</text><text x="795" y="491" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">liquidity spiral</text>
+  <rect x="925" y="475" width="180" height="125" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="1015" y="518" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">企业与家庭</text><text x="1015" y="551" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f172a">Jobs · demand</text><text x="1015" y="576" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f172a">foreclosures</text>
+  <line x1="885" y1="452" x2="924" y2="495" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="285" y="390" width="340" height="125" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="455" y="427" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#4c1d95">AIG：保险集团的衍生品敞口</text>
+  <text x="455" y="459" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155">CDS collateral calls → liquidity crisis</text>
+  <text x="455" y="487" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155">systemic rescue, September 2008</text>
+  <line x1="625" y1="452" x2="704" y2="452" stroke="#7c3aed" stroke-width="3" marker-end="url(#a)"/>
+  <text x="55" y="659" font-family="sans-serif" font-size="18" fill="#475569">雷曼倒闭不是唯一原因，却使抵押品怀疑变成全面挤兑。/ Lehman was not the only cause, but it turned collateral doubt into a general run.</text>
+</svg>

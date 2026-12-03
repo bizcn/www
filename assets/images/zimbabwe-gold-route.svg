@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Great Zimbabwe: gold, Sofala and the Indian Ocean</title>
+  <desc id="desc">A schematic showing Great Zimbabwe's cattle and farming base, gold and ivory moving through Sofala and Kilwa to Indian Ocean markets, and imported glass beads, ceramics and cloth returning inland.</desc>
+  <defs>
+    <marker id="goldArrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#a9781f"/>
+    </marker>
+    <marker id="blueArrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#2f5d7c"/>
+    </marker>
+    <linearGradient id="plateau" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5ecd9"/>
+      <stop offset="100%" stop-color="#e3d1b1"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcebf2"/>
+      <stop offset="100%" stop-color="#b6d4e2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf7ef"/>
+  <text x="60" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#2b2118">Great Zimbabwe: gold, Sofala and the Indian Ocean</text>
+  <text x="60" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#6b5a45">A mechanism schematic, not a historical map or a trade-volume estimate</text>
+
+  <!-- Plateau panel -->
+  <rect x="55" y="130" width="500" height="590" rx="16" fill="url(#plateau)" stroke="#c9b38c" stroke-width="2"/>
+  <text x="85" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#6b4b22">Zimbabwe plateau</text>
+
+  <!-- City -->
+  <rect x="105" y="235" width="260" height="150" rx="14" fill="#fffaf0" stroke="#a9781f" stroke-width="3"/>
+  <text x="235" y="273" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#3a2a17">Great Zimbabwe</text>
+  <text x="235" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">dry-stone walls, elite and</text>
+  <text x="235" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">commoner residences</text>
+  <text x="235" y="350" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">c. 11th–15th centuries</text>
+
+  <!-- Base economy -->
+  <rect x="105" y="455" width="260" height="150" rx="14" fill="#fffaf0" stroke="#b48b4e" stroke-width="2"/>
+  <text x="235" y="490" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Local economy</text>
+  <text x="235" y="518" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">cattle, farming, iron, copper</text>
+  <text x="235" y="542" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">gold working and ivory</text>
+  <text x="235" y="570" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">wealth, bridewealth, ritual</text>
+
+  <!-- Gold and ivory node -->
+  <rect x="420" y="235" width="110" height="150" rx="12" fill="#fff4d8" stroke="#a9781f" stroke-width="2"/>
+  <text x="475" y="275" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3a2a17">Gold</text>
+  <text x="475" y="298" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">dust and</text>
+  <text x="475" y="318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">reef gold</text>
+  <text x="475" y="348" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">ivory</text>
+
+  <!-- Ocean panel -->
+  <rect x="650" y="130" width="495" height="590" rx="16" fill="url(#ocean)" stroke="#8fb3c8" stroke-width="2"/>
+  <text x="680" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#24506b">Indian Ocean</text>
+
+  <!-- Sofala -->
+  <rect x="690" y="255" width="180" height="112" rx="14" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="3"/>
+  <text x="780" y="291" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#1f4358">Sofala</text>
+  <text x="780" y="318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">coastal port</text>
+  <text x="780" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">gold outlet</text>
+
+  <!-- Kilwa -->
+  <rect x="915" y="255" width="180" height="112" rx="14" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="3"/>
+  <text x="1005" y="291" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#1f4358">Kilwa</text>
+  <text x="1005" y="318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">Swahili city-state</text>
+  <text x="1005" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">tribute and trade</text>
+
+  <!-- Destinations -->
+  <rect x="690" y="455" width="180" height="100" rx="12" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="780" y="488" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1f4358">Arabia and Persia</text>
+  <text x="780" y="514" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">glass, ceramics, cloth</text>
+
+  <rect x="915" y="455" width="180" height="100" rx="12" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="1005" y="488" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1f4358">India and China</text>
+  <text x="1005" y="514" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">beads, celadon, cotton</text>
+
+  <!-- Portugal box -->
+  <rect x="690" y="600" width="405" height="95" rx="12" fill="#fff8e8" stroke="#b48b4e" stroke-width="2"/>
+  <text x="715" y="632" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3a2a17">Portuguese arrival, 1505</text>
+  <text x="715" y="658" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">forts, tribute and attempts to control the Sofala outlet</text>
+  <text x="715" y="680" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">the gold sources remained inland</text>
+
+  <!-- Arrows -->
+  <line x1="365" y1="310" x2="420" y2="310" stroke="#a9781f" stroke-width="3" marker-end="url(#goldArrow)"/>
+  <line x1="530" y1="310" x2="690" y2="310" stroke="#a9781f" stroke-width="3" marker-end="url(#goldArrow)"/>
+  <line x1="870" y1="310" x2="915" y2="310" stroke="#a9781f" stroke-width="3" marker-end="url(#goldArrow)"/>
+  <text x="575" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4a1c">gold and ivory out</text>
+
+  <line x1="870" y1="360" x2="780" y2="455" stroke="#2f5d7c" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#blueArrow)"/>
+  <line x1="780" y1="455" x2="780" y2="370" stroke="#2f5d7c" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#blueArrow)"/>
+  <text x="795" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#24506b">imports back</text>
+
+  <line x1="1005" y1="455" x2="1005" y2="370" stroke="#2f5d7c" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#blueArrow)"/>
+
+  <!-- Footnote -->
+  <text x="60" y="766" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">Original schematic by A Thousand Gold contributors, CC0 1.0. It shows mechanisms described by Ibn Battuta, Portuguese accounts and archaeology; it does not measure trade.</text>
+</svg>

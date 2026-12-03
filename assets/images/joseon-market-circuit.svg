@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">The market circuit of Joseon: tribute, sijeon, land tax and jangsi</title>
+  <desc id="desc">A schematic of rural land tax, tribute and periodic markets moving through water transport and state granaries to Hanseong's licensed shops, government offices and palace, with monetisation and the limits of anti-commerce rhetoric marked below.</desc>
+  <defs>
+    <marker id="arrowBrown" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a5a2b"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5d7c"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a3b2e"/>
+    </marker>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8efd9"/>
+      <stop offset="100%" stop-color="#ead6ae"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9f3f7"/>
+      <stop offset="100%" stop-color="#cfe3ec"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf7ef"/>
+
+  <text x="60" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#2b2118">The market circuit of Joseon</text>
+  <text x="1140" y="50" text-anchor="end" font-family="'Noto Serif CJK SC', SimSun, serif" font-size="23" fill="#2b2118">朝鲜王朝的市场回路</text>
+  <text x="60" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#6b5a45">Tribute, licensed shops, land tax and periodic markets, 1392–1897</text>
+
+  <!-- Rural panel -->
+  <rect x="45" y="110" width="350" height="340" rx="14" fill="url(#land)" stroke="#b48b4e" stroke-width="2"/>
+  <text x="70" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#6b4b22">Rural districts 地方农村</text>
+
+  <rect x="70" y="160" width="300" height="78" rx="10" fill="#fffaf0" stroke="#8a5a2b" stroke-width="2"/>
+  <text x="90" y="187" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3a2a17">Land tax 田税</text>
+  <text x="90" y="209" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">grain assessed by land grade</text>
+  <text x="90" y="228" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">moved by water and road</text>
+
+  <rect x="70" y="252" width="300" height="78" rx="10" fill="#fffaf0" stroke="#8a5a2b" stroke-width="2"/>
+  <text x="90" y="279" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3a2a17">Tribute 贡物</text>
+  <text x="90" y="301" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">local specialities via gongin</text>
+  <text x="90" y="320" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">pangnap advances and levies</text>
+
+  <rect x="70" y="344" width="300" height="78" rx="10" fill="#fffaf0" stroke="#4a6b3a" stroke-width="2"/>
+  <text x="90" y="371" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#2f4a24">Periodic markets 场市</text>
+  <text x="90" y="393" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#4a5f3a">peasants and small producers</text>
+  <text x="90" y="412" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#4a5f3a">market days increased over time</text>
+
+  <!-- River panel -->
+  <rect x="425" y="110" width="320" height="340" rx="14" fill="url(#water)" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="450" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4358">River and granaries 水路与粮仓</text>
+
+  <polygon points="465,185 585,185 570,215 480,215" fill="#8a5a2b" opacity="0.85"/>
+  <line x1="500" y1="185" x2="500" y2="170" stroke="#5a3a1e" stroke-width="3"/>
+  <line x1="500" y1="170" x2="545" y2="170" stroke="#5a3a1e" stroke-width="3"/>
+  <text x="450" y="240" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1f4358">Grain boats 漕船</text>
+  <text x="450" y="258" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">Han River route to the capital</text>
+
+  <rect x="465" y="280" width="235" height="82" rx="8" fill="#fffaf0" stroke="#2f5d7c" stroke-width="2"/>
+  <polygon points="455,280 710,280 680,262 485,262" fill="#b48b4e"/>
+  <text x="485" y="307" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f4358">State granaries 国家粮仓</text>
+  <text x="485" y="328" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">capital, transport and military stores</text>
+  <text x="485" y="347" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">army grain, relief and price relief</text>
+
+  <text x="450" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#9a3b2e">Costs: transit loss, damp, rats, fire, theft</text>
+  <text x="450" y="421" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#9a3b2e">Commutations shift more of the chain to markets</text>
+
+  <!-- Hanseong panel -->
+  <rect x="775" y="110" width="380" height="340" rx="14" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="800" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4358">Hanseong 汉城</text>
+
+  <rect x="800" y="160" width="150" height="75" rx="8" fill="#fffaf0" stroke="#8a5a2b" stroke-width="2"/>
+  <text x="817" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#3a2a17">Sijeon 市廛</text>
+  <text x="817" y="207" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">licensed shops</text>
+  <text x="817" y="225" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">by commodity</text>
+
+  <rect x="975" y="160" width="155" height="75" rx="8" fill="#f2f8fb" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="992" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f4358">Government 官府</text>
+  <text x="992" y="207" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">taxes and procurement</text>
+  <text x="992" y="225" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">licences and inspection</text>
+
+  <rect x="800" y="265" width="150" height="65" rx="8" fill="#f8f1e4" stroke="#b48b4e" stroke-width="2"/>
+  <text x="817" y="291" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#3a2a17">Palace 宫廷</text>
+  <text x="817" y="312" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">ritual and court demand</text>
+
+  <rect x="975" y="265" width="155" height="65" rx="8" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="992" y="291" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1f4358">Consumers 消费者</text>
+  <text x="992" y="312" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#41677d">officials and city households</text>
+
+  <text x="800" y="372" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8a5a2b">Licence creates rent; sangse, chaekpan and jabyeok are the price</text>
+  <text x="800" y="392" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8a5a2b">Procurement and pricing shape cloth, rice and salt supply</text>
+  <text x="800" y="412" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#9a3b2e">Nanjŏn: private traders pressure licensed shops</text>
+
+  <!-- Arrows: rural to river -->
+  <line x1="370" y1="199" x2="462" y2="199" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrowBrown)"/>
+  <line x1="370" y1="291" x2="462" y2="291" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrowBrown)"/>
+
+  <!-- Boat to granary -->
+  <line x1="582" y1="240" x2="582" y2="278" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+  <!-- Granary to government -->
+  <path d="M700 321 L760 321 L760 245 L1052 245 L1052 237" fill="none" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <text x="708" y="314" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#2f5d7c">grain and supplies</text>
+
+  <!-- Sijeon to government -->
+  <line x1="950" y1="197" x2="972" y2="197" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrowBrown)"/>
+
+  <!-- Sijeon to palace -->
+  <line x1="875" y1="235" x2="875" y2="262" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrowBrown)"/>
+
+  <!-- Palace to consumers -->
+  <line x1="950" y1="297" x2="972" y2="297" stroke="#b48b4e" stroke-width="3" marker-end="url(#arrowBrown)"/>
+
+  <!-- Government to consumers -->
+  <line x1="1052" y1="235" x2="1052" y2="262" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+  <!-- Jangsi dashed to river networks -->
+  <path d="M370 383 L410 383 L410 440 L740 440" fill="none" stroke="#4a6b3a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrowBrown)"/>
+  <text x="585" y="432" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#4a6b3a">itinerant traders, boat merchants and gongin connect local markets</text>
+
+  <!-- Monetisation panel -->
+  <rect x="45" y="475" width="560" height="220" rx="14" fill="#fff8e8" stroke="#b48b4e" stroke-width="2"/>
+  <text x="70" y="505" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#3a2a17">Monetisation 货币化</text>
+
+  <rect x="70" y="520" width="240" height="82" rx="8" fill="#fffaf0" stroke="#8a5a2b" stroke-width="2"/>
+  <text x="88" y="545" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#3a2a17">Daedong law 1608 大同法</text>
+  <text x="88" y="566" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">normally 12 du rice per gyeol</text>
+  <text x="88" y="584" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">state buys through merchants</text>
+
+  <rect x="335" y="520" width="245" height="82" rx="8" fill="#fffaf0" stroke="#8a5a2b" stroke-width="2"/>
+  <text x="353" y="545" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#3a2a17">Sangpyeong tongbo 1678</text>
+  <text x="353" y="566" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">copper cash; wider use late 17c</text>
+  <text x="353" y="584" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">silver for large and foreign trade</text>
+
+  <circle cx="125" cy="640" r="17" fill="none" stroke="#8a5a2b" stroke-width="3"/>
+  <rect x="119" y="634" width="12" height="12" fill="#8a5a2b"/>
+  <text x="155" y="646" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">Money did not replace hierarchy: cloth and grain persisted.</text>
+  <text x="70" y="678" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#9a3b2e">Uneven monetisation: capital and routes first; distant regions later.</text>
+
+  <!-- Dashed links: Daedong to tribute, coin to sijeon -->
+  <path d="M190 520 L190 450 L220 450 L220 422" fill="none" stroke="#9a3b2e" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrowRed)"/>
+  <path d="M457 520 L457 460 L875 460 L875 452" fill="none" stroke="#9a3b2e" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrowRed)"/>
+
+  <!-- Limits panel -->
+  <rect x="625" y="475" width="530" height="220" rx="14" fill="#fbf3f0" stroke="#9a3b2e" stroke-width="2"/>
+  <text x="650" y="505" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#6b2a20">Limits of the anti-commerce rhetoric 抑商修辞的边界</text>
+  <text x="650" y="538" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4034">• The state condemns merchants but depends on procurement.</text>
+  <text x="650" y="563" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4034">• Licences create rents and disputes with nanjŏn traders.</text>
+  <text x="650" y="588" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4034">• Local markets, women and peasants are thin in court records.</text>
+  <text x="650" y="613" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4034">• Commercialisation is real but uneven and regionally varied.</text>
+  <text x="650" y="638" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4034">• Not a free market, and not a stagnant economy.</text>
+
+  <text x="60" y="742" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b5a45">Original explanatory diagram by A Thousand Gold contributors, CC0 1.0. It is not a historical photograph, ancient map or archaeological evidence, and reports no real prices, volumes or tax yields.</text>
+  <text x="60" y="764" font-family="'Noto Serif CJK SC', SimSun, serif" font-size="12" fill="#6b5a45">原创机制示意图，不是历史照片、古地图或考古证据；不表示真实价格、运量或税收数字。</text>
+</svg>

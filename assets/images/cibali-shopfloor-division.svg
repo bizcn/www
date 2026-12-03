@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">The shopfloor as a hierarchy: Cibali Régie factory</title>
+  <desc id="desc">A diagram of the Cibali tobacco factory's production sequence, showing male and female task segregation, skill labels, supervision, and a timeline from 1884 to 1925.</desc>
+  <defs>
+    <filter id="shadow2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2b2118" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b5a45"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="#f7f1e3"/>
+  <rect x="24" y="24" width="1152" height="712" fill="none" stroke="#d8c8aa" stroke-width="1.5"/>
+
+  <text x="55" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#2b2118">The shopfloor as a hierarchy</text>
+  <text x="55" y="105" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6b5a45" letter-spacing="1.8">CIBALI RÉGIE FACTORY, ISTANBUL, EARLY TWENTIETH CENTURY</text>
+
+  <!-- Legend -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <rect x="760" y="60" width="16" height="16" fill="#dbe4e8" stroke="#8aa0aa"/>
+    <text x="784" y="73" fill="#4a5b63">male-labelled tasks</text>
+    <rect x="930" y="60" width="16" height="16" fill="#f0ded3" stroke="#c08b72"/>
+    <text x="954" y="73" fill="#7a4a36">female-labelled tasks</text>
+  </g>
+
+  <!-- Process boxes -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- Depot -->
+    <rect x="50" y="155" width="165" height="150" rx="4" fill="#fffaf0" stroke="#b9a88d" filter="url(#shadow2)"/>
+    <text x="132" y="184" text-anchor="middle" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">DEPOT</text>
+    <text x="132" y="210" text-anchor="middle" font-size="15" fill="#2b2118">Bales &amp; daily quota</text>
+    <text x="132" y="234" text-anchor="middle" font-size="12" fill="#5c4b39">weighed, counted,</text>
+    <text x="132" y="252" text-anchor="middle" font-size="12" fill="#5c4b39">issued to workshops</text>
+
+    <!-- Sorting -->
+    <rect x="240" y="155" width="165" height="150" rx="4" fill="#dbe4e8" stroke="#8aa0aa" filter="url(#shadow2)"/>
+    <text x="322" y="184" text-anchor="middle" font-size="11.5" fill="#35525c" letter-spacing="1.1">SORTING &amp; BLENDING</text>
+    <text x="322" y="210" text-anchor="middle" font-size="15" fill="#1f3339">tütüncü</text>
+    <text x="322" y="234" text-anchor="middle" font-size="12" fill="#3f555c">leaf by leaf,</text>
+    <text x="322" y="252" text-anchor="middle" font-size="12" fill="#3f555c">moisture and aroma</text>
+
+    <!-- Cutting -->
+    <rect x="430" y="155" width="165" height="150" rx="4" fill="#dbe4e8" stroke="#8aa0aa" filter="url(#shadow2)"/>
+    <text x="512" y="184" text-anchor="middle" font-size="11.5" fill="#35525c" letter-spacing="1.1">CUTTING</text>
+    <text x="512" y="210" text-anchor="middle" font-size="15" fill="#1f3339">Hand or steam</text>
+    <text x="512" y="234" text-anchor="middle" font-size="12" fill="#3f555c">fine leaf by hand;</text>
+    <text x="512" y="252" text-anchor="middle" font-size="12" fill="#3f555c">lower grades by machine</text>
+
+    <!-- Rolling -->
+    <rect x="620" y="155" width="180" height="150" rx="4" fill="#f0ded3" stroke="#c08b72" filter="url(#shadow2)"/>
+    <text x="710" y="184" text-anchor="middle" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">ROLLING &amp; PACKING</text>
+    <text x="710" y="210" text-anchor="middle" font-size="15" fill="#3d2418">Women workers</text>
+    <text x="710" y="234" text-anchor="middle" font-size="12" fill="#6b4230">cigarettes, loose tobacco,</text>
+    <text x="710" y="252" text-anchor="middle" font-size="12" fill="#6b4230">papers, tins, packages</text>
+
+    <!-- Weighing -->
+    <rect x="825" y="155" width="165" height="150" rx="4" fill="#fffaf0" stroke="#b9a88d" filter="url(#shadow2)"/>
+    <text x="907" y="184" text-anchor="middle" font-size="11.5" fill="#7a3b2e" letter-spacing="1.1">WEIGHING</text>
+    <text x="907" y="210" text-anchor="middle" font-size="15" fill="#2b2118">Quality check</text>
+    <text x="907" y="234" text-anchor="middle" font-size="12" fill="#5c4b39">100-pack boards;</text>
+    <text x="907" y="252" text-anchor="middle" font-size="12" fill="#5c4b39">repack if weights differ</text>
+
+    <!-- Finished -->
+    <rect x="1015" y="155" width="135" height="150" rx="4" fill="#2f625e" stroke="#244b48" filter="url(#shadow2)"/>
+    <text x="1082" y="184" text-anchor="middle" font-size="11.5" fill="#d9e7df" letter-spacing="1.1">FINISHED</text>
+    <text x="1082" y="210" text-anchor="middle" font-size="15" fill="#ffffff">Goods</text>
+    <text x="1082" y="234" text-anchor="middle" font-size="12" fill="#e8f0ea">domestic sale</text>
+    <text x="1082" y="252" text-anchor="middle" font-size="12" fill="#e8f0ea">and export</text>
+  </g>
+
+  <!-- Arrows -->
+  <g stroke="#6b5a45" stroke-width="2.1" fill="none" marker-end="url(#arrow2)">
+    <line x1="215" y1="230" x2="233" y2="230"/>
+    <line x1="405" y1="230" x2="423" y2="230"/>
+    <line x1="595" y1="230" x2="613" y2="230"/>
+    <line x1="800" y1="230" x2="818" y2="230"/>
+    <line x1="990" y1="230" x2="1008" y2="230"/>
+  </g>
+
+  <!-- Gender boundary and supervision -->
+  <line x1="603" y1="130" x2="603" y2="330" stroke="#7a3b2e" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="610" y="123" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a3b2e">single-sex departments; superintendents cross the line</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="240" y="330" width="355" height="70" rx="3" fill="#eef2f3" stroke="#b9cbd1"/>
+    <text x="256" y="352" font-size="11.5" fill="#35525c" letter-spacing="1">SKILL LABEL: SKILLED</text>
+    <text x="256" y="374" font-size="12.5" fill="#2b2118">Male tütüncü guarded the blend;</text>
+    <text x="256" y="392" font-size="12.5" fill="#2b2118">hand-cutters held the fine cut.</text>
+
+    <rect x="620" y="330" width="370" height="70" rx="3" fill="#f8ebe3" stroke="#d8b19d"/>
+    <text x="636" y="352" font-size="11.5" fill="#7a3b2e" letter-spacing="1">SKILL LABEL: UNSKILLED</text>
+    <text x="636" y="374" font-size="12.5" fill="#2b2118">Women's packing and rolling demanded precision,</text>
+    <text x="636" y="392" font-size="12.5" fill="#2b2118">but was classified and paid as unskilled piecework.</text>
+  </g>
+
+  <!-- Cost/control strip -->
+  <rect x="240" y="415" width="910" height="58" rx="3" fill="#efe3cb" stroke="#d2bea0"/>
+  <text x="256" y="438" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a3b2e" letter-spacing="1.2">CONTROL POINTS</text>
+  <text x="256" y="459" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#2b2118">Piece rates, fines, weighing boards and superintendents turned dexterity into a measurable output — and made the body a cost centre.</text>
+
+  <!-- Timeline -->
+  <text x="55" y="526" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#7a3b2e" letter-spacing="1.4">A WORKPLACE TIMELINE</text>
+  <line x1="70" y1="580" x2="1130" y2="580" stroke="#b9a88d" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#2b2118">
+    <circle cx="120" cy="580" r="5" fill="#7a3b2e"/>
+    <text x="120" y="558" text-anchor="middle" font-size="14" fill="#7a3b2e">1884</text>
+    <text x="120" y="607" text-anchor="middle">Cibali factory</text>
+    <text x="120" y="624" text-anchor="middle">opens</text>
+
+    <circle cx="330" cy="580" r="5" fill="#7a3b2e"/>
+    <text x="330" y="558" text-anchor="middle" font-size="14" fill="#7a3b2e">1893</text>
+    <text x="330" y="607" text-anchor="middle">protest against</text>
+    <text x="330" y="624" text-anchor="middle">new grinding machines</text>
+
+    <circle cx="540" cy="580" r="5" fill="#7a3b2e"/>
+    <text x="540" y="558" text-anchor="middle" font-size="14" fill="#7a3b2e">1904</text>
+    <text x="540" y="607" text-anchor="middle">strike over withheld</text>
+    <text x="540" y="624" text-anchor="middle">weekly pay</text>
+
+    <circle cx="750" cy="580" r="5" fill="#7a3b2e"/>
+    <text x="750" y="558" text-anchor="middle" font-size="14" fill="#7a3b2e">1908</text>
+    <text x="750" y="607" text-anchor="middle">constitutional</text>
+    <text x="750" y="624" text-anchor="middle">revolution opens politics</text>
+
+    <circle cx="960" cy="580" r="5" fill="#7a3b2e"/>
+    <text x="960" y="558" text-anchor="middle" font-size="14" fill="#7a3b2e">1925</text>
+    <text x="960" y="607" text-anchor="middle">tobacco monopoly</text>
+    <text x="960" y="624" text-anchor="middle">nationalised</text>
+  </g>
+
+  <text x="55" y="690" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#8a7760">Schematic, not to scale. The gender labels describe how the factory classified tasks, not the actual skill required; see the research file for archival qualifications.</text>
+  <text x="55" y="712" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#8a7760">Design: World Business History contributors, CC0 1.0.</text>
+</svg>

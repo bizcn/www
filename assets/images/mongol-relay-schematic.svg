@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：持牌旅行者凭授权进入驿站链，获得马匹、住宿和护卫，同时承担地方征发与税收成本。Schematic: an authorised traveller enters relay stations for horses, lodging and escorts, while local communities bear requisitions and taxes.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. Conceptual, not geographic scale.</metadata>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#315b72"/></marker></defs>
+  <rect width="1200" height="760" fill="#f5f0e4"/>
+  <text x="65" y="72" font-family="serif" font-size="36" fill="#20313a">牌符与驿站：授权、补给与征发 / Tablets and relays</text>
+  <text x="65" y="108" font-family="sans-serif" font-size="18" fill="#66737a">机制示意，非地图 / Mechanism, not a map</text>
+  <g font-family="sans-serif" fill="#20313a">
+    <rect x="65" y="180" width="250" height="190" rx="20" fill="#f1dfc5" stroke="#986638" stroke-width="3"/>
+    <text x="190" y="238" text-anchor="middle" font-size="25">持牌旅行者</text><text x="190" y="274" text-anchor="middle" font-size="18">Authorised traveller</text>
+    <rect x="98" y="302" width="184" height="42" rx="8" fill="#986638"/><text x="190" y="331" text-anchor="middle" font-size="18" fill="#fffdf8">身份与授权 / Authority</text>
+    <g stroke="#315b72" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M315 275H390"/></g>
+    <g fill="#fffdf8" stroke="#315b72" stroke-width="3"><rect x="395" y="170" width="200" height="210" rx="15"/><rect x="675" y="170" width="200" height="210" rx="15"/><rect x="955" y="170" width="200" height="210" rx="15"/></g>
+    <g font-size="23" text-anchor="middle"><text x="495" y="215">驿站一</text><text x="775" y="215">驿站二</text><text x="1055" y="215">驿站三</text></g>
+    <g font-size="17" text-anchor="middle" fill="#5a666d"><text x="495" y="255">换马 · 住宿</text><text x="495" y="285">消息中继</text><text x="775" y="255">补给 · 护卫</text><text x="775" y="285">维护与征税</text><text x="1055" y="255">下一段行程</text><text x="1055" y="285">风险重新判断</text></g>
+    <g stroke="#315b72" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M595 275H670"/><path d="M875 275H950"/></g>
+    <rect x="65" y="450" width="1090" height="100" rx="16" fill="#d9edf1"/>
+    <text x="610" y="493" text-anchor="middle" font-size="23">旅行者获得：保护、交通与补给</text><text x="610" y="528" text-anchor="middle" font-size="18">Protection, transport and supplies</text>
+    <rect x="65" y="580" width="1090" height="115" rx="16" fill="#ead8cf"/>
+    <text x="610" y="625" text-anchor="middle" font-size="23">地方社会承担：马匹、粮食、劳力与税收</text><text x="610" y="661" text-anchor="middle" font-size="18">Local communities provide horses, grain, labour and revenue</text>
+  </g>
+</svg>

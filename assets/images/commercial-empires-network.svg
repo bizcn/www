@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">大航海商业帝国网络示意图 / Commercial empire network schematic</title>
+  <desc id="desc">示意图：欧洲、非洲、美洲、南亚和东南亚由白银、商品与强制劳动航线相连，同时标明征服、疾病、奴隶制和抵抗。Schematic, not a map: Europe, Africa, the Americas, South and Southeast Asia were linked by silver, commodities and coerced labor, alongside conquest, disease, slavery and resistance.</desc>
+  <metadata>Original diagram by HungerG, 2026-11-25. Dedicated to the public domain under CC0 1.0. 示意图，非精确地图。No third-party image assets.</metadata>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#b14b3b"/></marker></defs>
+  <rect width="1200" height="760" fill="#f4efe4"/>
+  <text x="70" y="70" font-family="serif" font-size="34" fill="#172f3b">商业帝国不是一条航线，而是一张权力网络</text>
+  <text x="70" y="108" font-family="sans-serif" font-size="22" fill="#52656d">Commercial empires were networks of power, not single routes · 示意图 / SCHEMATIC</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g><rect x="80" y="180" width="220" height="110" rx="16" fill="#dce8ec" stroke="#172f3b" stroke-width="2"/><text x="190" y="220" font-size="25">欧洲 Europe</text><text x="190" y="258" font-size="18">资本 · 国家 · 公司</text></g>
+    <g><rect x="420" y="180" width="220" height="110" rx="16" fill="#eadfca" stroke="#172f3b" stroke-width="2"/><text x="530" y="220" font-size="25">非洲 Africa</text><text x="530" y="258" font-size="18">被奴役者 · 抵抗</text></g>
+    <g><rect x="850" y="180" width="260" height="110" rx="16" fill="#eadfca" stroke="#172f3b" stroke-width="2"/><text x="980" y="220" font-size="25">美洲 Americas</text><text x="980" y="258" font-size="18">白银 · 土地 · 种植园</text></g>
+    <g><rect x="80" y="400" width="220" height="110" rx="16" fill="#dce8ec" stroke="#172f3b" stroke-width="2"/><text x="190" y="440" font-size="25">南亚 South Asia</text><text x="190" y="478" font-size="18">棉布 · 靛蓝 · 劳工</text></g>
+    <g><rect x="850" y="400" width="260" height="110" rx="16" fill="#dce8ec" stroke="#172f3b" stroke-width="2"/><text x="980" y="440" font-size="25">东南亚 Southeast Asia</text><text x="980" y="478" font-size="18">香料 · 港口 · 商路</text></g>
+  </g>
+  <g fill="none" stroke="#b14b3b" stroke-width="4" marker-end="url(#a)">
+    <path d="M300 235 C370 165 380 165 420 235"/><path d="M640 235 C740 165 770 165 850 235"/><path d="M980 290 C880 340 400 340 190 400"/><path d="M300 455 C500 360 650 360 850 455"/><path d="M640 290 L640 400"/>
+  </g>
+  <g font-family="sans-serif" font-size="19" fill="#7a2f26"><text x="330" y="178">商品 / goods</text><text x="700" y="178">强制迁徙 / forced migration</text><text x="450" y="350">白银回流 / silver returned</text><text x="460" y="390">棉布与香料 / textiles &amp; spices</text></g>
+  <rect x="340" y="565" width="820" height="120" rx="12" fill="#172f3b"/>
+  <text x="375" y="607" font-family="sans-serif" font-size="24" fill="#fff">利润进入账簿；征服、疾病、奴隶制与反抗不进入成本</text>
+  <text x="375" y="646" font-family="sans-serif" font-size="20" fill="#f0c7b9">Profit entered ledgers; conquest, disease, slavery and resistance were not costed.</text>
+  <text x="1150" y="724" text-anchor="end" font-family="sans-serif" font-size="17" fill="#52656d">CC0 · 2026 · 机制示意，不代表距离或贸易量 / not to scale</text>
+</svg>

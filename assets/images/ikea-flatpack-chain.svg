@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 平板包装与家居供应链</title>
+  <desc id="desc">卸下桌腿后，扁平箱经过海运、仓储、展厅与家庭组装；空间效率、顾客劳动和供应链共同支撑低价。Removing table legs enables flat packing through shipping, storage, showrooms and home assembly; low cost depends on space efficiency, customer labor and the supply chain.</desc>
+  <metadata>Original CC0-1.0 diagram. No IKEA photographs or trademarks used.</metadata>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#197a78"/></marker></defs>
+  <rect width="1200" height="720" fill="#f7f4ed"/>
+  <text x="64" y="70" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">平板包装如何重构家居成本</text>
+  <text x="64" y="108" font-family="Arial, sans-serif" font-size="21" fill="#607580">FLAT PACK → GLOBAL SUPPLY CHAIN · 示意图</text>
+  <g stroke="#197a78" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M205 300 H960"/></g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(45 200)"><rect width="190" height="190" rx="20" fill="#fff" stroke="#d7ddd9" stroke-width="2"/><path d="M48 120 H142 M62 120 V70 M128 120 V70" stroke="#132b3a" stroke-width="9" stroke-linecap="round"/><text x="95" y="166" font-size="23" fill="#132b3a">拆下桌腿</text><text x="95" y="192" font-size="15" fill="#607580">REMOVE LEGS</text></g>
+    <g transform="translate(265 200)"><rect width="190" height="190" rx="20" fill="#fff" stroke="#d7ddd9" stroke-width="2"/><rect x="47" y="55" width="96" height="92" rx="5" fill="#d9b48f" stroke="#132b3a" stroke-width="5"/><path d="M58 82 H132 M58 120 H132" stroke="#132b3a" stroke-width="4"/><text x="95" y="166" font-size="23" fill="#132b3a">扁平装箱</text><text x="95" y="192" font-size="15" fill="#607580">FLAT PACK</text></g>
+    <g transform="translate(485 200)"><rect width="190" height="190" rx="20" fill="#fff" stroke="#d7ddd9" stroke-width="2"/><path d="M28 118 H162 L145 58 H46 Z" fill="#197a78"/><rect x="52" y="83" width="27" height="35" fill="#f7f4ed"/><rect x="87" y="83" width="27" height="35" fill="#f7f4ed"/><rect x="122" y="83" width="27" height="35" fill="#f7f4ed"/><path d="M22 139 Q95 178 168 139" fill="#78b8b3"/><text x="95" y="166" font-size="23" fill="#132b3a">海运 · 仓储</text><text x="95" y="192" font-size="15" fill="#607580">SHIP · STORE</text></g>
+    <g transform="translate(705 200)"><rect width="190" height="190" rx="20" fill="#fff" stroke="#d7ddd9" stroke-width="2"/><path d="M48 68 H142 V125 H48 Z" fill="#d56b4a"/><path d="M48 95 H142 M95 68 V125" stroke="#fff" stroke-width="4"/><text x="95" y="166" font-size="23" fill="#132b3a">展厅体验</text><text x="95" y="192" font-size="15" fill="#607580">SHOWROOM</text></g>
+    <g transform="translate(925 200)"><rect width="190" height="190" rx="20" fill="#fff" stroke="#d7ddd9" stroke-width="2"/><circle cx="70" cy="75" r="14" fill="#197a78"/><path d="M53 132 Q70 91 87 132 M96 132 V70 M111 132 V70 M96 84 H111" stroke="#132b3a" stroke-width="7" fill="none"/><path d="M130 108 L152 70" stroke="#d56b4a" stroke-width="6"/><text x="95" y="166" font-size="23" fill="#132b3a">家庭组装</text><text x="95" y="192" font-size="15" fill="#607580">HOME ASSEMBLY</text></g>
+  </g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <rect x="64" y="475" width="1072" height="148" rx="18" fill="#e7efeb"/>
+    <text x="92" y="516" font-size="23" fill="#132b3a">三个杠杆 / THREE LEVERS</text>
+    <text x="92" y="553" font-size="20" fill="#197a78">运输空间 · 批量零件 · 顾客参与</text>
+    <text x="92" y="587" font-size="18" fill="#607580">TRANSPORT SPACE · STANDARD PARTS · CUSTOMER PARTICIPATION</text>
+    <text x="700" y="550" font-size="20" fill="#d56b4a">未完全标价：供应商工时 · 森林 · 包装</text>
+  </g>
+</svg>

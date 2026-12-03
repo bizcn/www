@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">工业时代的全球联系 / Industrial-era global connections（示意图）</title>
+  <desc id="desc">示意图：原料、能源、机械、资本、劳动与商品跨区域流动，工厂规模扩大同时带来垄断、劳动控制与环境成本。不是地图，不按比例。Schematic diagram: raw materials, energy, machinery, capital, labor and goods move across regions; factory scale also generates monopoly, labor discipline and environmental costs. Not a map; not to scale.</desc>
+  <metadata>Original diagram made for this industrial-era draft. Released under CC0 1.0 Universal. 2026-11-25. Sources for historical interpretation are catalogued in ../../data/sources.yaml. No third-party artwork embedded.</metadata>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#276a73"/></marker>
+    <marker id="cost" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a4472d"/></marker>
+    <style>
+      text{font-family:"Noto Sans CJK SC","Microsoft YaHei",Arial,sans-serif;fill:#172f38}
+      .en{font-size:16px;fill:#49626b}.zh{font-size:20px;font-weight:600}.head{font-size:34px;font-weight:700}
+      .small{font-size:15px;fill:#49626b}.box{fill:#f7f3e8;stroke:#b9a986;stroke-width:2}.factory{fill:#e4eff0;stroke:#276a73;stroke-width:3}
+      .cost{fill:#faece6;stroke:#a4472d;stroke-width:2}.flow{fill:none;stroke:#276a73;stroke-width:3;marker-end:url(#arrow)}
+      .back{fill:none;stroke:#a4472d;stroke-width:3;stroke-dasharray:9 6;marker-end:url(#cost)}
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="#fffdf7"/>
+  <text x="72" y="75" class="head">工业时代：同一台机器，多重世界 / One Machine, Many Worlds</text>
+  <text x="72" y="109" class="en">工业时代的全球联系（示意图） / Industrial-era global connections — schematic, not to scale</text>
+  <line x1="72" y1="135" x2="1368" y2="135" stroke="#b9a986" stroke-width="2"/>
+
+  <rect x="72" y="195" width="260" height="150" rx="12" class="box"/>
+  <text x="97" y="235" class="zh">原料与土地</text><text x="97" y="267" class="en">Land &amp; raw materials</text>
+  <text x="97" y="300" class="small">棉花·铁矿·石油·木材</text><text x="97" y="326" class="small">cotton · ore · oil · timber</text>
+
+  <rect x="72" y="415" width="260" height="150" rx="12" class="box"/>
+  <text x="97" y="455" class="zh">劳动与技能</text><text x="97" y="487" class="en">Labor &amp; skills</text>
+  <text x="97" y="520" class="small">农民·女工·童工·移民</text><text x="97" y="546" class="small">farmers · women · children · migrants</text>
+
+  <rect x="72" y="635" width="260" height="150" rx="12" class="box"/>
+  <text x="97" y="675" class="zh">资本与技术</text><text x="97" y="707" class="en">Capital &amp; technology</text>
+  <text x="97" y="740" class="small">信贷·股份·机械·专家</text><text x="97" y="766" class="small">credit · shares · machines · experts</text>
+
+  <path d="M332 270 C455 230 520 280 602 310" class="flow"/>
+  <path d="M332 490 C455 460 520 445 602 420" class="flow"/>
+  <path d="M332 710 C455 680 520 605 602 545" class="flow"/>
+
+  <rect x="602" y="295" width="390" height="260" rx="14" class="factory"/>
+  <text x="632" y="340" class="zh">规模化工厂 / 巨型企业</text><text x="632" y="374" class="en">Factory scale &amp; corporate reach</text>
+  <path d="M635 474L635 412L685 447L685 412L735 447L735 412L785 447V474Z" fill="#276a73"/>
+  <rect x="815" y="395" width="52" height="79" fill="#276a73"/>
+  <path d="M815 395q26-34 52 0" fill="#276a73"/>
+  <text x="632" y="520" class="small">分工 · 流水线 · 纵向整合 · 托拉斯</text>
+
+  <path d="M992 365 C1090 310 1145 275 1215 255" class="flow"/>
+  <path d="M992 490 C1090 500 1145 510 1215 545" class="flow"/>
+  <rect x="1215" y="195" width="185" height="130" rx="12" class="box"/>
+  <text x="1238" y="236" class="zh">商品与利润</text><text x="1238" y="267" class="en">Goods &amp; profit</text>
+  <text x="1238" y="300" class="small"> Steel · cars · cloth</text>
+  <rect x="1215" y="495" width="185" height="145" rx="12" class="box"/>
+  <text x="1238" y="536" class="zh">消费与城市</text><text x="1238" y="567" class="en">Consumers &amp; cities</text>
+  <text x="1238" y="602" class="small"> Rail · roads · housing</text>
+
+  <path d="M1080 555V760H805" class="back"/>
+  <path d="M940 555V760H1080" class="back"/>
+  <rect x="602" y="675" width="390" height="125" rx="12" class="cost"/>
+  <text x="630" y="714" class="zh">未入账的社会成本</text><text x="630" y="744" class="en">Costs outside the ledger</text>
+  <text x="630" y="776" class="small"> Long hours · injury · coercion · smoke · water</text>
+  <text x="72" y="855" class="small">箭头表示机制关系而非具体贸易量；位置不表示地理方位。Arrows show mechanisms, not trade volumes; positions are not geographic.</text>
+  <text x="1210" y="855" class="small">CC0 · 2026-11-25</text>
+</svg>

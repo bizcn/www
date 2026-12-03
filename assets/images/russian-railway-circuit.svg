@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">The Russian railway circuit: emancipation, grain and Siberia</title>
+  <desc id="desc">An explanatory diagram linking black-earth and Volga farmland, Russian rail trunk lines, Black Sea and Baltic ports, European grain markets, state-guaranteed bonds, foreign capital, railway companies, workers and Siberian colonization.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2e5a73"/>
+    </marker>
+    <marker id="arrowWarm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a03b2d"/>
+    </marker>
+    <style>
+      .panel { fill: #fffdf7; stroke: #d8cfbc; stroke-width: 1.4; }
+      .heading { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 15px; font-weight: 700; fill: #1f2a24; }
+      .subhead { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 12.5px; fill: #5d645b; }
+      .body { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 13px; fill: #333b34; }
+      .small { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 11.5px; fill: #5d645b; }
+      .tiny { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; font-size: 10.5px; fill: #6b6b60; }
+      .rail { fill: none; stroke: #3f4740; stroke-width: 6; stroke-linecap: round; }
+      .railDash { fill: none; stroke: #fffdf7; stroke-width: 2.4; stroke-dasharray: 7 7; stroke-linecap: round; }
+      .node { fill: #1f2a24; stroke: #fffdf7; stroke-width: 3; }
+      .flow { fill: none; stroke: #2e5a73; stroke-width: 2.4; marker-end: url(#arrow); }
+      .flowWarm { fill: none; stroke: #a03b2d; stroke-width: 2.2; marker-end: url(#arrowWarm); }
+    </style>
+  </defs>
+
+  <rect width="1200" height="800" fill="#f7f3ea"/>
+  <rect x="18" y="18" width="1164" height="764" fill="none" stroke="#e2d9c7" stroke-width="1.2" rx="10"/>
+
+  <text x="44" y="52" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="#1f2a24">The Russian Railway Circuit</text>
+  <text x="44" y="82" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="18" fill="#5d645b">Emancipation, grain and Siberia · 俄国铁路回路：解放、粮食与西伯利亚</text>
+  <line x1="44" y1="98" x2="1156" y2="98" stroke="#d8cfbc" stroke-width="1.4"/>
+
+  <!-- LEFT: farmland -->
+  <rect class="panel" x="40" y="118" width="250" height="168" rx="12"/>
+  <text class="heading" x="58" y="146">Black-earth and Volga farmland</text>
+  <text class="subhead" x="58" y="166">黑土与伏尔加农田</text>
+  <line x1="58" y1="178" x2="272" y2="178" stroke="#e6ddcc" stroke-width="1.2"/>
+  <text class="body" x="58" y="200">Wheat, rye, barley</text>
+  <text class="small" x="58" y="218">小麦、黑麦、大麦</text>
+  <text class="body" x="58" y="244">Peasant allotments, communes</text>
+  <text class="small" x="58" y="262">农民份地与村社</text>
+  <g stroke="#b8863b" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M258 250 C254 230 254 214 258 198"/>
+    <path d="M258 238 C250 234 246 228 244 220"/>
+    <path d="M258 226 C266 222 270 216 272 208"/>
+    <path d="M258 214 C250 210 246 204 244 196"/>
+  </g>
+  <g fill="#b8863b">
+    <circle cx="244" cy="220" r="3"/>
+    <circle cx="272" cy="208" r="3"/>
+    <circle cx="244" cy="196" r="3"/>
+  </g>
+
+  <!-- LEFT: emancipation -->
+  <rect class="panel" x="40" y="306" width="250" height="150" rx="12"/>
+  <text class="heading" x="58" y="334">1861 Emancipation</text>
+  <text class="subhead" x="58" y="354">1861 年解放</text>
+  <line x1="58" y1="366" x2="272" y2="366" stroke="#e6ddcc" stroke-width="1.2"/>
+  <text class="body" x="58" y="388">Personal freedom</text>
+  <text class="small" x="58" y="406">人身自由</text>
+  <text class="body" x="58" y="430">Land mostly to the commune</text>
+  <text class="small" x="58" y="448">土地多归村社；赎金与临时义务</text>
+
+  <!-- LEFT: famine -->
+  <rect class="panel" x="40" y="476" width="250" height="160" rx="12"/>
+  <text class="heading" x="58" y="504" fill="#a03b2d">1891–92 Famine</text>
+  <text class="subhead" x="58" y="524">1891–92 年饥荒</text>
+  <line x1="58" y1="536" x2="272" y2="536" stroke="#e6ddcc" stroke-width="1.2"/>
+  <text class="body" x="58" y="558">Drought and crop failure</text>
+  <text class="small" x="58" y="576">旱灾与歉收</text>
+  <text class="body" x="58" y="600">Low peasant purchasing power</text>
+  <text class="small" x="58" y="618">农民购买力低下；粮食仍运往港口</text>
+
+  <!-- CENTER: rail panel -->
+  <rect class="panel" x="316" y="118" width="470" height="452" rx="12"/>
+  <text class="heading" x="334" y="146">Rail trunk lines, 1860s–1903</text>
+  <text class="subhead" x="334" y="166">铁路干线，1860s–1903</text>
+
+  <!-- rail lines -->
+  <path class="rail" d="M408 208 L548 278"/>
+  <path class="railDash" d="M408 208 L548 278"/>
+  <path class="rail" d="M548 278 L686 330"/>
+  <path class="railDash" d="M548 278 L686 330"/>
+  <path class="rail" d="M686 330 L700 228"/>
+  <path class="railDash" d="M686 330 L700 228"/>
+  <path class="rail" d="M700 228 C760 290 765 370 740 430"/>
+  <path class="railDash" d="M700 228 C760 290 765 370 740 430"/>
+  <path class="rail" d="M548 278 L444 520"/>
+  <path class="railDash" d="M548 278 L444 520"/>
+
+  <!-- nodes -->
+  <circle class="node" cx="408" cy="208" r="8"/>
+  <circle class="node" cx="548" cy="278" r="9"/>
+  <circle class="node" cx="686" cy="330" r="8"/>
+  <circle class="node" cx="700" cy="228" r="8"/>
+  <circle class="node" cx="740" cy="430" r="8"/>
+  <circle class="node" cx="444" cy="520" r="8"/>
+
+  <!-- node labels -->
+  <text x="424" y="202" text-anchor="start" class="body" font-weight="700">St Petersburg</text>
+  <text x="424" y="188" text-anchor="start" class="tiny">圣彼得堡</text>
+  <text x="548" y="260" text-anchor="middle" class="body" font-weight="700">Moscow</text>
+  <text x="548" y="246" text-anchor="middle" class="tiny">莫斯科</text>
+  <text x="700" y="212" text-anchor="middle" class="body" font-weight="700">Urals</text>
+  <text x="700" y="198" text-anchor="middle" class="tiny">乌拉尔</text>
+  <text x="686" y="352" text-anchor="middle" class="body" font-weight="700">Volga / Nizhny</text>
+  <text x="686" y="368" text-anchor="middle" class="tiny">伏尔加 / 下诺夫哥罗德</text>
+  <text x="756" y="424" text-anchor="start" class="body" font-weight="700">Siberia</text>
+  <text x="756" y="440" text-anchor="start" class="tiny">西伯利亚</text>
+
+  <text x="622" y="448" text-anchor="middle" class="tiny" fill="#a03b2d">Trans-Siberian, from 1891</text>
+  <text x="622" y="464" text-anchor="middle" class="tiny" fill="#a03b2d">跨西伯利亚铁路</text>
+
+  <!-- rail to ports -->
+  <path class="flow" d="M430 540 L400 584"/>
+  <path class="flow" d="M690 548 L688 584"/>
+
+  <!-- PORTS -->
+  <rect class="panel" x="316" y="586" width="225" height="86" rx="12" stroke="#2e5a73"/>
+  <text class="heading" x="332" y="612" fill="#2e5a73">Odessa</text>
+  <text class="subhead" x="332" y="630">敖德萨</text>
+  <text class="tiny" x="332" y="652">Black Sea grain port · 黑海粮食出口港</text>
+
+  <rect class="panel" x="561" y="586" width="225" height="86" rx="12" stroke="#2e5a73"/>
+  <text class="heading" x="577" y="612" fill="#2e5a73">Baltic ports</text>
+  <text class="subhead" x="577" y="630">波罗的海港口</text>
+  <text class="tiny" x="577" y="652">Riga, St Petersburg · 里加、圣彼得堡</text>
+
+  <!-- RIGHT: finance -->
+  <rect class="panel" x="812" y="118" width="348" height="172" rx="12"/>
+  <text class="heading" x="830" y="146">Finance and ownership</text>
+  <text class="subhead" x="830" y="166">融资与所有权</text>
+  <rect x="830" y="180" width="312" height="28" rx="6" fill="#eef3f0" stroke="#cddcd5"/>
+  <text class="small" x="842" y="199">State-guaranteed bonds · 国家担保债券</text>
+  <rect x="830" y="214" width="312" height="28" rx="6" fill="#eef3f0" stroke="#cddcd5"/>
+  <text class="small" x="842" y="233">Foreign capital · 外国资本（法国、比利时）</text>
+  <rect x="830" y="248" width="312" height="28" rx="6" fill="#eef3f0" stroke="#cddcd5"/>
+  <text class="small" x="842" y="267">Private railway companies · 私人铁路公司</text>
+  <text class="tiny" x="830" y="286" fill="#a03b2d">Risk shifts to the treasury · 风险转向财政</text>
+  <path class="flow" d="M812 204 L790 204"/>
+
+  <!-- RIGHT: labor -->
+  <rect class="panel" x="812" y="308" width="348" height="150" rx="12"/>
+  <text class="heading" x="830" y="336">Labor and colonization</text>
+  <text class="subhead" x="830" y="356">劳工与殖民</text>
+  <line x1="830" y1="368" x2="1142" y2="368" stroke="#e6ddcc" stroke-width="1.2"/>
+  <text class="body" x="830" y="392">Workers, engineers, station towns</text>
+  <text class="small" x="830" y="410">工人、工程师、车站城市</text>
+  <text class="body" x="830" y="436">Siberian resettlement and colonization</text>
+  <text class="small" x="830" y="454">西伯利亚移民与殖民</text>
+  <path class="flow" d="M812 384 L790 384"/>
+
+  <!-- RIGHT: markets -->
+  <rect class="panel" x="812" y="476" width="348" height="150" rx="12" stroke="#b8863b"/>
+  <text class="heading" x="830" y="504" fill="#8a6225">European grain markets</text>
+  <text class="subhead" x="830" y="524">欧洲粮食市场</text>
+  <line x1="830" y1="536" x2="1142" y2="536" stroke="#e6ddcc" stroke-width="1.2"/>
+  <text class="body" x="830" y="560">Wheat imports: London, Mediterranean</text>
+  <text class="small" x="830" y="578">小麦进口：伦敦、地中海</text>
+  <text class="body" x="830" y="604">World prices feed back to peasants</text>
+  <text class="small" x="830" y="622">世界价格反作用于农民</text>
+  <path class="flow" d="M786 656 C798 656 806 640 810 620"/>
+
+  <!-- farmland to rail -->
+  <path class="flowWarm" d="M290 202 L314 202"/>
+
+  <!-- footer -->
+  <line x1="44" y1="704" x2="1156" y2="704" stroke="#d8cfbc" stroke-width="1.2"/>
+  <text class="tiny" x="44" y="730">Original explanatory diagram — not a historical photograph, ancient map or archaeological evidence.</text>
+  <text class="tiny" x="44" y="750">原创机制示意图，不是历史照片、古地图或考古证据；线条与节点为解释性简化，不代表精确里程或运量。</text>
+  <text class="tiny" x="44" y="772" fill="#8a8a7d">Mechanism synthesis based on Marks (1991) and The Cambridge History of Russia, Vol. II (2006).</text>
+</svg>

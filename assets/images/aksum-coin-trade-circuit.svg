@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Aksum: port, inland goods, coinage and kingship</title>
+  <desc id="desc">A schematic showing Adulis as the Red Sea outlet for inland ivory, tortoiseshell and gold, with Aksumite coinage and royal authority linking the port to Mediterranean, South Arabian and Indian markets.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8a5a2b"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#2f5d7c"/>
+    </marker>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcebf2"/>
+      <stop offset="100%" stop-color="#b9d6e4"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4ead7"/>
+      <stop offset="100%" stop-color="#e5d3b3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf7ef"/>
+  <text x="60" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#2b2118">Aksum: port, inland goods, coinage and kingship</text>
+  <text x="60" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#6b5a45">A mechanism schematic, not a historical map or a scale model of trade volumes</text>
+
+  <!-- Land and sea panels -->
+  <rect x="55" y="130" width="520" height="590" rx="16" fill="url(#land)" stroke="#c9b38c" stroke-width="2"/>
+  <text x="85" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#6b4b22">African interior</text>
+  <rect x="655" y="130" width="490" height="590" rx="16" fill="url(#sea)" stroke="#8fb3c8" stroke-width="2"/>
+  <text x="685" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#24506b">Red Sea and Indian Ocean</text>
+
+  <!-- Inland nodes -->
+  <rect x="95" y="225" width="210" height="92" rx="12" fill="#fffaf0" stroke="#b48b4e" stroke-width="2"/>
+  <text x="200" y="258" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Aksum city</text>
+  <text x="200" y="284" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">royal court, stelae, mint</text>
+
+  <rect x="95" y="380" width="210" height="92" rx="12" fill="#fffaf0" stroke="#b48b4e" stroke-width="2"/>
+  <text x="200" y="413" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Coloe</text>
+  <text x="200" y="439" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">inland ivory market</text>
+
+  <rect x="95" y="535" width="210" height="120" rx="12" fill="#fffaf0" stroke="#b48b4e" stroke-width="2"/>
+  <text x="200" y="568" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#3a2a17">Interior producers</text>
+  <text x="200" y="594" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">hunters, caravans and</text>
+  <text x="200" y="618" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">ivory routes</text>
+
+  <!-- Port node -->
+  <rect x="375" y="380" width="180" height="110" rx="14" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="3"/>
+  <text x="465" y="416" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#1f4358">Adulis</text>
+  <text x="465" y="444" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">lawful port</text>
+  <text x="465" y="466" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">customs and defence</text>
+
+  <!-- Sea nodes -->
+  <rect x="705" y="235" width="180" height="86" rx="12" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="795" y="267" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4358">South Arabia</text>
+  <text x="795" y="292" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">Himyar, incense, politics</text>
+
+  <rect x="930" y="235" width="180" height="86" rx="12" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="1020" y="267" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4358">Mediterranean</text>
+  <text x="1020" y="292" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">Byzantium, Egypt, Rome</text>
+
+  <rect x="705" y="390" width="180" height="86" rx="12" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="795" y="422" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4358">Persian Gulf</text>
+  <text x="795" y="447" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">transit and competition</text>
+
+  <rect x="930" y="390" width="180" height="86" rx="12" fill="#f7fbfd" stroke="#2f5d7c" stroke-width="2"/>
+  <text x="1020" y="422" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1f4358">India</text>
+  <text x="1020" y="447" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#41677d">cotton, iron, spices</text>
+
+  <!-- Coin box -->
+  <rect x="705" y="535" width="405" height="145" rx="14" fill="#fff8e8" stroke="#b48b4e" stroke-width="2"/>
+  <text x="735" y="570" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#3a2a17">Coinage as a royal interface</text>
+  <text x="735" y="600" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">Gold: Greek legends, Roman weight, foreign trade</text>
+  <text x="735" y="625" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">Silver and bronze: Ge'ez, local circulation</text>
+  <text x="735" y="650" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#6b5a45">Cross after Ezana: faith, legitimacy, alliance</text>
+
+  <!-- Arrows -->
+  <line x1="305" y1="271" x2="375" y2="415" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="305" y1="426" x2="375" y2="435" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="305" y1="585" x2="375" y2="470" stroke="#8a5a2b" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="318" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4a1c">ivory, tortoiseshell,</text>
+  <text x="318" y="378" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#7a4a1c">caravan goods</text>
+
+  <line x1="555" y1="415" x2="705" y2="280" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <line x1="555" y1="425" x2="705" y2="430" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <line x1="555" y1="445" x2="705" y2="620" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <text x="585" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#24506b">exports out</text>
+  <text x="585" y="478" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#24506b">imports in</text>
+
+  <line x1="885" y1="278" x2="930" y2="278" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <line x1="885" y1="433" x2="930" y2="433" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+  <line x1="795" y1="321" x2="795" y2="390" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <line x1="1020" y1="321" x2="1020" y2="390" stroke="#2f5d7c" stroke-width="3" marker-end="url(#arrowBlue)"/>
+
+  <!-- Footnote -->
+  <text x="60" y="766" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6b5a45">Original schematic by A Thousand Gold contributors, CC0 1.0. It shows mechanisms described in the Periplus, Procopius and the coin evidence; it does not measure trade.</text>
+</svg>

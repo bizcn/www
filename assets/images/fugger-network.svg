@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">富格尔家族商业网络示意图 / Fugger commercial network</title>
+  <desc id="desc">示意图：奥格斯堡总部通过威尼斯、安特卫普、罗马、因斯布鲁克和布拉格的商馆连接纺织、矿业、信贷和宫廷；簿记是控制层，矿工与织工承担代价。Schematic: the Augsburg headquarters connected Venice, Antwerp, Rome, Innsbruck and Prague through offices in textiles, mining, credit and court finance. Accounting was the control layer; miners and weavers bore the costs.</desc>
+  <metadata>Original diagram by HungerG, 2026-11-25. CC0 1.0. 示意图 / schematic. No third-party assets.</metadata>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#965441"/></marker></defs>
+  <rect width="1200" height="760" fill="#f3eee4"/>
+  <text x="70" y="70" font-family="serif" font-size="34" fill="#2b393f">看不见的总部：账簿、商馆与矿山</text>
+  <text x="70" y="108" font-family="sans-serif" font-size="22" fill="#5f6a6c">The invisible headquarters: ledgers, offices and mines · 示意图 / SCHEMATIC</text>
+  <g fill="none" stroke="#965441" stroke-width="3" opacity="0.8">
+    <path d="M600 370 L230 220"/><path d="M600 370 L970 220"/><path d="M600 370 L230 500"/><path d="M600 370 L970 500"/><path d="M600 370 L600 170"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g><rect x="455" y="315" width="290" height="120" rx="18" fill="#263d47" stroke="#fff" stroke-width="3"/><text x="600" y="357" font-size="27" fill="#fff">奥格斯堡总部</text><text x="600" y="397" font-size="19" fill="#f0c9b8">Augsburg · ledger &amp; agents</text></g>
+    <g><rect x="95" y="165" width="270" height="105" rx="14" fill="#e1e8e8" stroke="#263d47" stroke-width="2"/><text x="230" y="204" font-size="23">威尼斯 Venice</text><text x="230" y="243" font-size="18">棉、丝绸、记账训练</text></g>
+    <g><rect x="835" y="165" width="270" height="105" rx="14" fill="#e1e8e8" stroke="#263d47" stroke-width="2"/><text x="970" y="204" font-size="23">安特卫普 Antwerp</text><text x="970" y="243" font-size="18">贸易、外汇、金融</text></g>
+    <g><rect x="95" y="455" width="270" height="105" rx="14" fill="#e9dcc9" stroke="#263d47" stroke-width="2"/><text x="230" y="494" font-size="23">罗马 Rome</text><text x="230" y="533" font-size="18">教廷、贷款、赎罪券</text></g>
+    <g><rect x="835" y="455" width="270" height="105" rx="14" fill="#e9dcc9" stroke="#263d47" stroke-width="2"/><text x="970" y="494" font-size="23">因斯布鲁克 Innsbruck</text><text x="970" y="533" font-size="18">银铜矿山与冶炼</text></g>
+    <g><rect x="465" y="120" width="270" height="105" rx="14" fill="#e9dcc9" stroke="#263d47" stroke-width="2"/><text x="600" y="159" font-size="23">布拉格 Prague</text><text x="600" y="198" font-size="18">宫廷信贷与汇兑</text></g>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" fill="#7b382e" font-size="17"><text x="370" y="270">生丝与信贷 / silk &amp; credit</text><text x="835" y="270">汇票 / bills</text><text x="370" y="450">圣职收入 / benefices</text><text x="835" y="450">铜银 / copper &amp; silver</text></g>
+  <rect x="130" y="610" width="940" height="70" rx="12" fill="#263d47"/>
+  <text x="160" y="653" font-family="sans-serif" font-size="22" fill="#fff">账簿能集中利润，却不能抹去矿工、织工与战争中的死亡和苦难</text>
+  <text x="1140" y="724" text-anchor="end" font-family="sans-serif" font-size="17" fill="#5f6a6c">CC0 · 2026 · 网络示意，不表示流量 / not to scale</text>
+</svg>

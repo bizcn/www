@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Schematic</title>
+  <desc id="desc">示意图：佛罗伦萨签发付款命令，货物运往布鲁日，当地代理兑付，之后两地账簿结算本金、费用与风险。Schematic: Florence issues a payment order, goods travel to Bruges, a local agent pays, and ledgers later settle principal, fees and risk.</desc>
+  <metadata>Original schematic. CC0 1.0 Universal. Created 2026-11-25. Simplified transaction, not a specific historical bill.</metadata>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#705987"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f1e8"/>
+  <text x="65" y="72" font-family="serif" font-size="36" fill="#20313a">一张汇票，三条移动路线 / One bill, three routes</text>
+  <text x="65" y="108" font-family="sans-serif" font-size="18" fill="#66737a">简化交易；不代表某一份历史票据 / Simplified transaction, not a specific bill</text>
+  <rect x="55" y="155" width="465" height="420" rx="22" fill="#e8e1ef" stroke="#705987" stroke-width="3"/>
+  <rect x="680" y="155" width="465" height="420" rx="22" fill="#d9edf1" stroke="#315b72" stroke-width="3"/>
+  <text x="287" y="205" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#20313a">佛罗伦萨 / Florence</text>
+  <text x="912" y="205" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#20313a">布鲁日 / Bruges</text>
+  <g font-family="sans-serif" fill="#20313a">
+    <g fill="#fffdf8" stroke="#705987" stroke-width="3"><rect x="115" y="255" width="155" height="120" rx="12"/><rect x="305" y="255" width="155" height="120" rx="12"/></g>
+    <g font-size="21" text-anchor="middle"><text x="192" y="306">商人</text><text x="192" y="337" font-size="15">Merchant</text><text x="382" y="306">开票人</text><text x="382" y="337" font-size="15">Drawer</text></g>
+    <g fill="#fffdf8" stroke="#315b72" stroke-width="3"><rect x="745" y="255" width="145" height="120" rx="12"/><rect x="930" y="255" width="145" height="120" rx="12"/></g>
+    <g font-size="21" text-anchor="middle"><text x="817" y="306">代理</text><text x="817" y="337" font-size="15">Agent</text><text x="1002" y="306">收款人</text><text x="1002" y="337" font-size="15">Payee</text></g>
+    <path d="M270 315H300" stroke="#705987" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <path d="M460 280H742" stroke="#705987" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <text x="600" y="265" text-anchor="middle" font-size="19" fill="#705987">汇票 / Payment order</text>
+    <path d="M195 375V500H815V380" stroke="#986638" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <text x="500" y="480" text-anchor="middle" font-size="19" fill="#986638">货物沿陆海运输 / Goods by land and sea</text>
+    <path d="M890 315H925" stroke="#315b72" stroke-width="4" fill="none" marker-end="url(#a)"/>
+    <path d="M1002 375V540H382V380" stroke="#315b72" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#a)"/>
+    <text x="700" y="570" text-anchor="middle" font-size="20" fill="#315b72">账簿结算：本金、费用、汇率与坏账</text>
+    <rect x="150" y="620" width="900" height="86" rx="14" fill="#20313a"/>
+    <text x="600" y="658" text-anchor="middle" fill="#fffdf8" font-size="21">降低搬运风险，同时产生发行、代理与信用风险</text><text x="600" y="687" text-anchor="middle" fill="#e8e1ef" font-size="17">Less transport risk; more issuing, agency and default risk</text>
+  </g>
+</svg>

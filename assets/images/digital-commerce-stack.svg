@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <!-- Original schematic by the content production workflow. Dedicated to the public domain under CC0 1.0. -->
+  <title id="title">数字商业基础设施分层图 / Digital commerce infrastructure layers</title>
+  <desc id="desc">示意图：用户、平台、数据、支付、物流与治理相互嵌套，实体商品仍在仓库、港口和道路中流动。/ Schematic: users, platforms, data, payments, logistics and governance nest together while physical goods still move through warehouses, ports and roads.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/></marker></defs>
+  <rect width="1200" height="700" fill="#f8fafc"/>
+  <text x="60" y="66" font-family="sans-serif" font-size="32" font-weight="700" fill="#0f172a">数字商业不是一家网店 / Digital commerce is more than a web shop</text>
+  <text x="60" y="101" font-family="sans-serif" font-size="18" fill="#b45309">示意图 · 非地理、非市场份额 / Schematic · not geography or market share</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="70" y="145" width="710" height="78" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="425" y="181" font-size="23" font-weight="700" fill="#1e3a8a">买家 · 卖家 · 骑手 · 创作者 / Buyers · sellers · riders · creators</text>
+    <rect x="70" y="239" width="710" height="78" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="425" y="275" font-size="23" font-weight="700" fill="#4c1d95">匹配 · 搜索 · 广告 · 规则 / Matching · search · ads · rules</text>
+    <rect x="70" y="333" width="710" height="78" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <text x="425" y="369" font-size="23" font-weight="700" fill="#14532d">身份 · 行为数据 · 评价 · 算法 / Identity · behaviour · reviews · algorithms</text>
+    <rect x="70" y="427" width="710" height="78" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="425" y="463" font-size="23" font-weight="700" fill="#78350f">支付 · 征信 · 退款 · 争议 / Payments · credit · refunds · disputes</text>
+    <rect x="70" y="521" width="710" height="78" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+    <text x="425" y="557" font-size="23" font-weight="700" fill="#7c2d12">仓储 · 运输 · 清关 · 追溯 / Warehousing · shipping · customs · traceability</text>
+  </g>
+  <g stroke="#475569" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="425" y1="223" x2="425" y2="238"/><line x1="425" y1="317" x2="425" y2="332"/><line x1="425" y1="411" x2="425" y2="426"/><line x1="425" y1="505" x2="425" y2="520"/>
+  </g>
+  <rect x="840" y="145" width="290" height="454" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="985" y="187" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#0f172a">跨层治理 / Cross-layer governance</text>
+  <g font-family="sans-serif" font-size="19" fill="#334155">
+    <text x="870" y="240">竞争与自我优待</text><text x="870" y="267" font-size="16" fill="#64748b">Competition / self-preferencing</text>
+    <text x="870" y="317">隐私与数据可携带</text><text x="870" y="344" font-size="16" fill="#64748b">Privacy / portability</text>
+    <text x="870" y="394">劳动与算法问责</text><text x="870" y="421" font-size="16" fill="#64748b">Labour / algorithmic accountability</text>
+    <text x="870" y="471">电力、排放与资源</text><text x="870" y="498" font-size="16" fill="#64748b">Power / emissions / resources</text>
+    <text x="870" y="548">标准与互操作</text><text x="870" y="575" font-size="16" fill="#64748b">Standards / interoperability</text>
+  </g>
+  <line x1="780" y1="372" x2="839" y2="372" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="60" y="655" font-family="sans-serif" font-size="18" fill="#475569">订单是数据流，交付是物质流；利润与风险分布在不同层。/ An order is data flow; fulfilment is material flow. Profit and risk sit in different layers.</text>
+</svg>

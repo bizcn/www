@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">奥斯曼贸易网络示意图 / Ottoman trade network</title>
+  <desc id="desc">示意图：布尔萨和伊斯坦布尔通过安纳托利亚陆路、红海港口、开罗和摩卡连接印度、亚齐与地中海；丝绸、咖啡、香料和税收沿网络流动，战争、奴隶制与行会规则同时塑造网络。Schematic: Bursa and Istanbul connected India, Aceh and the Mediterranean through Anatolian roads, Red Sea ports, Cairo and Mocha. Silk, coffee, spices and taxes moved through a network shaped by war, slavery and guild rules.</desc>
+  <metadata>Original diagram by HungerG, 2026-11-25. CC0 1.0. 示意图 / schematic. No third-party assets.</metadata>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#9a4b38"/></marker></defs>
+  <rect width="1200" height="760" fill="#f4efe3"/>
+  <text x="70" y="70" font-family="serif" font-size="34" fill="#273c3b">奥斯曼网络：道路、红海与城市制度</text>
+  <text x="70" y="108" font-family="sans-serif" font-size="22" fill="#5c6963">Ottoman networks: roads, the Red Sea and urban institutions · 示意图 / SCHEMATIC</text>
+  <g fill="none" stroke="#9a4b38" stroke-width="4" marker-end="url(#a)">
+    <path d="M300 240 C450 170 730 170 890 240"/><path d="M300 240 C430 350 500 380 600 420"/><path d="M600 420 C700 380 800 330 890 240"/><path d="M300 420 L170 510"/><path d="M600 420 L1030 510"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g><rect x="150" y="185" width="300" height="115" rx="16" fill="#dce6dc" stroke="#273c3b" stroke-width="2"/><text x="300" y="225" font-size="25">布尔萨 Bursa</text><text x="300" y="265" font-size="18">丝绸、商队驿站、行会</text></g>
+    <g><rect x="740" y="185" width="300" height="115" rx="16" fill="#dce6dc" stroke="#273c3b" stroke-width="2"/><text x="890" y="225" font-size="25">伊斯坦布尔 Istanbul</text><text x="890" y="265" font-size="18">宫廷、税收、海运</text></g>
+    <g><rect x="455" y="370" width="290" height="110" rx="16" fill="#e5d6c0" stroke="#273c3b" stroke-width="2"/><text x="600" y="410" font-size="24">阿勒颇 Aleppo</text><text x="600" y="450" font-size="18">商队与征税节点</text></g>
+    <g><rect x="65" y="465" width="230" height="100" rx="14" fill="#e5d6c0" stroke="#273c3b" stroke-width="2"/><text x="180" y="505" font-size="22">开罗 Cairo</text><text x="180" y="540" font-size="17">红海—地中海</text></g>
+    <g><rect x="900" y="465" width="250" height="100" rx="14" fill="#e5d6c0" stroke="#273c3b" stroke-width="2"/><text x="1025" y="505" font-size="22">摩卡 Mocha</text><text x="1025" y="540" font-size="17">也门咖啡出口</text></g>
+    <g><rect x="45" y="610" width="200" height="78" rx="12" fill="#273c3b"/><text x="145" y="643" font-size="21" fill="#fff">印度 India</text><text x="145" y="672" font-size="16" fill="#edc8b9">棉布与香料</text></g>
+    <g><rect x="930" y="610" width="230" height="78" rx="12" fill="#273c3b"/><text x="1045" y="643" font-size="21" fill="#fff">亚齐 Aceh</text><text x="1045" y="672" font-size="16" fill="#edc8b9">海峡与外交</text></g>
+  </g>
+  <g font-family="sans-serif" font-size="18" fill="#7d3a2c"><text x="515" y="170">生丝 / raw silk</text><text x="620" y="352">香料、咖啡 / spices, coffee</text><text x="745" y="392">银与汇兑 / silver &amp; exchange</text></g>
+  <rect x="285" y="610" width="610" height="78" rx="12" fill="#e1d4bd"/>
+  <text x="590" y="643" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#273c3b">战争、奴隶劳动、行会与瓦克夫规则塑造每一段交换</text>
+  <text x="590" y="672" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5c6963">War, enslaved labor, guilds and waqf rules shaped every exchange.</text>
+  <text x="1140" y="724" text-anchor="end" font-family="sans-serif" font-size="17" fill="#5c6963">CC0 · 2026 · 节点示意，不表示距离 / not to scale</text>
+</svg>

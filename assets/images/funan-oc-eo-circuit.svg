@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">The port circuit of Funan: delta, monsoon and Indian Ocean goods</title>
+  <desc id="desc">A schematic of the Mekong delta with the port of Oc Eo linked by canals to Angkor Borei, rice fields and forest hinterland, and sea routes to India and Sri Lanka, the South China Sea and China, and the Roman world through Indian intermediaries.</desc>
+  <defs>
+    <marker id="arrowBlue" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#2f6f86"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#5c7d3f"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#a8792c"/>
+    </marker>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef5e4"/>
+      <stop offset="100%" stop-color="#dfeccf"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9ecf2"/>
+      <stop offset="100%" stop-color="#bfdde8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fbf8ef"/>
+
+  <text x="55" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#26241c">The port circuit of Funan</text>
+  <text x="55" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#6f6450">扶南的港口回路：三角洲、季风与印度洋货物 — an explanatory mechanism diagram</text>
+
+  <!-- Delta panel -->
+  <rect x="50" y="105" width="700" height="470" rx="16" fill="url(#land)" stroke="#b7c79e" stroke-width="2"/>
+  <text x="72" y="136" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" fill="#3d4a2c">湄公河三角洲 · The Mekong delta</text>
+
+  <!-- Forest hinterland -->
+  <path d="M70 250 L120 180 L175 235 L230 175 L285 245 L285 290 L70 290 Z" fill="#cddfb6" stroke="#a9c18c" stroke-width="1.5"/>
+  <g fill="#7f9e5e">
+    <circle cx="108" cy="196" r="12"/>
+    <circle cx="140" cy="182" r="14"/>
+    <circle cx="172" cy="198" r="12"/>
+    <circle cx="204" cy="184" r="13"/>
+    <circle cx="236" cy="198" r="12"/>
+  </g>
+  <text x="76" y="262" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#4c6236">森林与山地 · forest hinterland</text>
+  <text x="76" y="280" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5f7447">象牙、香木、翠鸟羽 · ivory, fragrant wood, feathers</text>
+
+  <!-- Rice fields -->
+  <g fill="#b7d489" stroke="#93b567" stroke-width="1">
+    <rect x="500" y="170" width="70" height="46" rx="3"/>
+    <rect x="580" y="170" width="70" height="46" rx="3"/>
+    <rect x="500" y="226" width="70" height="46" rx="3"/>
+    <rect x="580" y="226" width="70" height="46" rx="3"/>
+    <rect x="500" y="282" width="70" height="46" rx="3"/>
+    <rect x="580" y="282" width="70" height="46" rx="3"/>
+  </g>
+  <g stroke="#7fa258" stroke-width="1" opacity="0.8">
+    <line x1="508" y1="180" x2="562" y2="180"/>
+    <line x1="508" y1="192" x2="562" y2="192"/>
+    <line x1="508" y1="204" x2="562" y2="204"/>
+    <line x1="588" y1="180" x2="642" y2="180"/>
+    <line x1="588" y1="192" x2="642" y2="192"/>
+    <line x1="588" y1="204" x2="642" y2="204"/>
+    <line x1="508" y1="236" x2="562" y2="236"/>
+    <line x1="508" y1="248" x2="562" y2="248"/>
+    <line x1="508" y1="260" x2="562" y2="260"/>
+    <line x1="588" y1="236" x2="642" y2="236"/>
+    <line x1="588" y1="248" x2="642" y2="248"/>
+    <line x1="588" y1="260" x2="642" y2="260"/>
+    <line x1="508" y1="292" x2="562" y2="292"/>
+    <line x1="508" y1="304" x2="562" y2="304"/>
+    <line x1="508" y1="316" x2="562" y2="316"/>
+    <line x1="588" y1="292" x2="642" y2="292"/>
+    <line x1="588" y1="304" x2="642" y2="304"/>
+    <line x1="588" y1="316" x2="642" y2="316"/>
+  </g>
+  <text x="500" y="352" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#4c6236">稻田 · rice fields</text>
+  <text x="500" y="370" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5f7447">退水种稻 · recession rice</text>
+
+  <!-- River and distributaries -->
+  <path d="M392 112 C400 190, 360 250, 380 320 C398 382, 430 402, 438 438" fill="none" stroke="#8fbccc" stroke-width="18" stroke-linecap="round"/>
+  <path d="M380 320 C340 350, 320 380, 300 432" fill="none" stroke="#8fbccc" stroke-width="11" stroke-linecap="round"/>
+  <path d="M400 370 C440 390, 480 404, 520 436" fill="none" stroke="#8fbccc" stroke-width="10" stroke-linecap="round"/>
+  <path d="M388 260 C350 276, 330 300, 312 340" fill="none" stroke="#9cc7d4" stroke-width="7" stroke-linecap="round"/>
+  <text x="360" y="150" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#346174" transform="rotate(78 360 150)">湄公河 Mekong</text>
+
+  <!-- Sea -->
+  <rect x="60" y="440" width="680" height="120" fill="url(#sea)"/>
+  <g stroke="#8dbccb" stroke-width="2" opacity="0.75" fill="none">
+    <path d="M80 468 q18 -8 36 0 t36 0 t36 0"/>
+    <path d="M240 492 q18 -8 36 0 t36 0 t36 0"/>
+    <path d="M470 470 q18 -8 36 0 t36 0 t36 0"/>
+    <path d="M600 500 q18 -8 36 0 t36 0 t36 0"/>
+  </g>
+  <text x="560" y="540" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#316477">通海 · outlet to the sea</text>
+
+  <!-- Canal between Angkor Borei and Oc Eo -->
+  <line x1="203" y1="326" x2="420" y2="400" stroke="#5c7d3f" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#arrowGreen)"/>
+  <text x="232" y="372" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#46652f" transform="rotate(17 232 372)">运河 canals</text>
+
+  <!-- Angkor Borei -->
+  <rect x="85" y="298" width="118" height="58" rx="8" fill="#fffdf4" stroke="#7d6b3a" stroke-width="2.5"/>
+  <text x="144" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#41351c">Angkor Borei</text>
+  <text x="144" y="342" text-anchor="middle" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#6b5a34">安格博雷 · 300+ ha</text>
+
+  <!-- Oc Eo -->
+  <rect x="376" y="392" width="108" height="62" rx="8" fill="#fff8e6" stroke="#a8792c" stroke-width="3"/>
+  <text x="430" y="417" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#5a3d12">Oc Eo</text>
+  <text x="430" y="437" text-anchor="middle" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#7a5a22">奥克埃奥 · port</text>
+
+  <!-- Port mark -->
+  <g transform="translate(430 470)">
+    <circle r="9" fill="#a8792c"/>
+    <circle r="4" fill="#fff8e6"/>
+  </g>
+
+  <!-- Right panel: maritime directions -->
+  <rect x="780" y="105" width="370" height="470" rx="16" fill="#fffdf7" stroke="#cfc3a8" stroke-width="2"/>
+  <text x="802" y="136" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="18" fill="#4a402c">海上方向 · maritime directions</text>
+
+  <rect x="802" y="158" width="326" height="102" rx="10" fill="#eef6f9" stroke="#7aa9b9" stroke-width="1.8"/>
+  <text x="818" y="184" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#255268">India and Sri Lanka</text>
+  <text x="818" y="205" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#356579">印度与斯里兰卡：珠子、玻璃</text>
+  <text x="818" y="225" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#356579">beads, glass, semi-precious stone</text>
+  <text x="818" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#4c7183">southwest monsoon → east</text>
+
+  <rect x="802" y="278" width="326" height="102" rx="10" fill="#f3f7ec" stroke="#8fae6f" stroke-width="1.8"/>
+  <text x="818" y="304" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#3f5727">South China Sea and China</text>
+  <text x="818" y="325" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#4f6a33">南海与中国：铜镜、丝绸</text>
+  <text x="818" y="345" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#4f6a33">bronze mirrors, silk, ceramics</text>
+  <text x="818" y="366" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#5d7a40">northeast monsoon → west</text>
+
+  <rect x="802" y="398" width="326" height="102" rx="10" fill="#fbf4e4" stroke="#c3a05c" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <text x="818" y="424" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#6b4b17">Roman world (via intermediaries)</text>
+  <text x="818" y="445" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#7a5a22">罗马世界（经印度中介）：钱币、纪念章</text>
+  <text x="818" y="465" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#7a5a22">coins, medallions, bullion</text>
+  <text x="818" y="486" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#8a672e">not direct Roman voyages</text>
+
+  <line x1="802" y1="209" x2="742" y2="209" stroke="#2f6f86" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <line x1="802" y1="329" x2="742" y2="329" stroke="#5c7d3f" stroke-width="3" marker-end="url(#arrowGreen)"/>
+  <line x1="802" y1="449" x2="742" y2="449" stroke="#a8792c" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#arrowGold)"/>
+
+  <text x="802" y="532" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#5e5340">季风使三角洲成为孟加拉湾与南海之间的转换器。</text>
+  <text x="802" y="552" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6f6450">Monsoon makes the delta a converter between two seas.</text>
+
+  <!-- Cargo legend -->
+  <rect x="492" y="382" width="230" height="54" rx="9" fill="#fffdf4" stroke="#c9b98f" stroke-width="1.5"/>
+  <text x="506" y="402" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#5a4b2c">货物流 · cargo</text>
+  <circle cx="516" cy="420" r="5" fill="#3f7d96"/>
+  <text x="528" y="424" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5a4b2c">珠子 / beads</text>
+  <rect x="604" y="414" width="10" height="10" fill="#a8792c"/>
+  <text x="620" y="424" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#5a4b2c">钱币 / coins</text>
+
+  <!-- Evidence band -->
+  <rect x="50" y="598" width="1100" height="118" rx="14" fill="#fffdf7" stroke="#cfc3a8" stroke-width="2"/>
+  <text x="72" y="628" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="17" fill="#3f3727">证据类型 · evidence types</text>
+
+  <rect x="72" y="642" width="330" height="58" rx="8" fill="#f4f0e3"/>
+  <text x="86" y="664" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" fill="#4d4330">中国文献 · Chinese texts</text>
+  <text x="86" y="685" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6b604b">3rd–6th c. histories; Pelliot 1903</text>
+
+  <rect x="420" y="642" width="330" height="58" rx="8" fill="#eef5e6"/>
+  <text x="434" y="664" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" fill="#40522c">考古器物 · archaeological finds</text>
+  <text x="434" y="685" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#5c7043">brick, canals, imports</text>
+
+  <rect x="768" y="642" width="360" height="58" rx="8" fill="#eaf3f6"/>
+  <text x="782" y="664" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="14" fill="#2f5667">珠料成分分析 · bead composition</text>
+  <text x="782" y="685" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#426b7d">South Asian glass and stone sources</text>
+
+  <text x="50" y="755" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#7b705c">Original explanatory diagram by A Thousand Gold contributors, CC0 1.0. Not a historical photograph, ancient map or archaeological evidence.</text>
+  <text x="50" y="774" font-family="'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12" fill="#7b705c">原创机制示意图，不是历史照片、古地图或考古证据；箭头与位置仅为示意，不代表精确航线或出土地点。</text>
+</svg>

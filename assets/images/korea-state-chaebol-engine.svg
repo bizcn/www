@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">示意图 / Diagram — 韩国国家与财阀增长引擎</title>
+  <desc id="desc">韩国政府通过五年计划、银行信贷和出口目标引导财阀，财阀以钢铁、造船、汽车与电子扩大产能，增长同时带来债务、劳动冲突和治理风险。South Korea’s state guides chaebol through plans, bank credit and export targets; industrial expansion generates jobs and foreign exchange alongside debt, labor conflict and governance risks.</desc>
+  <metadata>Original CC0-1.0 diagram. No portraits, flags or company logos.</metadata>
+  <defs><marker id="a" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0 L11 5.5 L0 11 z" fill="#197a78"/></marker></defs>
+  <rect width="1200" height="760" fill="#f6f4ee"/>
+  <text x="64" y="68" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#132b3a">国家—财阀增长引擎</text>
+  <text x="64" y="106" font-family="Arial, sans-serif" font-size="21" fill="#607580">STATE × CHAEBOL · 示意图</text>
+  <g font-family="Microsoft YaHei, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(85 170)"><rect width="310" height="90" rx="16" fill="#132b3a"/><text x="155" y="112" font-size="25" fill="#fff">五年计划</text><text x="155" y="140" font-size="16" fill="#badbd6">FIVE-YEAR PLANS</text></g>
+    <g transform="translate(85 285)"><rect width="310" height="90" rx="16" fill="#197a78"/><text x="155" y="327" font-size="25" fill="#fff">银行信贷</text><text x="155" y="355" font-size="16" fill="#d8f0ec">DIRECTED CREDIT</text></g>
+    <g transform="translate(85 400)"><rect width="310" height="90" rx="16" fill="#4d8690"/><text x="155" y="442" font-size="25" fill="#fff">出口目标</text><text x="155" y="470" font-size="16" fill="#e4f3f4">EXPORT TARGETS</text></g>
+    <rect x="480" y="255" width="240" height="150" rx="22" fill="#d56b4a"/><text x="600" y="321" font-size="36" fill="#fff">财阀</text><text x="600" y="359" font-size="19" fill="#ffe6dc">CHAEBOL</text>
+    <g transform="translate(805 165)"><rect width="300" height="90" rx="16" fill="#5b6675"/><text x="150" y="112" font-size="25" fill="#fff">钢铁 · 机械</text><text x="150" y="140" font-size="16" fill="#e5e9ef">STEEL · MACHINERY</text></g>
+    <g transform="translate(805 280)"><rect width="300" height="90" rx="16" fill="#5b6675"/><text x="150" y="327" font-size="25" fill="#fff">造船 · 汽车</text><text x="150" y="355" font-size="16" fill="#e5e9ef">SHIPS · CARS</text></g>
+    <g transform="translate(805 395)"><rect width="300" height="90" rx="16" fill="#5b6675"/><text x="150" y="442" font-size="25" fill="#fff">电子 · 石化</text><text x="150" y="470" font-size="16" fill="#e5e9ef">ELECTRONICS · CHEMICALS</text></g>
+  </g>
+  <g stroke="#197a78" stroke-width="5" fill="none" marker-end="url(#a)"><path d="M395 215 H468 V285"/><path d="M395 330 H468"/><path d="M395 445 H468 V375"/><path d="M720 300 H787 V210"/><path d="M720 330 H787"/><path d="M720 360 H787 V440"/></g>
+  <g font-family="Microsoft YaHei, Arial, sans-serif">
+    <rect x="85" y="565" width="1020" height="122" rx="18" fill="#e8eee9"/>
+    <text x="115" y="606" font-size="22" fill="#197a78">产出 / OUTPUT</text><text x="115" y="642" font-size="20" fill="#36545c">就业 · 外汇 · 税收 · 技术能力</text>
+    <text x="625" y="606" font-size="22" fill="#d56b4a">反向压力 / REVERSE PRESSURES</text><text x="625" y="642" font-size="20" fill="#6b5148">债务 · 政商关系 · 劳动冲突 · 环境</text>
+    <text x="890" y="716" font-size="19" fill="#d56b4a">1997 = 压力测试 / STRESS TEST</text>
+  </g>
+</svg>
