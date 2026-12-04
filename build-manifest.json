@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-03T23:38:25.174Z",
+  "generatedAt": "2026-12-04T00:15:39.754Z",
   "pages": 3264,
   "indexablePages": 3264,
   "searchDocuments": 3170,
@@ -8862,8 +8862,8 @@
     },
     {
       "path": "en/explore/index.html",
-      "bytes": 166182,
-      "sha256": "472e745509e6a60c7fb8f3863262b1049500e9f49feb04516556f17735fca25d"
+      "bytes": 166254,
+      "sha256": "d23b9b9d1069a7572f3737bfffe2e0d0f1adb00ddaa53354e7099c21e670d5d0"
     },
     {
       "path": "en/glossary/index.html",
@@ -8877,8 +8877,8 @@
     },
     {
       "path": "en/index.html",
-      "bytes": 37557,
-      "sha256": "86b226155bfe144221c62c160690731a3fcc549af6dc31981ea13b9fc704d7eb"
+      "bytes": 37629,
+      "sha256": "f0c1268b2acdaf7278c6022254499ac834ea346fffa2d625753cfa17ed02be29"
     },
     {
       "path": "en/series/china-reform/index.html",
@@ -16722,8 +16722,8 @@
     },
     {
       "path": "explore/index.html",
-      "bytes": 153817,
-      "sha256": "735d8a23497f4b1e5d8620870fd1a8b0d9823ce41c0b06a7d414bb810389b9f1"
+      "bytes": 153889,
+      "sha256": "9264e498df10e891183666e682de7161098f76794e19e129e3b09dade6dbeeda"
     },
     {
       "path": "favicon.svg",
@@ -16767,8 +16767,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 36869,
-      "sha256": "91330e7790f2450fa974fca78fef323a33745ba6c126b73087c713fe089f32cb"
+      "bytes": 36941,
+      "sha256": "c34ef4075f9911df64e853cf6875de48173250fb19340edb3c564cab6099a27a"
     },
     {
       "path": "manifest.webmanifest",
