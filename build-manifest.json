@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T00:15:39.754Z",
+  "generatedAt": "2026-12-04T00:27:07.633Z",
   "pages": 3264,
   "indexablePages": 3264,
   "searchDocuments": 3170,
@@ -8832,33 +8832,33 @@
     },
     {
       "path": "en/eras/ancient/index.html",
-      "bytes": 72579,
-      "sha256": "28884d9d5accd16a16ac8d98400a1f16aa2629520ee1e48ac63d0ba01a0df675"
+      "bytes": 72651,
+      "sha256": "89dd2455f8a1f09fb99a315417102c08f5031eaadfe6f0923e69a9e7f6170dc0"
     },
     {
       "path": "en/eras/contemporary/index.html",
-      "bytes": 59238,
-      "sha256": "b21830d44aa31f589d1ad178faaa8b92094096979b0e8bc1f7aa9d0ffc099958"
+      "bytes": 59310,
+      "sha256": "6085bfda14e36d8a33cb9082637fcd9c676bb27ebd5e6786be2d2245c9511f24"
     },
     {
       "path": "en/eras/exploration/index.html",
-      "bytes": 67799,
-      "sha256": "adcc3e648b2311f594ff519e49c7b4fdcf2ff0e7a36723d90a4bf8baa198f8ba"
+      "bytes": 67871,
+      "sha256": "363c352ba2884bd2d0206af2c96de8031cf6429214f5009656e67a50d3cb28a5"
     },
     {
       "path": "en/eras/industrial/index.html",
-      "bytes": 62256,
-      "sha256": "c99c252c8d66720f17bd66083953a25f28f56986c97374ba95e387271a795bef"
+      "bytes": 62328,
+      "sha256": "1b89a91baa00d228354e9b6995066d9131c6adf38b8785684ef5962f6642075c"
     },
     {
       "path": "en/eras/medieval/index.html",
-      "bytes": 73182,
-      "sha256": "9d89077d9d7db75cd31f69cc1b53c8290031d9f59977435846c8c2ea03812208"
+      "bytes": 73254,
+      "sha256": "506c999b5952d580772b6316c7ab3497c70c5988d0884066b9a05d658320ae8d"
     },
     {
       "path": "en/eras/modern/index.html",
-      "bytes": 60538,
-      "sha256": "b38786e39590724a7bf983e353e462dfac206bf1eb3e6d7482b134e8a1dddcef"
+      "bytes": 60610,
+      "sha256": "bc0c6eea920cc4e891538c399fb99b5a13836ca089acca574331a8eb49824306"
     },
     {
       "path": "en/explore/index.html",
@@ -16692,33 +16692,33 @@
     },
     {
       "path": "eras/ancient/index.html",
-      "bytes": 69979,
-      "sha256": "9fee89147dd36582bff44649dc5b288d692282ac4ec96caa6347d43ea38e2d95"
+      "bytes": 70051,
+      "sha256": "da15a52130074ef0b03040265d3d3470e0a5e3c5ebf05f47a7b3f63d7b67ec0b"
     },
     {
       "path": "eras/contemporary/index.html",
-      "bytes": 56845,
-      "sha256": "4d5a0698e5e2272f8457488185159b281ebaf6202125a742b4f1456ecd7f36c7"
+      "bytes": 56917,
+      "sha256": "7ffbd5a6da10df6f913351b6a7151f0445b24f95db83e3cf888bfba3b0f03180"
     },
     {
       "path": "eras/exploration/index.html",
-      "bytes": 64950,
-      "sha256": "ac210f94302f633de97a972a06194f6efb7ed32bd19852816dabf8fdd17f8458"
+      "bytes": 65022,
+      "sha256": "4938e56331714f4d3884ea9432830c17d0cdc47fe3c839bf09aae6ba7526d739"
     },
     {
       "path": "eras/industrial/index.html",
-      "bytes": 59392,
-      "sha256": "268b5416081c3cb6bd0ab16ac792aa4a4a350ad042353530d3eec8049fb0fe6c"
+      "bytes": 59464,
+      "sha256": "d6162b0c51f0159cfb82411626267ff317a0e2d17aeec93ada2e90da6fa0a6b4"
     },
     {
       "path": "eras/medieval/index.html",
-      "bytes": 69908,
-      "sha256": "1edc1c4159f7b7ed40309156a49da34be342015bc16718a0601e0a6ceeff91e1"
+      "bytes": 69980,
+      "sha256": "62d8f16d704b0db8edbad3a4d32733f70f473866d521a6d1c7250338fbf86eb7"
     },
     {
       "path": "eras/modern/index.html",
-      "bytes": 58244,
-      "sha256": "6edeea67c831a1279aed18c6c44fe9336faf500afa98f3a3697182b2ef6ae447"
+      "bytes": 58316,
+      "sha256": "a64bcd8ecd48e9bcfadb464c978a8c8a6291a03c9ab71df468f03479fd17e7d9"
     },
     {
       "path": "explore/index.html",
