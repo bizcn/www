@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T03:57:08.207Z",
+  "generatedAt": "2026-12-04T04:43:20.611Z",
   "pages": 3264,
   "indexablePages": 3264,
   "searchDocuments": 3170,
@@ -9062,8 +9062,8 @@
     },
     {
       "path": "en/stories/amazon-alibaba-en/index.html",
-      "bytes": 56359,
-      "sha256": "055a5ea489211bd1204e43d7e88411c213602119a2e88296001f05fb9a12ab7b"
+      "bytes": 56367,
+      "sha256": "8385edd5c0e537a0013bb2c8d3013c06f16f2d337e31ae591100d5100400662a"
     },
     {
       "path": "en/stories/amsterdam-insurance-en/index.html",
@@ -9382,8 +9382,8 @@
     },
     {
       "path": "en/stories/dutch-east-india-company-en/index.html",
-      "bytes": 61756,
-      "sha256": "80b0f686f8d54c2b48c809aaa8f6394672c881508fd2aca6ee84d974e2c39e8a"
+      "bytes": 61764,
+      "sha256": "a698302748960fc4ca8eb46a6f91c1e5a0dfba79be810f040f08b836093dff71"
     },
     {
       "path": "en/stories/east-india-company-en/index.html",
@@ -9522,8 +9522,8 @@
     },
     {
       "path": "en/stories/indian-ocean-monsoon-en/index.html",
-      "bytes": 56166,
-      "sha256": "efad0685f566d9143f1ad2c239e1859c0ee76dbcfdeb2e6204085b9804954984"
+      "bytes": 56174,
+      "sha256": "3e7bf8f3897cb71b2b20dff98541b47ce5edaa5d8fa9168eabc505f4e2e7f513"
     },
     {
       "path": "en/stories/indus-seals-en/index.html",
@@ -9702,8 +9702,8 @@
     },
     {
       "path": "en/stories/lu-buwei-en/index.html",
-      "bytes": 57226,
-      "sha256": "1c8d16f6c519b4b4666d6b207561c038bf6f33b593626f7556eec9ea313d7e05"
+      "bytes": 57234,
+      "sha256": "40ccbf99202bd21afa964a1ca1e22a8475e15be0425f2f0be72f5a1714e2ea22"
     },
     {
       "path": "en/stories/lydian-coinage-en/index.html",
@@ -9712,8 +9712,8 @@
     },
     {
       "path": "en/stories/m-pesa-en/index.html",
-      "bytes": 62941,
-      "sha256": "dc7d68cac346a01a209164cd53f0998bbe904e17dfb61c02d8c4570ff0f8be70"
+      "bytes": 62949,
+      "sha256": "de0236bdb4e2bbeef77291ea3fa974851f60618accef37fbe06e7bb9c5d1bffd"
     },
     {
       "path": "en/stories/majapahit-spice-trade-en/index.html",
@@ -9727,8 +9727,8 @@
     },
     {
       "path": "en/stories/manila-silver-en/index.html",
-      "bytes": 39741,
-      "sha256": "57b405928e9cc22b9c590adea619105b6361ba714363e8b20c061f82dab16771"
+      "bytes": 39749,
+      "sha256": "ff0c67fd9a69e72f3d539ebae6a5f3174de3ac72f34906cc0f41515946e8b6c4"
     },
     {
       "path": "en/stories/maori-tourism-en/index.html",
@@ -9962,8 +9962,8 @@
     },
     {
       "path": "en/stories/old-assyrian-merchants-en/index.html",
-      "bytes": 57154,
-      "sha256": "08de8d73aa02a179104a51eade6a6efcef6034f7bce1ea34a6c568ee4d4d2aa3"
+      "bytes": 57162,
+      "sha256": "78eca4003b11bf8235c7fb8af40ced97236bdc67188dda9dbc7eeecc0955cb89"
     },
     {
       "path": "en/stories/ottoman-networks-en/index.html",
@@ -10002,8 +10002,8 @@
     },
     {
       "path": "en/stories/railway-telegraph-en/index.html",
-      "bytes": 40724,
-      "sha256": "01cfe0498a3df256cda1fe570bd7b777c6b3c53930a42efdc75026848f825fac"
+      "bytes": 40732,
+      "sha256": "630b80d5886174ba58afd9ef640f65babad7a3fd2b56ba295a9e77705151041e"
     },
     {
       "path": "en/stories/renewable-storage-en/index.html",
@@ -10047,8 +10047,8 @@
     },
     {
       "path": "en/stories/silk-road-network-en/index.html",
-      "bytes": 55228,
-      "sha256": "8aea17863b76ddc5247e2c979352cca18733017e952844c95da7e3ebe5c0450c"
+      "bytes": 55236,
+      "sha256": "4060121cc11a0c3cfab0ba4cc1f8551a1f7b97208e025d79b743a9eb13d91a57"
     },
     {
       "path": "en/stories/southeast-asia-ecommerce-logistics-en/index.html",
@@ -10057,8 +10057,8 @@
     },
     {
       "path": "en/stories/standard-oil-en/index.html",
-      "bytes": 54282,
-      "sha256": "0f069bee6ce8fc964e37a584941e5cdcfc76659842ef8a20c4ab9a05bc23f78a"
+      "bytes": 54290,
+      "sha256": "1979b222dc543b012342629fe0be42d0478b9f68bbeaf9ec0737cc922b0b7a57"
     },
     {
       "path": "en/stories/suez-canal-en/index.html",
@@ -10112,8 +10112,8 @@
     },
     {
       "path": "en/stories/toyota-production-system-en/index.html",
-      "bytes": 57212,
-      "sha256": "8ca1bfa696068fde9e6fb91fa4db41852dbab6a9d2014043d822414998d760ed"
+      "bytes": 57220,
+      "sha256": "eb3dae487a85739c95afcc39412af599ae3cc43d2022c9378c507bbe269ad296"
     },
     {
       "path": "en/stories/trans-saharan-gold-salt-en/index.html",
@@ -10132,8 +10132,8 @@
     },
     {
       "path": "en/stories/walmart-retail-system-en/index.html",
-      "bytes": 39560,
-      "sha256": "6b0fe984087212e1a4361622f3a5abb1588cddd72fa19194f18c7931225a7dd0"
+      "bytes": 39568,
+      "sha256": "a4e395a5b273c5811380d14e43bf55a171591395e1a46f20741d94167e699715"
     },
     {
       "path": "en/stories/women-clerks-en/index.html",
@@ -16987,8 +16987,8 @@
     },
     {
       "path": "stories/amazon-alibaba-zh/index.html",
-      "bytes": 53996,
-      "sha256": "211e356c2978fc52dda7817e1c7e5e5cdb8c0b03a05a9a442993bb90c793ba4d"
+      "bytes": 54001,
+      "sha256": "2f4c1084cbe1a0d7115cb50b4b0a98ed66dc851f98c4be2b05d32c6c8e9f9358"
     },
     {
       "path": "stories/amsterdam-insurance-zh/index.html",
@@ -17307,8 +17307,8 @@
     },
     {
       "path": "stories/dutch-east-india-company-zh/index.html",
-      "bytes": 60411,
-      "sha256": "e9f2b866ecc9ac16e015921e3c3e6b3cd444c935596ca5be11ecbf08824b74d6"
+      "bytes": 60416,
+      "sha256": "a0c8ccedb4207a06da2c7358c70362063547b4dafce109529118c19f120aa846"
     },
     {
       "path": "stories/east-india-company-zh/index.html",
@@ -17447,8 +17447,8 @@
     },
     {
       "path": "stories/indian-ocean-monsoon-zh/index.html",
-      "bytes": 54649,
-      "sha256": "7f2d51d60321b0cfabdfc1952ac656aa054eb4913823a2205b639166601287a1"
+      "bytes": 54654,
+      "sha256": "7b37055237aa3e5cbcf349d0894e043d14c5815009cd9280159bbf1ec6e3db94"
     },
     {
       "path": "stories/indus-seals-zh/index.html",
@@ -17627,8 +17627,8 @@
     },
     {
       "path": "stories/lu-buwei-zh/index.html",
-      "bytes": 53884,
-      "sha256": "1fb0e058d3e5b6c2b0b4c696d92f8fc342e51e79647d6751d65c667ddebd1c84"
+      "bytes": 53889,
+      "sha256": "cb62d3267af8ce9c033d1fcf64559abbf99ddd9e14f866fc95777984ec789b89"
     },
     {
       "path": "stories/lydian-coinage-zh/index.html",
@@ -17637,8 +17637,8 @@
     },
     {
       "path": "stories/m-pesa-zh/index.html",
-      "bytes": 60517,
-      "sha256": "a56b9cd79b7189c69cada2be46f97522fc2e7bfa41b152b109736652b78b4f45"
+      "bytes": 60522,
+      "sha256": "49ac3a5bab8c298a22a8c5d58d2d1a1ded7ae78ecf857c822e9815b019736a3e"
     },
     {
       "path": "stories/majapahit-spice-trade-zh/index.html",
@@ -17652,8 +17652,8 @@
     },
     {
       "path": "stories/manila-silver-zh/index.html",
-      "bytes": 38773,
-      "sha256": "f04b8c7ebd0352dc0f21085925ce4f50cff9acc68770e50ba7f41670e98a53bd"
+      "bytes": 38778,
+      "sha256": "089e852ee51fc73d8d03a9fdc0774fee979c07825d13d07df02907664afcf247"
     },
     {
       "path": "stories/maori-tourism-zh/index.html",
@@ -17887,8 +17887,8 @@
     },
     {
       "path": "stories/old-assyrian-merchants-zh/index.html",
-      "bytes": 55043,
-      "sha256": "2803b0b0882af1aac0acda8526dc586b20a36046656b2ba8e0908fdcd89aa416"
+      "bytes": 55048,
+      "sha256": "df7dcb47723dbfc2ab3025dfb6ec3f8b2c89bacceca5b2edea1157a1fbbde793"
     },
     {
       "path": "stories/ottoman-networks-zh/index.html",
@@ -17927,8 +17927,8 @@
     },
     {
       "path": "stories/railway-telegraph-zh/index.html",
-      "bytes": 39451,
-      "sha256": "a4c9c0f2edf2ab880ce3270c073bf323e36ce44c7d0fa5bd9d5dfe170372c0fa"
+      "bytes": 39456,
+      "sha256": "4d73a06e379f168bce29e4726ed55cad3552d80a07dd6cc9a2d9d12e300533f7"
     },
     {
       "path": "stories/renewable-storage-zh/index.html",
@@ -17972,8 +17972,8 @@
     },
     {
       "path": "stories/silk-road-network-zh/index.html",
-      "bytes": 53712,
-      "sha256": "285fcbeb78a6f2e3a3a70b78bcf37de172d9d3dbd93cf6967baa94f43f606f47"
+      "bytes": 53717,
+      "sha256": "b2add1b7d28012689153b917bf26190e6b23f39f462808926a5a617e75e9412f"
     },
     {
       "path": "stories/southeast-asia-ecommerce-logistics-zh/index.html",
@@ -17982,8 +17982,8 @@
     },
     {
       "path": "stories/standard-oil-zh/index.html",
-      "bytes": 52544,
-      "sha256": "56d27334ff2dfc81b607d5c127aae7f46c98e228fb778359a726e7e0aa77edf0"
+      "bytes": 52549,
+      "sha256": "440d1b87c90cd3821937ecfb831789c32bd67108630797c9885639f8c080d329"
     },
     {
       "path": "stories/suez-canal-zh/index.html",
@@ -18037,8 +18037,8 @@
     },
     {
       "path": "stories/toyota-production-system-zh/index.html",
-      "bytes": 55064,
-      "sha256": "cb11dc017652ac9c66e3418b09fe8a6fdd5a8a93bb665c3425e8f2ced401eac5"
+      "bytes": 55069,
+      "sha256": "8b1f9f49542b299bd221b9f50dcae94346cd034233a94fdbc85261883068582c"
     },
     {
       "path": "stories/trans-saharan-gold-salt-zh/index.html",
@@ -18057,8 +18057,8 @@
     },
     {
       "path": "stories/walmart-retail-system-zh/index.html",
-      "bytes": 38348,
-      "sha256": "ad034aee087d83d42825e420784c85ce65a097f359f9c5bbaa983a9e20a8bf7d"
+      "bytes": 38353,
+      "sha256": "7c2dd796874d45deab7eefc34585b577635ec53e29268c47c6a9e41678afc48c"
     },
     {
       "path": "stories/women-clerks-zh/index.html",
@@ -18073,7 +18073,7 @@
     {
       "path": "sw.js",
       "bytes": 2750,
-      "sha256": "123f3c7b0f52baf725113a7b66a033c28ed067529177a01cebe7e762eae71c45"
+      "sha256": "3e2296115ecf6628642ce84d13adf3f658e7d738097b92df0494c177c487d2ee"
     },
     {
       "path": "world/index.html",
